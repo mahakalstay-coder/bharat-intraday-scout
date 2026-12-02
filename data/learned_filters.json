@@ -1,147 +1,137 @@
 {
-  "updated_at": "2026-12-01T17:44:13.971390+05:30",
+  "updated_at": "2026-12-02T17:43:52.625257+05:30",
   "mode": "proven",
-  "total_resolved": 46,
+  "total_resolved": 57,
   "score_bump": 0,
   "min_rvol": 1.2,
   "blocked": {},
   "boosted": {
-    "side:SELL": {
-      "n": 14,
-      "avg_r": 0.214,
-      "win": 50.0
-    },
-    "formula:SELL|F3_VWAP_MFI_ACCUMULATION": {
-      "n": 14,
-      "avg_r": 0.214,
-      "win": 50.0
-    },
-    "formula:BUY|F5_MTF_5M_15M_MACD_RSI": {
-      "n": 20,
-      "avg_r": 0.23,
-      "win": 50.0
+    "window:AFTER_2PM": {
+      "n": 13,
+      "avg_r": 0.697,
+      "win": 92.3
     },
     "formula:BUY|F4_ADX_SUPERTREND_ACCEL": {
-      "n": 18,
-      "avg_r": 0.261,
+      "n": 22,
+      "avg_r": 0.264,
       "win": 50.0
     },
-    "formula:SELL|F2_ORB_15M_RVOL_IGNITION": {
-      "n": 13,
-      "avg_r": 0.274,
-      "win": 53.8
+    "formula:SELL|F6_MULTIDAY_CHANNEL_BREAK": {
+      "n": 14,
+      "avg_r": 0.279,
+      "win": 57.1
     }
   },
   "stats": {
     "side:SELL": {
-      "n": 14,
-      "avg_r": 0.214,
-      "win": 50.0
+      "n": 17,
+      "avg_r": 0.151,
+      "win": 52.9
     },
     "tier:TIER-2": {
-      "n": 7,
-      "avg_r": 0.111,
-      "win": 57.1
+      "n": 9,
+      "avg_r": -0.136,
+      "win": 44.4
     },
     "window:AFTER_2PM": {
-      "n": 11,
-      "avg_r": 0.607,
-      "win": 90.9
+      "n": 13,
+      "avg_r": 0.697,
+      "win": 92.3
     },
     "side_window:SELL|AFTER_2PM": {
-      "n": 3,
-      "avg_r": 0.121,
-      "win": 66.7
+      "n": 4,
+      "avg_r": 0.195,
+      "win": 75.0
     },
     "formula:SELL|F1_BB_KELTNER_SQUEEZE_5M": {
-      "n": 12,
-      "avg_r": 0.125,
-      "win": 50.0
+      "n": 14,
+      "avg_r": 0.148,
+      "win": 57.1
     },
     "formula:SELL|F3_VWAP_MFI_ACCUMULATION": {
-      "n": 14,
-      "avg_r": 0.214,
-      "win": 50.0
+      "n": 17,
+      "avg_r": 0.151,
+      "win": 52.9
     },
     "formula:SELL|F5_MTF_5M_15M_MACD_RSI": {
-      "n": 6,
-      "avg_r": 0.385,
-      "win": 50.0
+      "n": 8,
+      "avg_r": 0.36,
+      "win": 62.5
     },
     "side:BUY": {
-      "n": 32,
-      "avg_r": 0.142,
-      "win": 50.0
+      "n": 40,
+      "avg_r": 0.119,
+      "win": 47.5
     },
     "side_window:BUY|AFTER_2PM": {
-      "n": 8,
-      "avg_r": 0.789,
+      "n": 9,
+      "avg_r": 0.92,
       "win": 100.0
     },
     "formula:BUY|F2_ORB_15M_RVOL_IGNITION": {
-      "n": 19,
-      "avg_r": -0.025,
-      "win": 52.6
+      "n": 24,
+      "avg_r": -0.01,
+      "win": 50.0
     },
     "formula:BUY|F3_VWAP_MFI_ACCUMULATION": {
-      "n": 32,
-      "avg_r": 0.142,
-      "win": 50.0
+      "n": 40,
+      "avg_r": 0.119,
+      "win": 47.5
     },
     "formula:BUY|F6_MULTIDAY_CHANNEL_BREAK": {
-      "n": 29,
-      "avg_r": 0.033,
-      "win": 48.3
+      "n": 36,
+      "avg_r": 0.06,
+      "win": 47.2
     },
     "window:10AM_TO_1PM": {
-      "n": 27,
-      "avg_r": -0.04,
-      "win": 37.0
+      "n": 36,
+      "avg_r": -0.102,
+      "win": 36.1
     },
     "side_window:BUY|10AM_TO_1PM": {
-      "n": 19,
-      "avg_r": -0.034,
-      "win": 36.8
+      "n": 26,
+      "avg_r": -0.092,
+      "win": 34.6
     },
     "formula:BUY|F5_MTF_5M_15M_MACD_RSI": {
-      "n": 20,
-      "avg_r": 0.23,
-      "win": 50.0
+      "n": 23,
+      "avg_r": 0.07,
+      "win": 43.5
     },
     "formula:BUY|F1_BB_KELTNER_SQUEEZE_5M": {
-      "n": 26,
-      "avg_r": 0.049,
-      "win": 42.3
+      "n": 33,
+      "avg_r": 0.076,
+      "win": 42.4
     },
     "tier:TIER-1": {
-      "n": 39,
-      "avg_r": 0.174,
-      "win": 48.7
+      "n": 48,
+      "avg_r": 0.178,
+      "win": 50.0
     },
     "formula:BUY|F4_ADX_SUPERTREND_ACCEL": {
-      "n": 18,
-      "avg_r": 0.261,
+      "n": 22,
+      "avg_r": 0.264,
       "win": 50.0
     },
     "side_window:SELL|10AM_TO_1PM": {
-      "n": 8,
-      "avg_r": -0.053,
-      "win": 37.5
+      "n": 10,
+      "avg_r": -0.127,
+      "win": 40.0
     },
     "formula:SELL|F2_ORB_15M_RVOL_IGNITION": {
-      "n": 13,
-      "avg_r": 0.274,
-      "win": 53.8
+      "n": 15,
+      "avg_r": 0.181,
+      "win": 53.3
     },
     "formula:SELL|F6_MULTIDAY_CHANNEL_BREAK": {
-      "n": 11,
-      "avg_r": 0.394,
-      "win": 54.5
+      "n": 14,
+      "avg_r": 0.279,
+      "win": 57.1
     },
     "formula:SELL|F4_ADX_SUPERTREND_ACCEL": {
-      "n": 7,
-      "avg_r": 0.521,
-      "win": 42.9
+      "n": 8,
+      "avg_r": 0.475,
+      "win": 50.0
     },
     "window:1PM_TO_2PM": {
       "n": 8,
@@ -161,16 +151,16 @@
   },
   "levels": {
     "BUY": {
-      "n": 32,
+      "n": 40,
       "t1_r": 3.0,
-      "sim_expectancy_r": 0.309,
-      "stop_scale": 0.87
+      "sim_expectancy_r": 0.253,
+      "stop_scale": 0.98
     }
   },
   "recent": {
     "n": 20,
-    "avg_r": 0.337,
-    "win": 60.0
+    "avg_r": 0.311,
+    "win": 65.0
   },
   "changes": [
     {
@@ -299,27 +289,35 @@
         "\ud83d\udcd0 BUY levels: T1 3.0R, stop\u00d70.87 (was T1 2.5R, stop\u00d71.0)",
         "\ud83c\udf9a Score threshold +0 (was +3)"
       ]
+    },
+    {
+      "at": "2026-12-02T17:43:52.625246+05:30",
+      "items": [
+        "\u2b50 PROVEN EDGE window:AFTER_2PM (n=13, avg +0.70R, win 92.3%)",
+        "\u2b50 PROVEN EDGE formula:SELL|F6_MULTIDAY_CHANNEL_BREAK (n=14, avg +0.28R, win 57.1%)",
+        "\ud83d\udcd0 BUY levels: T1 3.0R, stop\u00d70.98 (was T1 3.0R, stop\u00d70.87)"
+      ]
     }
   ],
   "failure_modes": {
     "Kronos disagreed": {
-      "count": 15,
-      "mean_r": -0.943
+      "count": 21,
+      "mean_r": -0.959
     },
     "weak trend (ADX < 22)": {
-      "count": 11,
-      "mean_r": -0.925
+      "count": 13,
+      "mean_r": -0.937
     },
     "entered on extended bands (>1.8%)": {
-      "count": 9,
+      "count": 11,
       "mean_r": -1.0
     },
     "chased late (day_move > 2.8%)": {
-      "count": 8,
+      "count": 9,
       "mean_r": -1.0
     },
     "no peer leadership edge": {
-      "count": 2,
+      "count": 3,
       "mean_r": -1.0
     },
     "thin RVOL at entry (<1.6x)": {
@@ -329,20 +327,20 @@
   },
   "success_modes": {
     "explosive RVOL (\u22652.2x)": {
-      "count": 7,
-      "mean_r": 2.093
+      "count": 10,
+      "mean_r": 1.986
     },
     "peer leadership confirmed (\u22650.5pp)": {
-      "count": 5,
-      "mean_r": 2.125
+      "count": 8,
+      "mean_r": 1.98
     },
     "tight BB compression (\u22641.6%)": {
-      "count": 5,
-      "mean_r": 1.932
+      "count": 8,
+      "mean_r": 1.859
     },
     "Kronos aligned": {
-      "count": 1,
-      "mean_r": 1.017
+      "count": 2,
+      "mean_r": 1.492
     },
     "Trading-R1 aligned": {
       "count": 1,
@@ -354,7 +352,7 @@
     }
   },
   "mover_capture": {
-    "movers": 120,
-    "caught": 13
+    "movers": 140,
+    "caught": 16
   }
 }
