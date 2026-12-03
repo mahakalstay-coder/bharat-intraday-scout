@@ -1,6 +1,6 @@
 {
   "_catalog": {
-    "checked_at": "2026-11-25T15:05:59.797958+05:30",
+    "checked_at": "2026-12-03T11:22:38.583662+05:30",
     "pages": {
       "NIFTY AUTO": "https://www.niftyindices.com/indices/equity/sectoral-indices/nifty-auto",
       "NIFTY BANK": "https://www.niftyindices.com/indices/equity/sectoral-indices/nifty-bank",
@@ -68,7 +68,7 @@
     }
   },
   "Nifty Bank": {
-    "asof": "2026-11-18T09:21:45.747184+05:30",
+    "asof": "2026-12-03T11:22:38.583662+05:30",
     "source": "https://www.niftyindices.com/IndexConstituent/ind_niftybanklist.csv",
     "quote_symbol": "^NSEBANK",
     "members": [
@@ -129,7 +129,7 @@
         "industry": "Financial Services"
       }
     ],
-    "attempted_at": "2026-11-18T09:21:45.747184+05:30"
+    "attempted_at": "2026-12-03T11:22:38.583662+05:30"
   },
   "Nifty IT": {
     "asof": "2026-11-18T09:21:45.747184+05:30",
@@ -4522,5 +4522,165 @@
       }
     ],
     "attempted_at": "2026-12-02T11:12:12.704467+05:30"
+  },
+  "Nifty Retail": {
+    "asof": "2026-12-03T11:22:38.583662+05:30",
+    "source": "https://www.niftyindices.com/IndexConstituent/ind_niftyRetail_list.csv",
+    "quote_symbol": null,
+    "members": [
+      {
+        "symbol": "ABFRL",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "ABLBL",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "AVL",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "ARVINDFASN",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "DMART",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "FIRSTCRY",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "CARTRADE",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "EMIL",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "ENTERO",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "ETERNAL",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "NYKAA",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "INDIAMART",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "NAUKRI",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "JUSTDIAL",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "LENSKART",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "MEDPLUS",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "MEESHO",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "SWIGGY",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "TRENT",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "URBANCO",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "VMART",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "V2RETAIL",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "MANYAVAR",
+        "industry": "Consumer Services"
+      },
+      {
+        "symbol": "VMM",
+        "industry": "Consumer Services"
+      }
+    ],
+    "attempted_at": "2026-12-03T11:22:38.583662+05:30"
+  },
+  "Nifty Telecommunications": {
+    "asof": "2026-12-03T11:22:38.583662+05:30",
+    "source": "https://www.niftyindices.com/IndexConstituent/ind_niftyTelecommunications_list.csv",
+    "quote_symbol": null,
+    "members": [
+      {
+        "symbol": "BHARTIARTL",
+        "industry": "Telecommunication"
+      },
+      {
+        "symbol": "BHARTIHEXA",
+        "industry": "Telecommunication"
+      },
+      {
+        "symbol": "HFCL",
+        "industry": "Telecommunication"
+      },
+      {
+        "symbol": "ITI",
+        "industry": "Telecommunication"
+      },
+      {
+        "symbol": "INDUSTOWER",
+        "industry": "Telecommunication"
+      },
+      {
+        "symbol": "RAILTEL",
+        "industry": "Telecommunication"
+      },
+      {
+        "symbol": "ROUTE",
+        "industry": "Telecommunication"
+      },
+      {
+        "symbol": "STLTECH",
+        "industry": "Telecommunication"
+      },
+      {
+        "symbol": "TATACOMM",
+        "industry": "Telecommunication"
+      },
+      {
+        "symbol": "TTML",
+        "industry": "Telecommunication"
+      },
+      {
+        "symbol": "TEJASNET",
+        "industry": "Telecommunication"
+      },
+      {
+        "symbol": "IDEA",
+        "industry": "Telecommunication"
+      }
+    ],
+    "attempted_at": "2026-12-03T11:22:38.583662+05:30"
   }
 }
