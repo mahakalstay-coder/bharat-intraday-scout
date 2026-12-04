@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-03T17:53:13.683906+05:30",
+  "generated_at": "2026-12-04T16:30:57.641773+05:30",
   "activation": {
     "status": "RESEARCH_ONLY",
-    "sessions": 3,
-    "completed_costed_trades": 13,
-    "all_costed_research_trades": 67,
-    "holdout_trades": 2,
-    "holdout_mean_net_r": -1.2499,
+    "sessions": 4,
+    "completed_costed_trades": 14,
+    "all_costed_research_trades": 81,
+    "holdout_trades": 3,
+    "holdout_mean_net_r": -1.25,
     "holdout_win_rate_pct": 0.0,
-    "holdout_lcb_net_r": -1.2502,
-    "kronos_evaluated": 70,
-    "kronos_direction_accuracy_pct": 40.0,
-    "kronos_mae_pct": 0.414,
+    "holdout_lcb_net_r": -1.2501,
+    "kronos_evaluated": 79,
+    "kronos_direction_accuracy_pct": 40.5,
+    "kronos_mae_pct": 0.411,
     "minimum_rvol_for_validated_alert": 1.8,
     "rvol_tuning": null,
     "checks": {
@@ -26,554 +26,530 @@
     "notes": "Paper evidence, not certainty. 10-14 trading days is a review milestone, not a guaranteed activation."
   },
   "validated_features": {
-    "at": "2026-12-03T17:53:12.954360+05:30",
-    "sessions": 6,
-    "samples": 67,
+    "at": "2026-12-04T16:30:56.760190+05:30",
+    "sessions": 7,
+    "samples": 81,
     "positive": {},
     "negative": {},
     "method": "screen on train (singles + pairs), confirm on later holdout with multiple-testing-adjusted t threshold",
     "status": "collecting"
   },
   "mirror_study": {
-    "pairs": 67,
+    "pairs": 81,
     "status": "evaluated",
     "min_pairs": 30,
-    "original_mean_net_r": -0.226,
-    "mirror_mean_net_r": -0.023,
-    "direction_edge_r": -0.203,
-    "original_beats_mirror_pct": 49.3,
-    "both_stopped_pct": 7.5,
-    "edge_lower_bound_r": -0.447,
+    "original_mean_net_r": -0.298,
+    "mirror_mean_net_r": -0.018,
+    "direction_edge_r": -0.28,
+    "original_beats_mirror_pct": 43.2,
+    "both_stopped_pct": 8.6,
+    "edge_lower_bound_r": -0.491,
     "reading": "No directional edge: the opposite trade does as well or better. The setup finds movement, not direction.",
     "approved_only": {
-      "pairs": 11,
+      "pairs": 12,
       "status": "collecting",
       "min_pairs": 15,
-      "original_mean_net_r": -0.417,
-      "mirror_mean_net_r": 0.402,
-      "direction_edge_r": -0.82,
-      "original_beats_mirror_pct": 36.4,
+      "original_mean_net_r": -0.487,
+      "mirror_mean_net_r": 0.445,
+      "direction_edge_r": -0.932,
+      "original_beats_mirror_pct": 33.3,
       "both_stopped_pct": 0.0,
-      "edge_lower_bound_r": -1.487
+      "edge_lower_bound_r": -1.532
     }
   },
   "graded_watch_today": [
     {
-      "symbol": "LUMAXTECH",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.14
-    },
-    {
-      "symbol": "SAMBHV",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.58
-    },
-    {
-      "symbol": "LENSKART",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.06
-    },
-    {
-      "symbol": "ITI",
-      "day": "2026-12-03",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.87
-    },
-    {
-      "symbol": "MOBIKWIK",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.07
-    },
-    {
-      "symbol": "APTUS",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.1
-    },
-    {
-      "symbol": "CARTRADE",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.42
-    },
-    {
-      "symbol": "KPIGREEN",
-      "day": "2026-12-03",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.57
-    },
-    {
-      "symbol": "ENGINERSIN",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.57
-    },
-    {
-      "symbol": "APOLLO",
-      "day": "2026-12-03",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.08
-    },
-    {
-      "symbol": "TMCV",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.01
-    },
-    {
       "symbol": "ABREL",
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.37
+      "max_favorable_pct": 1.39
     },
     {
-      "symbol": "MVELECTRO",
-      "day": "2026-12-03",
+      "symbol": "DHOOTTRANS",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.24
-    },
-    {
-      "symbol": "GOKEX",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.38
+      "max_favorable_pct": 0.09
     },
     {
       "symbol": "SKYWAYS",
-      "day": "2026-12-03",
+      "day": "2026-12-04",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 9.11
+    },
+    {
+      "symbol": "GOKEX",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.59
+      "max_favorable_pct": 0.41
+    },
+    {
+      "symbol": "ZEEL",
+      "day": "2026-12-04",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 2.56
+    },
+    {
+      "symbol": "ENTERO",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.17
+    },
+    {
+      "symbol": "TMCV",
+      "day": "2026-12-04",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 4.87
+    },
+    {
+      "symbol": "CARTRADE",
+      "day": "2026-12-04",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 4.45
     },
     {
       "symbol": "AARTIDRUGS",
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.47
+      "max_favorable_pct": 1.35
     },
     {
-      "symbol": "PFOCUS",
-      "day": "2026-12-03",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.05
-    },
-    {
-      "symbol": "RAYMOND",
-      "day": "2026-12-03",
+      "symbol": "LUMAXTECH",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.92
+      "max_favorable_pct": 0.46
     },
     {
-      "symbol": "KISSHT",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.8
-    },
-    {
-      "symbol": "TEXRAIL",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.36
-    },
-    {
-      "symbol": "SYMBIOTEC",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.77
-    },
-    {
-      "symbol": "MARINE",
-      "day": "2026-12-03",
+      "symbol": "63MOONS",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 1.05
     },
     {
-      "symbol": "RAIN",
-      "day": "2026-12-03",
+      "symbol": "MOLBIO",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.74
+      "max_favorable_pct": 0.32
     },
     {
-      "symbol": "AEGISLOG",
-      "day": "2026-12-03",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.27
+      "symbol": "SAMBHV",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.23
+    },
+    {
+      "symbol": "ECLERX",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.27
     },
     {
       "symbol": "VIKRAMSOLR",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.53
-    },
-    {
-      "symbol": "ZEEL",
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.23
+      "max_favorable_pct": 6.75
     },
     {
-      "symbol": "SHADOWFAX",
-      "day": "2026-12-03",
+      "symbol": "MEESHO",
+      "day": "2026-12-04",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 2.64
+    },
+    {
+      "symbol": "KISSHT",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.22
+      "max_favorable_pct": 0.44
+    },
+    {
+      "symbol": "KROSS",
+      "day": "2026-12-04",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 2.41
+    },
+    {
+      "symbol": "RAIN",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.39
+    },
+    {
+      "symbol": "KMEW",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.98
+    },
+    {
+      "symbol": "KDDL",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.82
+    },
+    {
+      "symbol": "LGEINDIA",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.25
+    },
+    {
+      "symbol": "WELCORP",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.78
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.02
+    },
+    {
+      "symbol": "THYROCARE",
+      "day": "2026-12-04",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 2.47
+    },
+    {
+      "symbol": "LENSKART",
+      "day": "2026-12-04",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 2.67
+    },
+    {
+      "symbol": "RBA",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.62
     },
     {
       "symbol": "SHANTIGOLD",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.17
-    },
-    {
-      "symbol": "EBGNG",
-      "day": "2026-12-03",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.93
-    },
-    {
-      "symbol": "BLUESTONE",
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 1.41
     },
     {
+      "symbol": "KPIGREEN",
+      "day": "2026-12-04",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 2.37
+    },
+    {
+      "symbol": "YATRA",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.59
+    },
+    {
+      "symbol": "PFOCUS",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.3
+    },
+    {
+      "symbol": "SUNTV",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.86
+    },
+    {
+      "symbol": "POONAWALLA",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.13
+    },
+    {
+      "symbol": "IOLCP",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.11
+    },
+    {
       "symbol": "HINDOILEXP",
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.53
+      "max_favorable_pct": 0.29
     },
     {
-      "symbol": "RBA",
-      "day": "2026-12-03",
+      "symbol": "APTUS",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.6
+      "max_favorable_pct": 1.53
     },
     {
-      "symbol": "NEOGEN",
-      "day": "2026-12-03",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.79
-    },
-    {
-      "symbol": "KROSS",
-      "day": "2026-12-03",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.22
-    },
-    {
-      "symbol": "LGEINDIA",
-      "day": "2026-12-03",
+      "symbol": "BLUESTONE",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.54
+      "max_favorable_pct": 1.62
     },
     {
-      "symbol": "GROWW",
-      "day": "2026-12-03",
+      "symbol": "SYMBIOTEC",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.12
+      "max_favorable_pct": 1.54
     },
     {
-      "symbol": "ENTERO",
-      "day": "2026-12-03",
+      "symbol": "ITI",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.21
+    },
+    {
+      "symbol": "MOBIKWIK",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.51
+    },
+    {
+      "symbol": "APOLLO",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 0.07
     },
     {
-      "symbol": "THOMASCOOK",
-      "day": "2026-12-03",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 6.8
+      "symbol": "TANLA",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.78
     },
     {
-      "symbol": "POONAWALLA",
-      "day": "2026-12-03",
+      "symbol": "UGROCAP",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.38
+      "max_favorable_pct": 0.69
     },
     {
-      "symbol": "ECLERX",
-      "day": "2026-12-03",
+      "symbol": "KIRLOSENG",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.01
-    },
-    {
-      "symbol": "RUBICON",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.19
+      "max_favorable_pct": 0.7
     },
     {
       "symbol": "SAILIFE",
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.92
+      "max_favorable_pct": 0.62
     },
     {
-      "symbol": "MSTCLTD",
-      "day": "2026-12-03",
+      "symbol": "INDIAGLYCO",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.45
+      "max_favorable_pct": 1.83
     },
     {
-      "symbol": "DCXINDIA",
-      "day": "2026-12-03",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.94
-    },
-    {
-      "symbol": "AJMERA",
-      "day": "2026-12-03",
+      "symbol": "UNIMECH",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": -0.03
+      "max_favorable_pct": 1.66
     },
     {
       "symbol": "ROLEXRINGS",
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.06
+      "max_favorable_pct": 0.15
     },
     {
-      "symbol": "INDOMIM",
-      "day": "2026-12-03",
+      "symbol": "E2E",
+      "day": "2026-12-04",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.15
+    },
+    {
+      "symbol": "MSTCLTD",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 0.65
     },
     {
-      "symbol": "UNIMECH",
-      "day": "2026-12-03",
+      "symbol": "EBGNG",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.88
+      "max_favorable_pct": 1.24
     },
     {
-      "symbol": "SUPRIYA",
-      "day": "2026-12-03",
+      "symbol": "JYOTICNC",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.52
+      "max_favorable_pct": 1.99
     },
     {
-      "symbol": "IOLCP",
-      "day": "2026-12-03",
+      "symbol": "MVELECTRO",
+      "day": "2026-12-04",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.77
-    },
-    {
-      "symbol": "AGIIL",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.23
-    },
-    {
-      "symbol": "DHOOTTRANS",
-      "day": "2026-12-03",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.21
+      "max_favorable_pct": 0.85
     }
   ],
   "graded_kronos_today": [
     {
-      "symbol": "CGPOWER",
-      "actual_pct": -0.084,
-      "predicted_pct": 0.047,
-      "correct": false
+      "symbol": "SHRIRAMFIN",
+      "actual_pct": 1.018,
+      "predicted_pct": 0.346,
+      "correct": true
     },
     {
       "symbol": "INDUSINDBK",
-      "actual_pct": -0.292,
-      "predicted_pct": -0.044,
+      "actual_pct": 1.199,
+      "predicted_pct": 0.615,
       "correct": true
-    },
-    {
-      "symbol": "CANBK",
-      "actual_pct": -0.751,
-      "predicted_pct": -0.022,
-      "correct": true
-    },
-    {
-      "symbol": "CANBK",
-      "actual_pct": -0.357,
-      "predicted_pct": 0.016,
-      "correct": false
-    },
-    {
-      "symbol": "BAJFINANCE",
-      "actual_pct": 0.074,
-      "predicted_pct": -0.059,
-      "correct": false
-    },
-    {
-      "symbol": "ENGINERSIN",
-      "actual_pct": 0.048,
-      "predicted_pct": -0.012,
-      "correct": false
-    },
-    {
-      "symbol": "KIRLOSENG",
-      "actual_pct": -0.054,
-      "predicted_pct": -0.044,
-      "correct": true
-    },
-    {
-      "symbol": "RAIN",
-      "actual_pct": 1.227,
-      "predicted_pct": -0.106,
-      "correct": false
-    },
-    {
-      "symbol": "REDINGTON",
-      "actual_pct": 0.365,
-      "predicted_pct": -0.069,
-      "correct": false
-    },
-    {
-      "symbol": "IIFL",
-      "actual_pct": -0.117,
-      "predicted_pct": 0.005,
-      "correct": false
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "actual_pct": -0.353,
-      "predicted_pct": 0.011,
-      "correct": false
     },
     {
       "symbol": "63MOONS",
-      "actual_pct": -0.017,
-      "predicted_pct": -0.118,
-      "correct": true
-    },
-    {
-      "symbol": "AEROFLEX",
-      "actual_pct": -0.186,
-      "predicted_pct": -0.04,
-      "correct": true
-    },
-    {
-      "symbol": "NEOGEN",
-      "actual_pct": 0.908,
-      "predicted_pct": -0.102,
+      "actual_pct": -0.068,
+      "predicted_pct": 0.117,
       "correct": false
+    },
+    {
+      "symbol": "DIXON",
+      "actual_pct": 0.197,
+      "predicted_pct": -0.05,
+      "correct": false
+    },
+    {
+      "symbol": "POLYCAB",
+      "actual_pct": -0.095,
+      "predicted_pct": 0.11,
+      "correct": false
+    },
+    {
+      "symbol": "ENTERO",
+      "actual_pct": 0.13,
+      "predicted_pct": 0.071,
+      "correct": true
+    },
+    {
+      "symbol": "INTELLECT",
+      "actual_pct": 0.513,
+      "predicted_pct": -0.08,
+      "correct": false
+    },
+    {
+      "symbol": "SKYGOLD",
+      "actual_pct": 0.333,
+      "predicted_pct": -0.179,
+      "correct": false
+    },
+    {
+      "symbol": "UNIONBANK",
+      "actual_pct": -0.439,
+      "predicted_pct": -0.015,
+      "correct": true
     }
   ],
   "paired_forecasts": {
-    "n": 69,
-    "kronos_direction_pct": 37.7,
-    "kronos_mae_pct": 0.418,
-    "drift_direction_pct": 43.5,
-    "drift_mae_pct": 0.558
+    "n": 78,
+    "kronos_direction_pct": 38.5,
+    "kronos_mae_pct": 0.415,
+    "drift_direction_pct": 41.0,
+    "drift_mae_pct": 0.586
   },
   "target_hit_study": {
     "status": "collecting",
     "paper_only": true,
-    "samples": 67,
-    "sessions": 6,
-    "hits": 6
+    "samples": 81,
+    "sessions": 7,
+    "hits": 7
   },
   "watch_totals": {
-    "PENDING": 271,
-    "DID_NOT_REACH_2PCT": 236,
-    "REACHED_2PCT": 47
+    "PENDING": 339,
+    "DID_NOT_REACH_2PCT": 279,
+    "REACHED_2PCT": 57
   },
   "indicator_scorecard": {
     "F1_BB_KELTNER_SQUEEZE_5M": {
-      "n": 56,
-      "mean_net_r": -0.268,
-      "win_pct": 35.7,
+      "n": 63,
+      "mean_net_r": -0.282,
+      "win_pct": 34.9,
       "note": "conditional association only; not proof that the formula caused returns"
     },
     "F2_ORB_15M_RVOL_IGNITION": {
-      "n": 47,
-      "mean_net_r": -0.277,
-      "win_pct": 36.2,
+      "n": 60,
+      "mean_net_r": -0.345,
+      "win_pct": 31.7,
       "note": "conditional association only; not proof that the formula caused returns"
     },
     "F3_VWAP_MFI_ACCUMULATION": {
-      "n": 67,
-      "mean_net_r": -0.226,
-      "win_pct": 37.3,
+      "n": 81,
+      "mean_net_r": -0.298,
+      "win_pct": 33.3,
       "note": "conditional association only; not proof that the formula caused returns"
     },
     "F4_ADX_SUPERTREND_ACCEL": {
-      "n": 36,
-      "mean_net_r": -0.119,
-      "win_pct": 38.9,
+      "n": 46,
+      "mean_net_r": -0.179,
+      "win_pct": 34.8,
       "note": "conditional association only; not proof that the formula caused returns"
     },
     "F5_MTF_5M_15M_MACD_RSI": {
-      "n": 34,
-      "mean_net_r": -0.173,
-      "win_pct": 38.2,
+      "n": 40,
+      "mean_net_r": -0.261,
+      "win_pct": 35.0,
       "note": "conditional association only; not proof that the formula caused returns"
     },
     "F6_MULTIDAY_CHANNEL_BREAK": {
-      "n": 59,
-      "mean_net_r": -0.227,
-      "win_pct": 39.0,
+      "n": 72,
+      "mean_net_r": -0.293,
+      "win_pct": 34.7,
       "note": "conditional association only; not proof that the formula caused returns"
     }
   },
   "feature_scorecard": {
     "ADX < 25": {
-      "n": 37,
-      "mean_net_r": -0.415,
-      "win_pct": 32.4
+      "n": 41,
+      "mean_net_r": -0.344,
+      "win_pct": 34.1
     },
     "ADX >= 25": {
-      "n": 30,
-      "mean_net_r": 0.007,
-      "win_pct": 43.3
+      "n": 40,
+      "mean_net_r": -0.25,
+      "win_pct": 32.5
     },
     "Afternoon setup": {
-      "n": 62,
-      "mean_net_r": -0.257,
-      "win_pct": 37.1
+      "n": 73,
+      "mean_net_r": -0.303,
+      "win_pct": 34.2
     },
     "Ahead of industry peers": {
-      "n": 53,
-      "mean_net_r": -0.298,
-      "win_pct": 34.0
+      "n": 62,
+      "mean_net_r": -0.322,
+      "win_pct": 32.3
     },
     "BB compression <= 1.6%": {
-      "n": 43,
-      "mean_net_r": -0.175,
-      "win_pct": 39.5
+      "n": 49,
+      "mean_net_r": -0.236,
+      "win_pct": 36.7
     },
     "BB width > 1.6%": {
-      "n": 24,
-      "mean_net_r": -0.319,
-      "win_pct": 33.3
+      "n": 32,
+      "mean_net_r": -0.392,
+      "win_pct": 28.1
     },
     "Behind industry peers": {
-      "n": 8,
-      "mean_net_r": -0.01,
-      "win_pct": 37.5
+      "n": 10,
+      "mean_net_r": -0.284,
+      "win_pct": 30.0
     },
     "Body: normal": {
-      "n": 24,
-      "mean_net_r": -0.588,
-      "win_pct": 25.0
+      "n": 35,
+      "mean_net_r": -0.731,
+      "win_pct": 17.1
     },
     "Body: strong (>= 1.5x avg)": {
-      "n": 36,
-      "mean_net_r": -0.056,
-      "win_pct": 41.7
+      "n": 38,
+      "mean_net_r": -0.059,
+      "win_pct": 42.1
     },
     "Body: weak (< 0.6x avg)": {
-      "n": 7,
-      "mean_net_r": 0.137,
-      "win_pct": 57.1
+      "n": 8,
+      "mean_net_r": 0.463,
+      "win_pct": 62.5
     },
     "Candle: bearish_engulfing": {
-      "n": 3,
-      "mean_net_r": -0.961,
+      "n": 6,
+      "mean_net_r": -0.936,
       "win_pct": 0.0
     },
     "Candle: bullish_engulfing": {
-      "n": 9,
-      "mean_net_r": -0.258,
-      "win_pct": 33.3
+      "n": 10,
+      "mean_net_r": -0.267,
+      "win_pct": 30.0
     },
     "Candle: evening_star": {
       "n": 1,
@@ -581,9 +557,9 @@
       "win_pct": 100.0
     },
     "Candle: inside_bar": {
-      "n": 6,
-      "mean_net_r": -0.946,
-      "win_pct": 16.7
+      "n": 7,
+      "mean_net_r": -0.99,
+      "win_pct": 14.3
     },
     "Candle: marubozu_bear": {
       "n": 5,
@@ -601,44 +577,44 @@
       "win_pct": 50.0
     },
     "Candles confirms side": {
-      "n": 23,
-      "mean_net_r": -0.092,
-      "win_pct": 39.1
+      "n": 27,
+      "mean_net_r": -0.192,
+      "win_pct": 33.3
     },
     "Chart pattern against side": {
-      "n": 16,
-      "mean_net_r": -0.306,
-      "win_pct": 31.2
+      "n": 19,
+      "mean_net_r": -0.46,
+      "win_pct": 26.3
     },
     "Chart pattern confirms side": {
-      "n": 43,
-      "mean_net_r": -0.245,
-      "win_pct": 39.5
+      "n": 53,
+      "mean_net_r": -0.289,
+      "win_pct": 35.8
     },
     "Chased (day move > 2.8%)": {
-      "n": 24,
-      "mean_net_r": -0.342,
-      "win_pct": 37.5
+      "n": 27,
+      "mean_net_r": -0.355,
+      "win_pct": 37.0
     },
     "Combo: FVG/OB retest + volume profile": {
-      "n": 12,
-      "mean_net_r": -0.694,
-      "win_pct": 16.7
+      "n": 15,
+      "mean_net_r": -0.526,
+      "win_pct": 20.0
     },
     "Combo: candle + level confirm": {
-      "n": 13,
-      "mean_net_r": 0.126,
-      "win_pct": 38.5
+      "n": 16,
+      "mean_net_r": -0.018,
+      "win_pct": 31.2
     },
     "Combo: level + FVG/OB retest": {
-      "n": 9,
-      "mean_net_r": -0.34,
+      "n": 12,
+      "mean_net_r": -0.218,
       "win_pct": 33.3
     },
     "Combo: pattern + trend stack": {
-      "n": 40,
-      "mean_net_r": -0.205,
-      "win_pct": 40.0
+      "n": 48,
+      "mean_net_r": -0.216,
+      "win_pct": 37.5
     },
     "Combo: wick rejection at level": {
       "n": 1,
@@ -646,59 +622,64 @@
       "win_pct": 0.0
     },
     "EMA trend stack confirms side": {
-      "n": 63,
-      "mean_net_r": -0.205,
-      "win_pct": 36.5
+      "n": 75,
+      "mean_net_r": -0.257,
+      "win_pct": 33.3
     },
     "FVG/Order block against side": {
-      "n": 8,
-      "mean_net_r": -0.369,
-      "win_pct": 37.5
+      "n": 9,
+      "mean_net_r": -0.506,
+      "win_pct": 33.3
     },
     "FVG/Order block confirms side": {
-      "n": 16,
-      "mean_net_r": -0.738,
-      "win_pct": 18.8
+      "n": 19,
+      "mean_net_r": -0.598,
+      "win_pct": 21.1
     },
     "Kronos aligned": {
-      "n": 14,
-      "mean_net_r": -0.354,
-      "win_pct": 28.6
+      "n": 16,
+      "mean_net_r": -0.466,
+      "win_pct": 25.0
     },
     "Kronos unavailable/misaligned": {
-      "n": 53,
-      "mean_net_r": -0.192,
-      "win_pct": 39.6
+      "n": 65,
+      "mean_net_r": -0.256,
+      "win_pct": 35.4
     },
     "Level: at resistance": {
-      "n": 33,
-      "mean_net_r": -0.085,
-      "win_pct": 42.4
-    },
-    "Level: at support": {
-      "n": 35,
-      "mean_net_r": -0.171,
-      "win_pct": 40.0
-    },
-    "MFI < 65": {
       "n": 43,
-      "mean_net_r": -0.256,
+      "mean_net_r": -0.212,
       "win_pct": 34.9
     },
+    "Level: at support": {
+      "n": 46,
+      "mean_net_r": -0.265,
+      "win_pct": 34.8
+    },
+    "MFI < 65": {
+      "n": 51,
+      "mean_net_r": -0.383,
+      "win_pct": 29.4
+    },
     "MFI >= 65": {
-      "n": 24,
-      "mean_net_r": -0.173,
-      "win_pct": 41.7
+      "n": 30,
+      "mean_net_r": -0.152,
+      "win_pct": 40.0
     },
     "Midday window (10:00-13:00)": {
-      "n": 43,
-      "mean_net_r": -0.399,
-      "win_pct": 30.2
+      "n": 54,
+      "mean_net_r": -0.429,
+      "win_pct": 27.8
     },
     "Morning setup": {
-      "n": 5,
-      "mean_net_r": 0.153,
-      "win_pct": 40.0
+      "n": 8,
+      "mean_net_r": -0.249,
+      "win_pct": 25.0
+    },
+    "News against side": {
+      "n": 1,
+      "mean_net_r": -0.328,
+      "win_pct": 0.0
     },
     "News confirms side": {
       "n": 1,
@@ -711,8 +692,8 @@
       "win_pct": 33.3
     },
     "News event: results": {
-      "n": 4,
-      "mean_net_r": -1.246,
+      "n": 5,
+      "mean_net_r": -1.062,
       "win_pct": 0.0
     },
     "News: Neutral": {
@@ -721,13 +702,13 @@
       "win_pct": 15.4
     },
     "News: None": {
-      "n": 35,
-      "mean_net_r": -0.193,
-      "win_pct": 40.0
+      "n": 38,
+      "mean_net_r": -0.285,
+      "win_pct": 36.8
     },
     "News: Positive": {
-      "n": 1,
-      "mean_net_r": -1.25,
+      "n": 2,
+      "mean_net_r": -0.789,
       "win_pct": 0.0
     },
     "News: fresh (< 6h)": {
@@ -741,34 +722,34 @@
       "win_pct": 36.4
     },
     "Nifty FLAT": {
-      "n": 1,
-      "mean_net_r": -1.25,
-      "win_pct": 0.0
+      "n": 9,
+      "mean_net_r": -0.834,
+      "win_pct": 11.1
     },
     "Nifty UP": {
-      "n": 22,
-      "mean_net_r": -0.3,
-      "win_pct": 40.9
+      "n": 28,
+      "mean_net_r": -0.332,
+      "win_pct": 35.7
     },
     "Not chased (day move <= 2.8%)": {
-      "n": 43,
-      "mean_net_r": -0.162,
-      "win_pct": 37.2
+      "n": 54,
+      "mean_net_r": -0.269,
+      "win_pct": 31.5
     },
     "OBV+VWAP flow confirms side": {
-      "n": 53,
-      "mean_net_r": -0.108,
-      "win_pct": 43.4
+      "n": 65,
+      "mean_net_r": -0.181,
+      "win_pct": 38.5
     },
     "Pattern: ascending_triangle": {
-      "n": 10,
-      "mean_net_r": -0.157,
-      "win_pct": 40.0
+      "n": 14,
+      "mean_net_r": -0.191,
+      "win_pct": 35.7
     },
     "Pattern: descending_triangle": {
-      "n": 14,
-      "mean_net_r": -0.53,
-      "win_pct": 21.4
+      "n": 17,
+      "mean_net_r": -0.672,
+      "win_pct": 17.6
     },
     "Pattern: double_bottom_breakout": {
       "n": 9,
@@ -776,9 +757,9 @@
       "win_pct": 11.1
     },
     "Pattern: double_bottom_forming": {
-      "n": 9,
-      "mean_net_r": -0.502,
-      "win_pct": 22.2
+      "n": 10,
+      "mean_net_r": -0.612,
+      "win_pct": 20.0
     },
     "Pattern: double_top_breakdown": {
       "n": 1,
@@ -786,14 +767,14 @@
       "win_pct": 100.0
     },
     "Pattern: double_top_forming": {
-      "n": 14,
-      "mean_net_r": -0.102,
-      "win_pct": 42.9
+      "n": 15,
+      "mean_net_r": -0.185,
+      "win_pct": 40.0
     },
     "Pattern: downtrend_structure": {
-      "n": 16,
-      "mean_net_r": 0.009,
-      "win_pct": 43.8
+      "n": 18,
+      "mean_net_r": -0.099,
+      "win_pct": 38.9
     },
     "Pattern: inverse_head_shoulders_breakout": {
       "n": 1,
@@ -801,54 +782,54 @@
       "win_pct": 0.0
     },
     "Pattern: near_resistance": {
-      "n": 36,
-      "mean_net_r": -0.295,
-      "win_pct": 33.3
+      "n": 43,
+      "mean_net_r": -0.351,
+      "win_pct": 30.2
     },
     "Pattern: near_support": {
-      "n": 27,
-      "mean_net_r": -0.074,
-      "win_pct": 40.7
+      "n": 32,
+      "mean_net_r": -0.147,
+      "win_pct": 37.5
     },
     "Pattern: range_breakdown": {
-      "n": 6,
-      "mean_net_r": -0.389,
-      "win_pct": 16.7
+      "n": 7,
+      "mean_net_r": -0.562,
+      "win_pct": 14.3
     },
     "Pattern: range_breakout_up": {
-      "n": 12,
-      "mean_net_r": -0.418,
-      "win_pct": 41.7
+      "n": 13,
+      "mean_net_r": -0.3,
+      "win_pct": 46.2
     },
     "Pattern: tight_consolidation": {
-      "n": 5,
-      "mean_net_r": -0.377,
-      "win_pct": 20.0
-    },
-    "Pattern: uptrend_structure": {
-      "n": 22,
-      "mean_net_r": -0.352,
-      "win_pct": 36.4
-    },
-    "Prev-day level: ABOVE_PDH": {
-      "n": 35,
-      "mean_net_r": -0.256,
-      "win_pct": 37.1
-    },
-    "Prev-day level: BELOW_PDL": {
       "n": 9,
-      "mean_net_r": -0.371,
+      "mean_net_r": -0.259,
       "win_pct": 22.2
     },
+    "Pattern: uptrend_structure": {
+      "n": 28,
+      "mean_net_r": -0.376,
+      "win_pct": 32.1
+    },
+    "Prev-day level: ABOVE_PDH": {
+      "n": 40,
+      "mean_net_r": -0.201,
+      "win_pct": 37.5
+    },
+    "Prev-day level: BELOW_PDL": {
+      "n": 14,
+      "mean_net_r": -0.613,
+      "win_pct": 14.3
+    },
     "Pro conflicts >= 2": {
-      "n": 26,
-      "mean_net_r": -0.165,
-      "win_pct": 42.3
+      "n": 34,
+      "mean_net_r": -0.292,
+      "win_pct": 35.3
     },
     "Pro confluence 3 of 7": {
-      "n": 12,
-      "mean_net_r": -0.098,
-      "win_pct": 50.0
+      "n": 14,
+      "mean_net_r": -0.269,
+      "win_pct": 42.9
     },
     "Pro confluence <= 2 of 7": {
       "n": 3,
@@ -856,39 +837,39 @@
       "win_pct": 0.0
     },
     "Pro confluence >= 4 of 7": {
-      "n": 52,
-      "mean_net_r": -0.213,
-      "win_pct": 36.5
+      "n": 64,
+      "mean_net_r": -0.272,
+      "win_pct": 32.8
     },
     "RSI < 65": {
-      "n": 49,
-      "mean_net_r": -0.235,
-      "win_pct": 34.7
+      "n": 59,
+      "mean_net_r": -0.33,
+      "win_pct": 30.5
     },
     "RSI >= 65": {
-      "n": 18,
-      "mean_net_r": -0.201,
-      "win_pct": 44.4
+      "n": 22,
+      "mean_net_r": -0.211,
+      "win_pct": 40.9
     },
     "RVOL 1.5-2x": {
-      "n": 9,
-      "mean_net_r": -0.364,
+      "n": 12,
+      "mean_net_r": -0.186,
       "win_pct": 33.3
     },
     "RVOL < 2.2x": {
-      "n": 21,
-      "mean_net_r": -0.326,
-      "win_pct": 33.3
+      "n": 26,
+      "mean_net_r": -0.323,
+      "win_pct": 30.8
     },
     "RVOL >= 2.2x": {
-      "n": 46,
-      "mean_net_r": -0.18,
-      "win_pct": 39.1
+      "n": 55,
+      "mean_net_r": -0.286,
+      "win_pct": 34.5
     },
     "RVOL >= 2x": {
-      "n": 55,
-      "mean_net_r": -0.181,
-      "win_pct": 38.2
+      "n": 66,
+      "mean_net_r": -0.303,
+      "win_pct": 33.3
     },
     "RVOL below 1.5x": {
       "n": 3,
@@ -896,19 +877,19 @@
       "win_pct": 33.3
     },
     "Session RVOL < 1.5x": {
-      "n": 36,
-      "mean_net_r": 0.07,
-      "win_pct": 52.8
+      "n": 43,
+      "mean_net_r": -0.114,
+      "win_pct": 44.2
     },
     "Session RVOL >= 1.5x": {
-      "n": 31,
-      "mean_net_r": -0.571,
-      "win_pct": 19.4
+      "n": 38,
+      "mean_net_r": -0.505,
+      "win_pct": 21.1
     },
     "SmartMoney: bearish FVG retest": {
-      "n": 7,
-      "mean_net_r": -0.168,
-      "win_pct": 28.6
+      "n": 8,
+      "mean_net_r": -0.188,
+      "win_pct": 25.0
     },
     "SmartMoney: bearish order block retest": {
       "n": 2,
@@ -916,9 +897,9 @@
       "win_pct": 0.0
     },
     "SmartMoney: bullish FVG retest": {
-      "n": 15,
-      "mean_net_r": -0.739,
-      "win_pct": 26.7
+      "n": 18,
+      "mean_net_r": -0.662,
+      "win_pct": 27.8
     },
     "SmartMoney: bullish order block retest": {
       "n": 4,
@@ -931,34 +912,34 @@
       "win_pct": 0.0
     },
     "Support/resistance confirms side": {
-      "n": 40,
-      "mean_net_r": -0.124,
-      "win_pct": 40.0
+      "n": 52,
+      "mean_net_r": -0.221,
+      "win_pct": 34.6
     },
     "VIX NORMAL": {
-      "n": 67,
-      "mean_net_r": -0.226,
-      "win_pct": 37.3
+      "n": 81,
+      "mean_net_r": -0.298,
+      "win_pct": 33.3
     },
     "Value area: Above Value": {
-      "n": 32,
-      "mean_net_r": -0.21,
-      "win_pct": 40.6
+      "n": 37,
+      "mean_net_r": -0.156,
+      "win_pct": 40.5
     },
     "Value area: Below Value": {
-      "n": 5,
-      "mean_net_r": -0.615,
-      "win_pct": 20.0
+      "n": 10,
+      "mean_net_r": -0.831,
+      "win_pct": 10.0
     },
     "Value area: Inside Value": {
-      "n": 30,
-      "mean_net_r": -0.179,
-      "win_pct": 36.7
+      "n": 34,
+      "mean_net_r": -0.294,
+      "win_pct": 32.4
     },
     "Volume profile confirms side": {
-      "n": 60,
-      "mean_net_r": -0.181,
-      "win_pct": 38.3
+      "n": 73,
+      "mean_net_r": -0.254,
+      "win_pct": 34.2
     },
     "Wick: upper wick rejection": {
       "n": 1,
@@ -967,217 +948,6 @@
     }
   },
   "latest_trade_explanations": [
-    {
-      "date": "2026-12-01",
-      "symbol": "ESDS",
-      "side": "SELL",
-      "result": "EOD_WIN",
-      "net_r": -0.022,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "broad session-volume participation",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "Kronos direction wrong",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-01",
-      "symbol": "STYLEBAAZA",
-      "side": "BUY",
-      "result": "EOD_WIN",
-      "net_r": 1.278,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:blocked bucket side:BUY",
-        "net-of-cost paper gain; test repeated setup before weight promotion"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-01",
-      "symbol": "RAIN",
-      "side": "SELL",
-      "result": "EOD_WIN",
-      "net_r": 0.451,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "sector peer outperformance",
-        "Kronos direction wrong",
-        "net-of-cost paper gain; test repeated setup before weight promotion"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-01",
-      "symbol": "AGIIL",
-      "side": "BUY",
-      "result": "EOD_WIN",
-      "net_r": -0.134,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:blocked bucket side:BUY",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "symbol": "SSWL",
-      "side": "SELL",
-      "result": "EOD_WIN",
-      "net_r": -0.095,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "sector peer outperformance",
-        "Kronos direction correct",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "symbol": "AEROFLEX",
-      "side": "BUY",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "broad session-volume participation",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:learned edge +0.04R too low",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "symbol": "KIRLOSENG",
-      "side": "BUY",
-      "result": "EOD_WIN",
-      "net_r": 1.857,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "broad session-volume participation",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:learned edge +0.04R too low",
-        "net-of-cost paper gain; test repeated setup before weight promotion"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "symbol": "SHADOWFAX",
-      "side": "BUY",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "sector peer outperformance",
-        "Kronos direction correct",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "symbol": "IOLCP",
-      "side": "SELL",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "broad session-volume participation",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "Kronos direction correct",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "symbol": "UNIMECH",
-      "side": "BUY",
-      "result": "EOD_WIN",
-      "net_r": 0.887,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "Kronos direction correct",
-        "net-of-cost paper gain; test repeated setup before weight promotion"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "symbol": "MOBIKWIK",
-      "side": "BUY",
-      "result": "STOP",
-      "net_r": -1.249,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "broad session-volume participation",
-        "sector peer outperformance",
-        "Kronos direction wrong",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "symbol": "NEOGEN",
-      "side": "BUY",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:learned edge +0.04R too low",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "symbol": "APOLLO",
-      "side": "BUY",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "Kronos direction correct",
-        "recent news available; catalyst not independently confirmed",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "symbol": "SENORES",
-      "side": "BUY",
-      "result": "EOD_WIN",
-      "net_r": 1.718,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "Kronos direction wrong",
-        "net-of-cost paper gain; test repeated setup before weight promotion"
-      ],
-      "paper_only": true
-    },
     {
       "date": "2026-12-02",
       "symbol": "KROSS",
@@ -1339,6 +1109,210 @@
       "result": "STOP",
       "net_r": -1.25,
       "evidence_tags": [
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "IIFL",
+      "side": "SELL",
+      "result": "STOP",
+      "net_r": -1.156,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "broad session-volume participation",
+        "peer relative weakness",
+        "shadow setup rejected: legacy_learned_gate:learned edge +0.04R too low",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "SAILIFE",
+      "side": "BUY",
+      "result": "STOP",
+      "net_r": -1.25,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "broad session-volume participation",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:BUY|10AM_TO_1PM",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "AEGISLOG",
+      "side": "BUY",
+      "result": "EOD_LOSS",
+      "net_r": -0.348,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:BUY|10AM_TO_1PM",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "APTUS",
+      "side": "SELL",
+      "result": "STOP",
+      "net_r": -1.249,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "tight Bollinger compression",
+        "shadow setup rejected: legacy_learned_gate:learned edge +0.04R too low",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "GROWW",
+      "side": "BUY",
+      "result": "T1",
+      "net_r": 2.745,
+      "evidence_tags": [
+        "broad session-volume participation",
+        "tight Bollinger compression",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:BUY|10AM_TO_1PM",
+        "net-of-cost paper gain; test repeated setup before weight promotion"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "AARTIPHARM",
+      "side": "BUY",
+      "result": "STOP",
+      "net_r": -1.339,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "tight Bollinger compression",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:BUY|10AM_TO_1PM",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "LUMAXTECH",
+      "side": "BUY",
+      "result": "STOP",
+      "net_r": -1.25,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:BUY|10AM_TO_1PM",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "63MOONS",
+      "side": "SELL",
+      "result": "STOP",
+      "net_r": -1.599,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "tight Bollinger compression",
+        "peer relative weakness",
+        "Kronos direction wrong",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "ECLERX",
+      "side": "BUY",
+      "result": "EOD_WIN",
+      "net_r": 1.118,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "broad session-volume participation",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:BUY|10AM_TO_1PM",
+        "net-of-cost paper gain; test repeated setup before weight promotion"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "KROSS",
+      "side": "BUY",
+      "result": "STOP",
+      "net_r": -1.339,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "tight Bollinger compression",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:BUY|10AM_TO_1PM",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "ENTERO",
+      "side": "SELL",
+      "result": "EOD_LOSS",
+      "net_r": -0.328,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "Kronos direction correct",
+        "recent news available; catalyst not independently confirmed",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "INTELLECT",
+      "side": "SELL",
+      "result": "STOP",
+      "net_r": -1.25,
+      "evidence_tags": [
+        "broad session-volume participation",
+        "sector peer outperformance",
+        "Kronos direction wrong",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "LENSKART",
+      "side": "BUY",
+      "result": "EOD_LOSS",
+      "net_r": -0.449,
+      "evidence_tags": [
+        "broad session-volume participation",
+        "shadow setup rejected: legacy_learned_gate:learned edge -0.03R too low",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "SKYGOLD",
+      "side": "SELL",
+      "result": "STOP",
+      "net_r": -1.25,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "broad session-volume participation",
+        "tight Bollinger compression",
+        "sector peer outperformance",
+        "Kronos direction wrong",
         "net-of-cost paper loss; review stop, regime, volume follow-through"
       ],
       "paper_only": true
