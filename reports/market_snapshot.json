@@ -1,681 +1,692 @@
 {
-  "generated_at": "2026-12-08T10:07:26.013068+05:30",
+  "generated_at": "2026-12-08T10:10:12.000521+05:30",
   "scope": "Sampled liquid universe; equal-weight breadth, not official sector indices",
   "requested": 200,
-  "fresh": 199,
-  "classified": 199,
+  "fresh": 200,
+  "classified": 200,
   "stocks": {
     "HDFCBANK": {
       "symbol": "HDFCBANK",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 872.2999877929688,
-      "change_pct": 0.588,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 872.5499877929688,
+      "change_pct": 0.617,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "UNIONBANK",
-          "change_pct": 1.659
+          "change_pct": 1.706
         },
         {
           "symbol": "ICICIBANK",
-          "change_pct": 1.062
+          "change_pct": 1.129
         },
         {
           "symbol": "INDUSINDBK",
-          "change_pct": 0.934
+          "change_pct": 1.095
         },
         {
           "symbol": "CANBK",
-          "change_pct": 0.916
+          "change_pct": 0.788
         },
         {
           "symbol": "PNB",
-          "change_pct": 0.826
-        },
-        {
-          "symbol": "FEDERALBNK",
-          "change_pct": 0.733
+          "change_pct": 0.72
         },
         {
           "symbol": "AXISBANK",
-          "change_pct": 0.624
+          "change_pct": 0.673
         },
         {
           "symbol": "KOTAKBANK",
-          "change_pct": 0.537
+          "change_pct": 0.624
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "change_pct": 0.62
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": -0.117
+      "peer_relative_pct": -0.137
     },
     "ICICIBANK": {
       "symbol": "ICICIBANK",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 1674.5999755859375,
-      "change_pct": 1.062,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1675.699951171875,
+      "change_pct": 1.129,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "UNIONBANK",
-          "change_pct": 1.659
+          "change_pct": 1.706
         },
         {
           "symbol": "INDUSINDBK",
-          "change_pct": 0.934
+          "change_pct": 1.095
         },
         {
           "symbol": "CANBK",
-          "change_pct": 0.916
+          "change_pct": 0.788
         },
         {
           "symbol": "PNB",
-          "change_pct": 0.826
-        },
-        {
-          "symbol": "FEDERALBNK",
-          "change_pct": 0.733
+          "change_pct": 0.72
         },
         {
           "symbol": "AXISBANK",
-          "change_pct": 0.624
-        },
-        {
-          "symbol": "HDFCBANK",
-          "change_pct": 0.588
+          "change_pct": 0.673
         },
         {
           "symbol": "KOTAKBANK",
-          "change_pct": 0.537
+          "change_pct": 0.624
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "change_pct": 0.62
+        },
+        {
+          "symbol": "HDFCBANK",
+          "change_pct": 0.617
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": 0.4
+      "peer_relative_pct": 0.421
     },
     "RELIANCE": {
       "symbol": "RELIANCE",
       "sector": "Energy",
       "industry": "Oil & Gas Refining & Marketing",
-      "price": 1331.300048828125,
-      "change_pct": -0.15,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1331.5999755859375,
+      "change_pct": -0.128,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "AEGISLOG",
-          "change_pct": 0.206
+          "change_pct": 0.412
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -0.356
+      "peer_relative_pct": -0.54
     },
     "SBIN": {
       "symbol": "SBIN",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 1132.800048828125,
-      "change_pct": 0.524,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1133.0999755859375,
+      "change_pct": 0.55,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "UNIONBANK",
-          "change_pct": 1.659
+          "change_pct": 1.706
         },
         {
           "symbol": "ICICIBANK",
-          "change_pct": 1.062
+          "change_pct": 1.129
         },
         {
           "symbol": "INDUSINDBK",
-          "change_pct": 0.934
+          "change_pct": 1.095
         },
         {
           "symbol": "CANBK",
-          "change_pct": 0.916
+          "change_pct": 0.788
         },
         {
           "symbol": "PNB",
-          "change_pct": 0.826
-        },
-        {
-          "symbol": "FEDERALBNK",
-          "change_pct": 0.733
+          "change_pct": 0.72
         },
         {
           "symbol": "AXISBANK",
+          "change_pct": 0.673
+        },
+        {
+          "symbol": "KOTAKBANK",
           "change_pct": 0.624
         },
         {
-          "symbol": "HDFCBANK",
-          "change_pct": 0.588
+          "symbol": "FEDERALBNK",
+          "change_pct": 0.62
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": -0.186
+      "peer_relative_pct": -0.21
     },
     "BSE": {
       "symbol": "BSE",
       "sector": "Financial Services",
       "industry": "Financial Data & Stock Exchanges",
-      "price": 4063.0,
-      "change_pct": -0.17,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 4067.800048828125,
+      "change_pct": -0.052,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "MCX",
-          "change_pct": -0.032
+          "change_pct": 0.216
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -0.138
+      "peer_relative_pct": -0.268
+    },
+    "BHARTIARTL": {
+      "symbol": "BHARTIARTL",
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "price": 2042.699951171875,
+      "change_pct": 0.304,
+      "asof": "2026-12-08T10:05:00+05:30",
+      "peers": [],
+      "peer_count": 0,
+      "peer_relative_pct": null
     },
     "KALYANKJIL": {
       "symbol": "KALYANKJIL",
       "sector": "Consumer Cyclical",
       "industry": "Luxury Goods",
-      "price": 695.0499877929688,
-      "change_pct": 0.995,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 692.0499877929688,
+      "change_pct": 0.559,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "TITAN",
-          "change_pct": 2.511
+          "change_pct": 2.13
         },
         {
           "symbol": "KDDL",
-          "change_pct": -0.217
+          "change_pct": -0.111
         },
         {
           "symbol": "BLUESTONE",
-          "change_pct": -0.402
+          "change_pct": -0.452
         },
         {
           "symbol": "LALITHAA",
-          "change_pct": -1.016
+          "change_pct": -1.0
         },
         {
           "symbol": "SKYGOLD",
-          "change_pct": -1.319
+          "change_pct": -1.081
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": 1.084
+      "peer_relative_pct": 0.662
     },
     "APLAPOLLO": {
       "symbol": "APLAPOLLO",
       "sector": "Basic Materials",
       "industry": "Steel",
-      "price": 1563.300048828125,
-      "change_pct": 0.463,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1562.0,
+      "change_pct": 0.379,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
-          "symbol": "TATASTEEL",
-          "change_pct": 1.505
+          "symbol": "SAMBHV",
+          "change_pct": 1.299
         },
         {
-          "symbol": "SAMBHV",
-          "change_pct": 1.168
+          "symbol": "TATASTEEL",
+          "change_pct": 1.228
         },
         {
           "symbol": "RATNAVEER",
-          "change_pct": 0.579
+          "change_pct": 0.831
         },
         {
           "symbol": "MANINDS",
-          "change_pct": 0.37
+          "change_pct": 0.419
         },
         {
           "symbol": "JSWSTEEL",
-          "change_pct": 0.283
+          "change_pct": 0.149
         },
         {
           "symbol": "WELCORP",
-          "change_pct": -0.925
+          "change_pct": -1.093
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": -0.034
+      "peer_relative_pct": -0.093
     },
     "INFY": {
       "symbol": "INFY",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 1228.5,
-      "change_pct": 0.697,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1227.300048828125,
+      "change_pct": 0.598,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "HCLTECH",
-          "change_pct": 0.199
+          "change_pct": 0.331
         },
         {
           "symbol": "ESDS",
-          "change_pct": -0.213
+          "change_pct": -0.222
         },
         {
           "symbol": "PERSISTENT",
-          "change_pct": -0.404
-        },
-        {
-          "symbol": "TCS",
-          "change_pct": -0.44
+          "change_pct": -0.233
         },
         {
           "symbol": "COFORGE",
-          "change_pct": -0.591
+          "change_pct": -0.351
+        },
+        {
+          "symbol": "TCS",
+          "change_pct": -0.485
         },
         {
           "symbol": "IVALUE",
-          "change_pct": -0.915
+          "change_pct": -0.996
         },
         {
           "symbol": "TECHM",
-          "change_pct": -2.126
+          "change_pct": -2.11
         },
         {
           "symbol": "REDINGTON",
-          "change_pct": -2.494
+          "change_pct": -2.463
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": 1.57
+      "peer_relative_pct": 1.414
     },
     "AXISBANK": {
       "symbol": "AXISBANK",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 1451.300048828125,
-      "change_pct": 0.624,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1452.0,
+      "change_pct": 0.673,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "UNIONBANK",
-          "change_pct": 1.659
+          "change_pct": 1.706
         },
         {
           "symbol": "ICICIBANK",
-          "change_pct": 1.062
+          "change_pct": 1.129
         },
         {
           "symbol": "INDUSINDBK",
-          "change_pct": 0.934
+          "change_pct": 1.095
         },
         {
           "symbol": "CANBK",
-          "change_pct": 0.916
+          "change_pct": 0.788
         },
         {
           "symbol": "PNB",
-          "change_pct": 0.826
-        },
-        {
-          "symbol": "FEDERALBNK",
-          "change_pct": 0.733
-        },
-        {
-          "symbol": "HDFCBANK",
-          "change_pct": 0.588
+          "change_pct": 0.72
         },
         {
           "symbol": "KOTAKBANK",
-          "change_pct": 0.537
+          "change_pct": 0.624
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "change_pct": 0.62
+        },
+        {
+          "symbol": "HDFCBANK",
+          "change_pct": 0.617
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": -0.077
+      "peer_relative_pct": -0.076
     },
     "GROWW": {
       "symbol": "GROWW",
       "sector": "Financial Services",
       "industry": "Capital Markets",
-      "price": 233.25,
-      "change_pct": -0.829,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 234.67999267578125,
+      "change_pct": -0.221,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ANGELONE",
-          "change_pct": -0.39
+          "change_pct": -0.221
         },
         {
           "symbol": "CDSL",
-          "change_pct": -0.424
+          "change_pct": -0.304
         },
         {
           "symbol": "SGFIN",
-          "change_pct": -0.784
+          "change_pct": -0.8
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": -0.296
+      "peer_relative_pct": 0.221
     },
     "BAJFINANCE": {
       "symbol": "BAJFINANCE",
       "sector": "Financial Services",
       "industry": "Credit Services",
-      "price": 1094.199951171875,
-      "change_pct": 1.305,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1097.0,
+      "change_pct": 1.565,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "CHOLAFIN",
-          "change_pct": 3.053
+          "change_pct": 3.485
         },
         {
           "symbol": "SHRIRAMFIN",
-          "change_pct": 2.58
+          "change_pct": 2.853
         },
         {
           "symbol": "MUTHOOTFIN",
-          "change_pct": 2.464
+          "change_pct": 2.672
         },
         {
           "symbol": "UGROCAP",
-          "change_pct": 1.904
+          "change_pct": 1.852
         },
         {
           "symbol": "IIFL",
-          "change_pct": 0.231
+          "change_pct": 0.222
         },
         {
           "symbol": "IREDA",
-          "change_pct": 0.163
+          "change_pct": 0.082
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": -0.427
+      "peer_relative_pct": -0.296
     },
     "M&M": {
       "symbol": "M&M",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "price": 3410.0,
-      "change_pct": 1.187,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 3419.60009765625,
+      "change_pct": 1.472,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ATHERENERG",
-          "change_pct": 3.98
+          "change_pct": 4.141
         },
         {
           "symbol": "HEROMOTOCO",
-          "change_pct": 2.355
+          "change_pct": 2.881
         },
         {
           "symbol": "TVSMOTOR",
-          "change_pct": 1.965
+          "change_pct": 2.104
         },
         {
           "symbol": "EICHERMOT",
-          "change_pct": 1.852
+          "change_pct": 1.994
         },
         {
           "symbol": "TMPV",
-          "change_pct": 1.369
-        },
-        {
-          "symbol": "BAJAJ-AUTO",
-          "change_pct": 0.912
+          "change_pct": 1.349
         },
         {
           "symbol": "MARUTI",
-          "change_pct": 0.683
+          "change_pct": 1.013
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "change_pct": 1.01
         },
         {
           "symbol": "TMCV",
-          "change_pct": 0.118
+          "change_pct": 0.212
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": -0.467
+      "peer_relative_pct": -0.366
     },
     "MCX": {
       "symbol": "MCX",
       "sector": "Financial Services",
       "industry": "Financial Data & Stock Exchanges",
-      "price": 4067.699951171875,
-      "change_pct": -0.032,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 4077.800048828125,
+      "change_pct": 0.216,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "BSE",
-          "change_pct": -0.17
+          "change_pct": -0.052
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 0.138
+      "peer_relative_pct": 0.268
     },
     "COFORGE": {
       "symbol": "COFORGE",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 2235.699951171875,
-      "change_pct": -0.591,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2241.10009765625,
+      "change_pct": -0.351,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "INFY",
-          "change_pct": 0.697
+          "change_pct": 0.598
         },
         {
           "symbol": "HCLTECH",
-          "change_pct": 0.199
+          "change_pct": 0.331
         },
         {
           "symbol": "ESDS",
-          "change_pct": -0.213
+          "change_pct": -0.222
         },
         {
           "symbol": "PERSISTENT",
-          "change_pct": -0.404
+          "change_pct": -0.233
         },
         {
           "symbol": "TCS",
-          "change_pct": -0.44
+          "change_pct": -0.485
         },
         {
           "symbol": "IVALUE",
-          "change_pct": -0.915
+          "change_pct": -0.996
         },
         {
           "symbol": "TECHM",
-          "change_pct": -2.126
+          "change_pct": -2.11
         },
         {
           "symbol": "REDINGTON",
-          "change_pct": -2.494
+          "change_pct": -2.463
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": 0.121
+      "peer_relative_pct": 0.347
     },
     "MARUTI": {
       "symbol": "MARUTI",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "price": 13713.0,
-      "change_pct": 0.683,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 13758.0,
+      "change_pct": 1.013,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ATHERENERG",
-          "change_pct": 3.98
+          "change_pct": 4.141
         },
         {
           "symbol": "HEROMOTOCO",
-          "change_pct": 2.355
+          "change_pct": 2.881
         },
         {
           "symbol": "TVSMOTOR",
-          "change_pct": 1.965
+          "change_pct": 2.104
         },
         {
           "symbol": "EICHERMOT",
-          "change_pct": 1.852
-        },
-        {
-          "symbol": "TMPV",
-          "change_pct": 1.369
+          "change_pct": 1.994
         },
         {
           "symbol": "M&M",
-          "change_pct": 1.187
+          "change_pct": 1.472
+        },
+        {
+          "symbol": "TMPV",
+          "change_pct": 1.349
         },
         {
           "symbol": "BAJAJ-AUTO",
-          "change_pct": 0.912
+          "change_pct": 1.01
         },
         {
           "symbol": "TMCV",
-          "change_pct": 0.118
+          "change_pct": 0.212
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": -1.034
+      "peer_relative_pct": -0.882
     },
     "DIVISLAB": {
       "symbol": "DIVISLAB",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
-      "price": 12955.0,
-      "change_pct": 1.124,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 12952.0,
+      "change_pct": 1.101,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHUKRAMED",
-          "change_pct": 7.03
+          "change_pct": 6.768
         },
         {
           "symbol": "SHILPAMED",
-          "change_pct": 3.347
+          "change_pct": 3.386
         },
         {
           "symbol": "IOLCP",
-          "change_pct": 1.31
+          "change_pct": 1.658
         },
         {
           "symbol": "LAURUSLABS",
-          "change_pct": 0.722
+          "change_pct": 0.787
         },
         {
           "symbol": "SUNPHARMA",
-          "change_pct": 0.429
+          "change_pct": 0.68
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -1.444
+      "peer_relative_pct": -1.555
     },
     "TCS": {
       "symbol": "TCS",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 2646.300048828125,
-      "change_pct": -0.44,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2645.10009765625,
+      "change_pct": -0.485,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "INFY",
-          "change_pct": 0.697
+          "change_pct": 0.598
         },
         {
           "symbol": "HCLTECH",
-          "change_pct": 0.199
+          "change_pct": 0.331
         },
         {
           "symbol": "ESDS",
-          "change_pct": -0.213
+          "change_pct": -0.222
         },
         {
           "symbol": "PERSISTENT",
-          "change_pct": -0.404
+          "change_pct": -0.233
         },
         {
           "symbol": "COFORGE",
-          "change_pct": -0.591
+          "change_pct": -0.351
         },
         {
           "symbol": "IVALUE",
-          "change_pct": -0.915
+          "change_pct": -0.996
         },
         {
           "symbol": "TECHM",
-          "change_pct": -2.126
+          "change_pct": -2.11
         },
         {
           "symbol": "REDINGTON",
-          "change_pct": -2.494
+          "change_pct": -2.463
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": 0.291
+      "peer_relative_pct": 0.196
     },
     "KOTAKBANK": {
       "symbol": "KOTAKBANK",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 523.75,
-      "change_pct": 0.537,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 524.2000122070312,
+      "change_pct": 0.624,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "UNIONBANK",
-          "change_pct": 1.659
+          "change_pct": 1.706
         },
         {
           "symbol": "ICICIBANK",
-          "change_pct": 1.062
+          "change_pct": 1.129
         },
         {
           "symbol": "INDUSINDBK",
-          "change_pct": 0.934
+          "change_pct": 1.095
         },
         {
           "symbol": "CANBK",
-          "change_pct": 0.916
+          "change_pct": 0.788
         },
         {
           "symbol": "PNB",
-          "change_pct": 0.826
-        },
-        {
-          "symbol": "FEDERALBNK",
-          "change_pct": 0.733
+          "change_pct": 0.72
         },
         {
           "symbol": "AXISBANK",
-          "change_pct": 0.624
+          "change_pct": 0.673
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "change_pct": 0.62
         },
         {
           "symbol": "HDFCBANK",
-          "change_pct": 0.588
+          "change_pct": 0.617
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": -0.172
+      "peer_relative_pct": -0.129
     },
     "PAYTM": {
       "symbol": "PAYTM",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "price": 1761.9000244140625,
-      "change_pct": 1.909,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1763.9000244140625,
+      "change_pct": 2.024,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "E2E",
-          "change_pct": 0.0
+          "change_pct": 0.202
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 1.909
+      "peer_relative_pct": 1.822
     },
     "HINDALCO": {
       "symbol": "HINDALCO",
       "sector": "Basic Materials",
       "industry": "Aluminum",
-      "price": 926.8499755859375,
-      "change_pct": 0.761,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 926.2999877929688,
+      "change_pct": 0.701,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -684,25 +695,25 @@
       "symbol": "LT",
       "sector": "Industrials",
       "industry": "Engineering & Construction",
-      "price": 4168.60009765625,
-      "change_pct": 0.669,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 4174.2001953125,
+      "change_pct": 0.804,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "CEMPRO",
-          "change_pct": 1.139
+          "change_pct": 1.389
         },
         {
           "symbol": "GLASSWALL",
-          "change_pct": -0.314
+          "change_pct": -0.353
         },
         {
           "symbol": "ARIS",
-          "change_pct": -2.293
+          "change_pct": -2.233
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": 1.158
+      "peer_relative_pct": 1.203
     },
     "MEESHO": {
       "symbol": "MEESHO",
@@ -710,31 +721,31 @@
       "industry": "Internet Retail",
       "price": 274.25,
       "change_pct": 2.504,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SWIGGY",
-          "change_pct": 0.559
-        },
-        {
-          "symbol": "ETERNAL",
-          "change_pct": 0.027
+          "change_pct": 0.898
         },
         {
           "symbol": "FIRSTCRY",
-          "change_pct": -0.006
+          "change_pct": 0.165
+        },
+        {
+          "symbol": "ETERNAL",
+          "change_pct": 0.08
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": 2.311
+      "peer_relative_pct": 2.123
     },
     "ETERNAL": {
       "symbol": "ETERNAL",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "price": 377.25,
-      "change_pct": 0.027,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 377.45001220703125,
+      "change_pct": 0.08,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "MEESHO",
@@ -742,87 +753,87 @@
         },
         {
           "symbol": "SWIGGY",
-          "change_pct": 0.559
+          "change_pct": 0.898
         },
         {
           "symbol": "FIRSTCRY",
-          "change_pct": -0.006
+          "change_pct": 0.165
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": -0.992
+      "peer_relative_pct": -1.109
     },
     "TATASTEEL": {
       "symbol": "TATASTEEL",
       "sector": "Basic Materials",
       "industry": "Steel",
-      "price": 164.52999877929688,
-      "change_pct": 1.505,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 164.0800018310547,
+      "change_pct": 1.228,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SAMBHV",
-          "change_pct": 1.168
+          "change_pct": 1.299
         },
         {
           "symbol": "RATNAVEER",
-          "change_pct": 0.579
-        },
-        {
-          "symbol": "APLAPOLLO",
-          "change_pct": 0.463
+          "change_pct": 0.831
         },
         {
           "symbol": "MANINDS",
-          "change_pct": 0.37
+          "change_pct": 0.419
+        },
+        {
+          "symbol": "APLAPOLLO",
+          "change_pct": 0.379
         },
         {
           "symbol": "JSWSTEEL",
-          "change_pct": 0.283
+          "change_pct": 0.149
         },
         {
           "symbol": "WELCORP",
-          "change_pct": -0.925
+          "change_pct": -1.093
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": 1.182
+      "peer_relative_pct": 0.897
     },
     "SHRIRAMFIN": {
       "symbol": "SHRIRAMFIN",
       "sector": "Financial Services",
       "industry": "Credit Services",
-      "price": 920.5499877929688,
-      "change_pct": 2.58,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 923.0,
+      "change_pct": 2.853,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "CHOLAFIN",
-          "change_pct": 3.053
+          "change_pct": 3.485
         },
         {
           "symbol": "MUTHOOTFIN",
-          "change_pct": 2.464
+          "change_pct": 2.672
         },
         {
           "symbol": "UGROCAP",
-          "change_pct": 1.904
+          "change_pct": 1.852
         },
         {
           "symbol": "BAJFINANCE",
-          "change_pct": 1.305
+          "change_pct": 1.565
         },
         {
           "symbol": "IIFL",
-          "change_pct": 0.231
+          "change_pct": 0.222
         },
         {
           "symbol": "IREDA",
-          "change_pct": 0.163
+          "change_pct": 0.082
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": 1.06
+      "peer_relative_pct": 1.207
     },
     "LICI": {
       "symbol": "LICI",
@@ -830,7 +841,7 @@
       "industry": "Insurance - Life",
       "price": 410.79998779296875,
       "change_pct": 0.872,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -839,9 +850,9 @@
       "symbol": "ITC",
       "sector": "Consumer Defensive",
       "industry": "Tobacco",
-      "price": 303.8999938964844,
-      "change_pct": 0.297,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 304.04998779296875,
+      "change_pct": 0.347,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -850,237 +861,237 @@
       "symbol": "LAURUSLABS",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
-      "price": 2762.800048828125,
-      "change_pct": 0.722,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2764.60009765625,
+      "change_pct": 0.787,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHUKRAMED",
-          "change_pct": 7.03
+          "change_pct": 6.768
         },
         {
           "symbol": "SHILPAMED",
-          "change_pct": 3.347
+          "change_pct": 3.386
         },
         {
           "symbol": "IOLCP",
-          "change_pct": 1.31
+          "change_pct": 1.658
         },
         {
           "symbol": "DIVISLAB",
-          "change_pct": 1.124
+          "change_pct": 1.101
         },
         {
           "symbol": "SUNPHARMA",
-          "change_pct": 0.429
+          "change_pct": 0.68
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -1.926
+      "peer_relative_pct": -1.932
     },
     "POWERINDIA": {
       "symbol": "POWERINDIA",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "price": 31220.0,
-      "change_pct": -0.16,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 31320.0,
+      "change_pct": 0.16,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "POLYCAB",
-          "change_pct": 1.679
+          "change_pct": 1.74
         },
         {
           "symbol": "HEGAM",
-          "change_pct": 1.12
-        },
-        {
-          "symbol": "MARSONS",
-          "change_pct": 1.014
+          "change_pct": 1.283
         },
         {
           "symbol": "QPOWER",
-          "change_pct": 0.944
+          "change_pct": 1.153
+        },
+        {
+          "symbol": "MARSONS",
+          "change_pct": 1.071
         },
         {
           "symbol": "MARINE",
-          "change_pct": 0.39
+          "change_pct": 0.824
         },
         {
           "symbol": "CGPOWER",
-          "change_pct": 0.23
+          "change_pct": 0.422
         },
         {
           "symbol": "KANOHAR",
           "change_pct": 0.04
         },
         {
-          "symbol": "MVELECTRO",
-          "change_pct": -0.02
+          "symbol": "ENRIN",
+          "change_pct": 0.024
         }
       ],
       "peer_count": 10,
-      "peer_relative_pct": -0.431
+      "peer_relative_pct": -0.229
     },
     "PNB": {
       "symbol": "PNB",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 152.5399932861328,
-      "change_pct": 0.826,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 152.3800048828125,
+      "change_pct": 0.72,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "UNIONBANK",
-          "change_pct": 1.659
+          "change_pct": 1.706
         },
         {
           "symbol": "ICICIBANK",
-          "change_pct": 1.062
+          "change_pct": 1.129
         },
         {
           "symbol": "INDUSINDBK",
-          "change_pct": 0.934
+          "change_pct": 1.095
         },
         {
           "symbol": "CANBK",
-          "change_pct": 0.916
-        },
-        {
-          "symbol": "FEDERALBNK",
-          "change_pct": 0.733
+          "change_pct": 0.788
         },
         {
           "symbol": "AXISBANK",
-          "change_pct": 0.624
-        },
-        {
-          "symbol": "HDFCBANK",
-          "change_pct": 0.588
+          "change_pct": 0.673
         },
         {
           "symbol": "KOTAKBANK",
-          "change_pct": 0.537
+          "change_pct": 0.624
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "change_pct": 0.62
+        },
+        {
+          "symbol": "HDFCBANK",
+          "change_pct": 0.617
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": 0.143
+      "peer_relative_pct": -0.025
     },
     "TITAN": {
       "symbol": "TITAN",
       "sector": "Consumer Cyclical",
       "industry": "Luxury Goods",
-      "price": 4764.7001953125,
-      "change_pct": 2.511,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 4747.0,
+      "change_pct": 2.13,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "KALYANKJIL",
-          "change_pct": 0.995
+          "change_pct": 0.559
         },
         {
           "symbol": "KDDL",
-          "change_pct": -0.217
+          "change_pct": -0.111
         },
         {
           "symbol": "BLUESTONE",
-          "change_pct": -0.402
+          "change_pct": -0.452
         },
         {
           "symbol": "LALITHAA",
-          "change_pct": -1.016
+          "change_pct": -1.0
         },
         {
           "symbol": "SKYGOLD",
-          "change_pct": -1.319
+          "change_pct": -1.081
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": 2.903
+      "peer_relative_pct": 2.547
     },
     "HAL": {
       "symbol": "HAL",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "price": 5404.5,
-      "change_pct": -0.762,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 5408.0,
+      "change_pct": -0.698,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "DATAPATTNS",
-          "change_pct": 12.871
+          "change_pct": 13.221
         },
         {
           "symbol": "IDEAFORGE",
-          "change_pct": -0.044
+          "change_pct": -0.055
         },
         {
           "symbol": "APOLLO",
-          "change_pct": -0.271
+          "change_pct": -0.09
         },
         {
           "symbol": "DCXINDIA",
-          "change_pct": -1.855
+          "change_pct": -1.588
         },
         {
           "symbol": "BEL",
-          "change_pct": -3.584
+          "change_pct": -3.453
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -2.185
+      "peer_relative_pct": -2.305
     },
     "EICHERMOT": {
       "symbol": "EICHERMOT",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "price": 8250.0,
-      "change_pct": 1.852,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 8261.5,
+      "change_pct": 1.994,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ATHERENERG",
-          "change_pct": 3.98
+          "change_pct": 4.141
         },
         {
           "symbol": "HEROMOTOCO",
-          "change_pct": 2.355
+          "change_pct": 2.881
         },
         {
           "symbol": "TVSMOTOR",
-          "change_pct": 1.965
-        },
-        {
-          "symbol": "TMPV",
-          "change_pct": 1.369
+          "change_pct": 2.104
         },
         {
           "symbol": "M&M",
-          "change_pct": 1.187
+          "change_pct": 1.472
         },
         {
-          "symbol": "BAJAJ-AUTO",
-          "change_pct": 0.912
+          "symbol": "TMPV",
+          "change_pct": 1.349
         },
         {
           "symbol": "MARUTI",
-          "change_pct": 0.683
+          "change_pct": 1.013
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "change_pct": 1.01
         },
         {
           "symbol": "TMCV",
-          "change_pct": 0.118
+          "change_pct": 0.212
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": 0.281
+      "peer_relative_pct": 0.221
     },
     "LENSKART": {
       "symbol": "LENSKART",
       "sector": "Healthcare",
       "industry": "Medical Instruments & Supplies",
-      "price": 717.4500122070312,
-      "change_pct": -0.299,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 717.6500244140625,
+      "change_pct": -0.271,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -1089,85 +1100,85 @@
       "symbol": "ADANIGREEN",
       "sector": "Utilities",
       "industry": "Utilities - Renewable",
-      "price": 1205.9000244140625,
-      "change_pct": -0.008,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1205.4000244140625,
+      "change_pct": -0.05,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "KPIGREEN",
-          "change_pct": -1.06
+          "change_pct": -1.027
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 1.052
+      "peer_relative_pct": 0.977
     },
     "CUPID": {
       "symbol": "CUPID",
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
-      "price": 452.3999938964844,
-      "change_pct": -0.352,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 452.79998779296875,
+      "change_pct": -0.264,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "HINDUNILVR",
-          "change_pct": 1.287
+          "change_pct": 1.377
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -1.639
+      "peer_relative_pct": -1.641
     },
     "TDPOWERSYS": {
       "symbol": "TDPOWERSYS",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "price": 674.4500122070312,
-      "change_pct": -1.143,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 676.0,
+      "change_pct": -0.916,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
+          "symbol": "DIACABS",
+          "change_pct": 0.989
+        },
+        {
           "symbol": "TEGA",
-          "change_pct": 0.631
+          "change_pct": 0.593
         },
         {
           "symbol": "CUMMINSIND",
-          "change_pct": 0.188
-        },
-        {
-          "symbol": "DIACABS",
-          "change_pct": 0.174
+          "change_pct": 0.41
         },
         {
           "symbol": "BHEL",
-          "change_pct": 0.15
+          "change_pct": 0.288
         },
         {
           "symbol": "GVT&D",
-          "change_pct": -0.242
+          "change_pct": 0.065
         },
         {
           "symbol": "RAYMOND",
-          "change_pct": -0.378
+          "change_pct": -0.08
         },
         {
           "symbol": "KIRLOSENG",
-          "change_pct": -1.167
+          "change_pct": -0.974
         },
         {
           "symbol": "GREAVESCOT",
-          "change_pct": -1.218
+          "change_pct": -1.105
         }
       ],
       "peer_count": 9,
-      "peer_relative_pct": -0.747
+      "peer_relative_pct": -0.77
     },
     "INDIGO": {
       "symbol": "INDIGO",
       "sector": "Industrials",
       "industry": "Airlines",
-      "price": 5635.0,
-      "change_pct": 1.651,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 5632.5,
+      "change_pct": 1.605,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -1176,221 +1187,221 @@
       "symbol": "V2RETAIL",
       "sector": "Consumer Cyclical",
       "industry": "Apparel Retail",
-      "price": 147.22000122070312,
-      "change_pct": 2.059,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 147.00999450683594,
+      "change_pct": 1.913,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "TRENT",
-          "change_pct": 0.121
+          "change_pct": 0.169
         },
         {
           "symbol": "STYLEBAAZA",
-          "change_pct": -1.153
+          "change_pct": -1.136
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": 2.575
+      "peer_relative_pct": 2.397
     },
     "ADANIPORTS": {
       "symbol": "ADANIPORTS",
       "sector": "Industrials",
       "industry": "Marine Shipping",
-      "price": 1914.9000244140625,
-      "change_pct": 0.309,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1913.5,
+      "change_pct": 0.236,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "KMEW",
-          "change_pct": 2.262
+          "change_pct": 3.75
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -1.953
+      "peer_relative_pct": -3.514
     },
     "KAYNES": {
       "symbol": "KAYNES",
       "sector": "Technology",
       "industry": "Electronic Components",
-      "price": 2733.5,
-      "change_pct": 0.422,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2739.199951171875,
+      "change_pct": 0.632,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "AVALON",
-          "change_pct": 1.688
+          "change_pct": 3.0
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -1.266
+      "peer_relative_pct": -2.368
     },
     "IIFL": {
       "symbol": "IIFL",
       "sector": "Financial Services",
       "industry": "Credit Services",
-      "price": 542.2000122070312,
-      "change_pct": 0.231,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 542.1500244140625,
+      "change_pct": 0.222,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "CHOLAFIN",
-          "change_pct": 3.053
+          "change_pct": 3.485
         },
         {
           "symbol": "SHRIRAMFIN",
-          "change_pct": 2.58
+          "change_pct": 2.853
         },
         {
           "symbol": "MUTHOOTFIN",
-          "change_pct": 2.464
+          "change_pct": 2.672
         },
         {
           "symbol": "UGROCAP",
-          "change_pct": 1.904
+          "change_pct": 1.852
         },
         {
           "symbol": "BAJFINANCE",
-          "change_pct": 1.305
+          "change_pct": 1.565
         },
         {
           "symbol": "IREDA",
-          "change_pct": 0.163
+          "change_pct": 0.082
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": -1.68
+      "peer_relative_pct": -1.863
     },
     "ANGELONE": {
       "symbol": "ANGELONE",
       "sector": "Financial Services",
       "industry": "Capital Markets",
-      "price": 383.0,
-      "change_pct": -0.39,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 383.6499938964844,
+      "change_pct": -0.221,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
+          "symbol": "GROWW",
+          "change_pct": -0.221
+        },
+        {
           "symbol": "CDSL",
-          "change_pct": -0.424
+          "change_pct": -0.304
         },
         {
           "symbol": "SGFIN",
-          "change_pct": -0.784
-        },
-        {
-          "symbol": "GROWW",
-          "change_pct": -0.829
+          "change_pct": -0.8
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": 0.289
+      "peer_relative_pct": 0.221
     },
     "CUMMINSIND": {
       "symbol": "CUMMINSIND",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "price": 4328.10009765625,
-      "change_pct": 0.188,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 4337.7001953125,
+      "change_pct": 0.41,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
-          "symbol": "TEGA",
-          "change_pct": 0.631
+          "symbol": "DIACABS",
+          "change_pct": 0.989
         },
         {
-          "symbol": "DIACABS",
-          "change_pct": 0.174
+          "symbol": "TEGA",
+          "change_pct": 0.593
         },
         {
           "symbol": "BHEL",
-          "change_pct": 0.15
+          "change_pct": 0.288
         },
         {
           "symbol": "GVT&D",
-          "change_pct": -0.242
+          "change_pct": 0.065
         },
         {
           "symbol": "RAYMOND",
-          "change_pct": -0.378
+          "change_pct": -0.08
         },
         {
           "symbol": "TDPOWERSYS",
-          "change_pct": -1.143
+          "change_pct": -0.916
         },
         {
           "symbol": "KIRLOSENG",
-          "change_pct": -1.167
+          "change_pct": -0.974
         },
         {
           "symbol": "GREAVESCOT",
-          "change_pct": -1.218
+          "change_pct": -1.105
         }
       ],
       "peer_count": 9,
-      "peer_relative_pct": 0.731
+      "peer_relative_pct": 0.704
     },
     "APOLLO": {
       "symbol": "APOLLO",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "price": 441.0,
-      "change_pct": -0.271,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 441.79998779296875,
+      "change_pct": -0.09,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "DATAPATTNS",
-          "change_pct": 12.871
+          "change_pct": 13.221
         },
         {
           "symbol": "IDEAFORGE",
-          "change_pct": -0.044
+          "change_pct": -0.055
         },
         {
           "symbol": "HAL",
-          "change_pct": -0.762
+          "change_pct": -0.698
         },
         {
           "symbol": "DCXINDIA",
-          "change_pct": -1.855
+          "change_pct": -1.588
         },
         {
           "symbol": "BEL",
-          "change_pct": -3.584
+          "change_pct": -3.453
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -1.596
+      "peer_relative_pct": -1.575
     },
     "APOLLOHOSP": {
       "symbol": "APOLLOHOSP",
       "sector": "Healthcare",
       "industry": "Medical Care Facilities",
-      "price": 9308.5,
-      "change_pct": -0.134,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 9322.5,
+      "change_pct": 0.016,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "JLHL",
-          "change_pct": -0.016
+          "change_pct": 0.063
         },
         {
           "symbol": "JSLL",
-          "change_pct": -0.316
+          "change_pct": -0.689
         },
         {
           "symbol": "MAXHEALTH",
-          "change_pct": -1.464
+          "change_pct": -1.566
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": 0.465
+      "peer_relative_pct": 0.747
     },
     "POLICYBZR": {
       "symbol": "POLICYBZR",
       "sector": "Financial Services",
       "industry": "Insurance Brokers",
-      "price": 1203.0999755859375,
-      "change_pct": 0.258,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1199.300048828125,
+      "change_pct": -0.058,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -1399,9 +1410,9 @@
       "symbol": "ASHOKLEY",
       "sector": "Industrials",
       "industry": "Farm & Heavy Construction Machinery",
-      "price": 151.74000549316406,
-      "change_pct": 0.958,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 152.13999938964844,
+      "change_pct": 1.224,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -1410,557 +1421,557 @@
       "symbol": "NETWEB",
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "price": 4364.7998046875,
-      "change_pct": 0.294,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 4370.60009765625,
+      "change_pct": 0.427,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "EBGNG",
-          "change_pct": -0.554
+          "change_pct": -0.525
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 0.848
+      "peer_relative_pct": 0.952
     },
     "HCLTECH": {
       "symbol": "HCLTECH",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 1512.0,
-      "change_pct": 0.199,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1514.0,
+      "change_pct": 0.331,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "INFY",
-          "change_pct": 0.697
+          "change_pct": 0.598
         },
         {
           "symbol": "ESDS",
-          "change_pct": -0.213
+          "change_pct": -0.222
         },
         {
           "symbol": "PERSISTENT",
-          "change_pct": -0.404
-        },
-        {
-          "symbol": "TCS",
-          "change_pct": -0.44
+          "change_pct": -0.233
         },
         {
           "symbol": "COFORGE",
-          "change_pct": -0.591
+          "change_pct": -0.351
+        },
+        {
+          "symbol": "TCS",
+          "change_pct": -0.485
         },
         {
           "symbol": "IVALUE",
-          "change_pct": -0.915
+          "change_pct": -0.996
         },
         {
           "symbol": "TECHM",
-          "change_pct": -2.126
+          "change_pct": -2.11
         },
         {
           "symbol": "REDINGTON",
-          "change_pct": -2.494
+          "change_pct": -2.463
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": 1.01
+      "peer_relative_pct": 1.114
     },
     "BEL": {
       "symbol": "BEL",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "price": 403.5,
-      "change_pct": -3.584,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 404.04998779296875,
+      "change_pct": -3.453,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "DATAPATTNS",
-          "change_pct": 12.871
+          "change_pct": 13.221
         },
         {
           "symbol": "IDEAFORGE",
-          "change_pct": -0.044
+          "change_pct": -0.055
         },
         {
           "symbol": "APOLLO",
-          "change_pct": -0.271
+          "change_pct": -0.09
         },
         {
           "symbol": "HAL",
-          "change_pct": -0.762
+          "change_pct": -0.698
         },
         {
           "symbol": "DCXINDIA",
-          "change_pct": -1.855
+          "change_pct": -1.588
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -5.572
+      "peer_relative_pct": -5.611
     },
     "BAJAJ-AUTO": {
       "symbol": "BAJAJ-AUTO",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "price": 10293.0,
-      "change_pct": 0.912,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 10303.0,
+      "change_pct": 1.01,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ATHERENERG",
-          "change_pct": 3.98
+          "change_pct": 4.141
         },
         {
           "symbol": "HEROMOTOCO",
-          "change_pct": 2.355
+          "change_pct": 2.881
         },
         {
           "symbol": "TVSMOTOR",
-          "change_pct": 1.965
+          "change_pct": 2.104
         },
         {
           "symbol": "EICHERMOT",
-          "change_pct": 1.852
-        },
-        {
-          "symbol": "TMPV",
-          "change_pct": 1.369
+          "change_pct": 1.994
         },
         {
           "symbol": "M&M",
-          "change_pct": 1.187
+          "change_pct": 1.472
+        },
+        {
+          "symbol": "TMPV",
+          "change_pct": 1.349
         },
         {
           "symbol": "MARUTI",
-          "change_pct": 0.683
+          "change_pct": 1.013
         },
         {
           "symbol": "TMCV",
-          "change_pct": 0.118
+          "change_pct": 0.212
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": -0.777
+      "peer_relative_pct": -0.886
     },
     "BANKBARODA": {
       "symbol": "BANKBARODA",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 291.5,
-      "change_pct": 0.051,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 292.1499938964844,
+      "change_pct": 0.275,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "UNIONBANK",
-          "change_pct": 1.659
+          "change_pct": 1.706
         },
         {
           "symbol": "ICICIBANK",
-          "change_pct": 1.062
+          "change_pct": 1.129
         },
         {
           "symbol": "INDUSINDBK",
-          "change_pct": 0.934
+          "change_pct": 1.095
         },
         {
           "symbol": "CANBK",
-          "change_pct": 0.916
+          "change_pct": 0.788
         },
         {
           "symbol": "PNB",
-          "change_pct": 0.826
-        },
-        {
-          "symbol": "FEDERALBNK",
-          "change_pct": 0.733
+          "change_pct": 0.72
         },
         {
           "symbol": "AXISBANK",
+          "change_pct": 0.673
+        },
+        {
+          "symbol": "KOTAKBANK",
           "change_pct": 0.624
         },
         {
-          "symbol": "HDFCBANK",
-          "change_pct": 0.588
+          "symbol": "FEDERALBNK",
+          "change_pct": 0.62
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": -0.702
+      "peer_relative_pct": -0.51
     },
     "HINDUNILVR": {
       "symbol": "HINDUNILVR",
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
-      "price": 2250.300048828125,
-      "change_pct": 1.287,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2252.300048828125,
+      "change_pct": 1.377,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "CUPID",
-          "change_pct": -0.352
+          "change_pct": -0.264
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 1.639
+      "peer_relative_pct": 1.641
     },
     "INDUSINDBK": {
       "symbol": "INDUSINDBK",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 940.2000122070312,
-      "change_pct": 0.934,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 941.7000122070312,
+      "change_pct": 1.095,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "UNIONBANK",
-          "change_pct": 1.659
+          "change_pct": 1.706
         },
         {
           "symbol": "ICICIBANK",
-          "change_pct": 1.062
+          "change_pct": 1.129
         },
         {
           "symbol": "CANBK",
-          "change_pct": 0.916
+          "change_pct": 0.788
         },
         {
           "symbol": "PNB",
-          "change_pct": 0.826
-        },
-        {
-          "symbol": "FEDERALBNK",
-          "change_pct": 0.733
+          "change_pct": 0.72
         },
         {
           "symbol": "AXISBANK",
-          "change_pct": 0.624
-        },
-        {
-          "symbol": "HDFCBANK",
-          "change_pct": 0.588
+          "change_pct": 0.673
         },
         {
           "symbol": "KOTAKBANK",
-          "change_pct": 0.537
+          "change_pct": 0.624
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "change_pct": 0.62
+        },
+        {
+          "symbol": "HDFCBANK",
+          "change_pct": 0.617
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": 0.261
+      "peer_relative_pct": 0.384
     },
     "SUNPHARMA": {
       "symbol": "SUNPHARMA",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
-      "price": 1919.0,
-      "change_pct": 0.429,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1923.800048828125,
+      "change_pct": 0.68,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHUKRAMED",
-          "change_pct": 7.03
+          "change_pct": 6.768
         },
         {
           "symbol": "SHILPAMED",
-          "change_pct": 3.347
+          "change_pct": 3.386
         },
         {
           "symbol": "IOLCP",
-          "change_pct": 1.31
+          "change_pct": 1.658
         },
         {
           "symbol": "DIVISLAB",
-          "change_pct": 1.124
+          "change_pct": 1.101
         },
         {
           "symbol": "LAURUSLABS",
-          "change_pct": 0.722
+          "change_pct": 0.787
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -2.278
+      "peer_relative_pct": -2.06
     },
     "CANBK": {
       "symbol": "CANBK",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 134.47000122070312,
-      "change_pct": 0.916,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 134.3000030517578,
+      "change_pct": 0.788,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "UNIONBANK",
-          "change_pct": 1.659
+          "change_pct": 1.706
         },
         {
           "symbol": "ICICIBANK",
-          "change_pct": 1.062
+          "change_pct": 1.129
         },
         {
           "symbol": "INDUSINDBK",
-          "change_pct": 0.934
+          "change_pct": 1.095
         },
         {
           "symbol": "PNB",
-          "change_pct": 0.826
-        },
-        {
-          "symbol": "FEDERALBNK",
-          "change_pct": 0.733
+          "change_pct": 0.72
         },
         {
           "symbol": "AXISBANK",
-          "change_pct": 0.624
-        },
-        {
-          "symbol": "HDFCBANK",
-          "change_pct": 0.588
+          "change_pct": 0.673
         },
         {
           "symbol": "KOTAKBANK",
-          "change_pct": 0.537
+          "change_pct": 0.624
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "change_pct": 0.62
+        },
+        {
+          "symbol": "HDFCBANK",
+          "change_pct": 0.617
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": 0.241
+      "peer_relative_pct": 0.049
     },
     "HEROMOTOCO": {
       "symbol": "HEROMOTOCO",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "price": 5542.5,
-      "change_pct": 2.355,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 5571.0,
+      "change_pct": 2.881,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ATHERENERG",
-          "change_pct": 3.98
+          "change_pct": 4.141
         },
         {
           "symbol": "TVSMOTOR",
-          "change_pct": 1.965
+          "change_pct": 2.104
         },
         {
           "symbol": "EICHERMOT",
-          "change_pct": 1.852
-        },
-        {
-          "symbol": "TMPV",
-          "change_pct": 1.369
+          "change_pct": 1.994
         },
         {
           "symbol": "M&M",
-          "change_pct": 1.187
+          "change_pct": 1.472
         },
         {
-          "symbol": "BAJAJ-AUTO",
-          "change_pct": 0.912
+          "symbol": "TMPV",
+          "change_pct": 1.349
         },
         {
           "symbol": "MARUTI",
-          "change_pct": 0.683
+          "change_pct": 1.013
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "change_pct": 1.01
         },
         {
           "symbol": "TMCV",
-          "change_pct": 0.118
+          "change_pct": 0.212
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": 0.847
+      "peer_relative_pct": 1.219
     },
     "DIXON": {
       "symbol": "DIXON",
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "price": 13520.0,
-      "change_pct": 0.453,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 13526.0,
+      "change_pct": 0.498,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "LGEINDIA",
-          "change_pct": 1.575
+          "change_pct": 1.546
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -1.122
+      "peer_relative_pct": -1.048
     },
     "SWIGGY": {
       "symbol": "SWIGGY",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "price": 177.97000122070312,
-      "change_pct": 0.559,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 178.57000732421875,
+      "change_pct": 0.898,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "MEESHO",
           "change_pct": 2.504
         },
         {
-          "symbol": "ETERNAL",
-          "change_pct": 0.027
+          "symbol": "FIRSTCRY",
+          "change_pct": 0.165
         },
         {
-          "symbol": "FIRSTCRY",
-          "change_pct": -0.006
+          "symbol": "ETERNAL",
+          "change_pct": 0.08
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": -0.283
+      "peer_relative_pct": -0.018
     },
     "ATHERENERG": {
       "symbol": "ATHERENERG",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "price": 2008.9000244140625,
-      "change_pct": 3.98,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2012.0,
+      "change_pct": 4.141,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "HEROMOTOCO",
-          "change_pct": 2.355
+          "change_pct": 2.881
         },
         {
           "symbol": "TVSMOTOR",
-          "change_pct": 1.965
+          "change_pct": 2.104
         },
         {
           "symbol": "EICHERMOT",
-          "change_pct": 1.852
-        },
-        {
-          "symbol": "TMPV",
-          "change_pct": 1.369
+          "change_pct": 1.994
         },
         {
           "symbol": "M&M",
-          "change_pct": 1.187
+          "change_pct": 1.472
         },
         {
-          "symbol": "BAJAJ-AUTO",
-          "change_pct": 0.912
+          "symbol": "TMPV",
+          "change_pct": 1.349
         },
         {
           "symbol": "MARUTI",
-          "change_pct": 0.683
+          "change_pct": 1.013
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "change_pct": 1.01
         },
         {
           "symbol": "TMCV",
-          "change_pct": 0.118
+          "change_pct": 0.212
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": 2.675
+      "peer_relative_pct": 2.637
     },
     "ADANIENT": {
       "symbol": "ADANIENT",
       "sector": "Energy",
       "industry": "Thermal Coal",
-      "price": 2587.89990234375,
-      "change_pct": -0.995,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2589.699951171875,
+      "change_pct": -0.926,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "COALINDIA",
-          "change_pct": -0.064
+          "change_pct": -0.051
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -0.931
+      "peer_relative_pct": -0.875
     },
     "TVSMOTOR": {
       "symbol": "TVSMOTOR",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "price": 4420.0,
-      "change_pct": 1.965,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 4426.0,
+      "change_pct": 2.104,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ATHERENERG",
-          "change_pct": 3.98
+          "change_pct": 4.141
         },
         {
           "symbol": "HEROMOTOCO",
-          "change_pct": 2.355
+          "change_pct": 2.881
         },
         {
           "symbol": "EICHERMOT",
-          "change_pct": 1.852
-        },
-        {
-          "symbol": "TMPV",
-          "change_pct": 1.369
+          "change_pct": 1.994
         },
         {
           "symbol": "M&M",
-          "change_pct": 1.187
+          "change_pct": 1.472
         },
         {
-          "symbol": "BAJAJ-AUTO",
-          "change_pct": 0.912
+          "symbol": "TMPV",
+          "change_pct": 1.349
         },
         {
           "symbol": "MARUTI",
-          "change_pct": 0.683
+          "change_pct": 1.013
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "change_pct": 1.01
         },
         {
           "symbol": "TMCV",
-          "change_pct": 0.118
+          "change_pct": 0.212
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": 0.408
+      "peer_relative_pct": 0.345
     },
     "TECHM": {
       "symbol": "TECHM",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 941.5499877929688,
-      "change_pct": -2.126,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 941.7000122070312,
+      "change_pct": -2.11,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "INFY",
-          "change_pct": 0.697
+          "change_pct": 0.598
         },
         {
           "symbol": "HCLTECH",
-          "change_pct": 0.199
+          "change_pct": 0.331
         },
         {
           "symbol": "ESDS",
-          "change_pct": -0.213
+          "change_pct": -0.222
         },
         {
           "symbol": "PERSISTENT",
-          "change_pct": -0.404
-        },
-        {
-          "symbol": "TCS",
-          "change_pct": -0.44
+          "change_pct": -0.233
         },
         {
           "symbol": "COFORGE",
-          "change_pct": -0.591
+          "change_pct": -0.351
+        },
+        {
+          "symbol": "TCS",
+          "change_pct": -0.485
         },
         {
           "symbol": "IVALUE",
-          "change_pct": -0.915
+          "change_pct": -0.996
         },
         {
           "symbol": "REDINGTON",
-          "change_pct": -2.494
+          "change_pct": -2.463
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": -1.606
+      "peer_relative_pct": -1.632
     },
     "INDHOTEL": {
       "symbol": "INDHOTEL",
       "sector": "Consumer Cyclical",
       "industry": "Lodging",
-      "price": 899.8499755859375,
-      "change_pct": -0.238,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 900.9000244140625,
+      "change_pct": -0.122,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -1969,261 +1980,261 @@
       "symbol": "TMCV",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "price": 425.04998779296875,
-      "change_pct": 0.118,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 425.45001220703125,
+      "change_pct": 0.212,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ATHERENERG",
-          "change_pct": 3.98
+          "change_pct": 4.141
         },
         {
           "symbol": "HEROMOTOCO",
-          "change_pct": 2.355
+          "change_pct": 2.881
         },
         {
           "symbol": "TVSMOTOR",
-          "change_pct": 1.965
+          "change_pct": 2.104
         },
         {
           "symbol": "EICHERMOT",
-          "change_pct": 1.852
-        },
-        {
-          "symbol": "TMPV",
-          "change_pct": 1.369
+          "change_pct": 1.994
         },
         {
           "symbol": "M&M",
-          "change_pct": 1.187
+          "change_pct": 1.472
         },
         {
-          "symbol": "BAJAJ-AUTO",
-          "change_pct": 0.912
+          "symbol": "TMPV",
+          "change_pct": 1.349
         },
         {
           "symbol": "MARUTI",
-          "change_pct": 0.683
+          "change_pct": 1.013
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "change_pct": 1.01
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": -1.67
+      "peer_relative_pct": -1.784
     },
     "HEGAM": {
       "symbol": "HEGAM",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "price": 370.29998779296875,
-      "change_pct": 1.12,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 370.8999938964844,
+      "change_pct": 1.283,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "POLYCAB",
-          "change_pct": 1.679
-        },
-        {
-          "symbol": "MARSONS",
-          "change_pct": 1.014
+          "change_pct": 1.74
         },
         {
           "symbol": "QPOWER",
-          "change_pct": 0.944
+          "change_pct": 1.153
+        },
+        {
+          "symbol": "MARSONS",
+          "change_pct": 1.071
         },
         {
           "symbol": "MARINE",
-          "change_pct": 0.39
+          "change_pct": 0.824
         },
         {
           "symbol": "CGPOWER",
-          "change_pct": 0.23
+          "change_pct": 0.422
+        },
+        {
+          "symbol": "POWERINDIA",
+          "change_pct": 0.16
         },
         {
           "symbol": "KANOHAR",
           "change_pct": 0.04
         },
         {
-          "symbol": "MVELECTRO",
-          "change_pct": -0.02
-        },
-        {
           "symbol": "ENRIN",
-          "change_pct": -0.104
+          "change_pct": 0.024
         }
       ],
       "peer_count": 10,
-      "peer_relative_pct": 0.977
+      "peer_relative_pct": 1.007
     },
     "COALINDIA": {
       "symbol": "COALINDIA",
       "sector": "Energy",
       "industry": "Thermal Coal",
-      "price": 390.25,
-      "change_pct": -0.064,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 390.29998779296875,
+      "change_pct": -0.051,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ADANIENT",
-          "change_pct": -0.995
+          "change_pct": -0.926
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 0.931
+      "peer_relative_pct": 0.875
     },
     "MOTHERSON": {
       "symbol": "MOTHERSON",
       "sector": "Consumer Cyclical",
       "industry": "Auto Parts",
-      "price": 166.6999969482422,
-      "change_pct": 1.0,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 167.1199951171875,
+      "change_pct": 1.254,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHARDAMOTR",
-          "change_pct": 3.986
+          "change_pct": 4.158
         },
         {
           "symbol": "GABRIEL",
-          "change_pct": 2.965
+          "change_pct": 3.318
         },
         {
           "symbol": "DHOOTTRANS",
-          "change_pct": 2.279
+          "change_pct": 2.098
         },
         {
           "symbol": "LUMAXTECH",
-          "change_pct": 1.553
+          "change_pct": 1.821
         },
         {
           "symbol": "INDNIPPON",
-          "change_pct": 0.48
+          "change_pct": 0.691
         },
         {
           "symbol": "SSWL",
-          "change_pct": -1.702
+          "change_pct": -1.516
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": -0.593
+      "peer_relative_pct": -0.508
     },
     "BHEL": {
       "symbol": "BHEL",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "price": 434.6499938964844,
-      "change_pct": 0.15,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 435.25,
+      "change_pct": 0.288,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
+          "symbol": "DIACABS",
+          "change_pct": 0.989
+        },
+        {
           "symbol": "TEGA",
-          "change_pct": 0.631
+          "change_pct": 0.593
         },
         {
           "symbol": "CUMMINSIND",
-          "change_pct": 0.188
-        },
-        {
-          "symbol": "DIACABS",
-          "change_pct": 0.174
+          "change_pct": 0.41
         },
         {
           "symbol": "GVT&D",
-          "change_pct": -0.242
+          "change_pct": 0.065
         },
         {
           "symbol": "RAYMOND",
-          "change_pct": -0.378
+          "change_pct": -0.08
         },
         {
           "symbol": "TDPOWERSYS",
-          "change_pct": -1.143
+          "change_pct": -0.916
         },
         {
           "symbol": "KIRLOSENG",
-          "change_pct": -1.167
+          "change_pct": -0.974
         },
         {
           "symbol": "GREAVESCOT",
-          "change_pct": -1.218
+          "change_pct": -1.105
         }
       ],
       "peer_count": 9,
-      "peer_relative_pct": 0.689
+      "peer_relative_pct": 0.568
     },
     "MAXHEALTH": {
       "symbol": "MAXHEALTH",
       "sector": "Healthcare",
       "industry": "Medical Care Facilities",
-      "price": 1063.199951171875,
-      "change_pct": -1.464,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1062.0999755859375,
+      "change_pct": -1.566,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "JLHL",
-          "change_pct": -0.016
+          "change_pct": 0.063
         },
         {
           "symbol": "APOLLOHOSP",
-          "change_pct": -0.134
+          "change_pct": 0.016
         },
         {
           "symbol": "JSLL",
-          "change_pct": -0.316
+          "change_pct": -0.689
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": -1.309
+      "peer_relative_pct": -1.363
     },
     "TMPV": {
       "symbol": "TMPV",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "price": 262.95001220703125,
-      "change_pct": 1.369,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 262.8999938964844,
+      "change_pct": 1.349,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ATHERENERG",
-          "change_pct": 3.98
+          "change_pct": 4.141
         },
         {
           "symbol": "HEROMOTOCO",
-          "change_pct": 2.355
+          "change_pct": 2.881
         },
         {
           "symbol": "TVSMOTOR",
-          "change_pct": 1.965
+          "change_pct": 2.104
         },
         {
           "symbol": "EICHERMOT",
-          "change_pct": 1.852
+          "change_pct": 1.994
         },
         {
           "symbol": "M&M",
-          "change_pct": 1.187
-        },
-        {
-          "symbol": "BAJAJ-AUTO",
-          "change_pct": 0.912
+          "change_pct": 1.472
         },
         {
           "symbol": "MARUTI",
-          "change_pct": 0.683
+          "change_pct": 1.013
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "change_pct": 1.01
         },
         {
           "symbol": "TMCV",
-          "change_pct": 0.118
+          "change_pct": 0.212
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": -0.262
+      "peer_relative_pct": -0.504
     },
     "SAILIFE": {
       "symbol": "SAILIFE",
       "sector": "Healthcare",
       "industry": "Diagnostics & Research",
-      "price": 1956.5999755859375,
-      "change_pct": -1.296,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1961.800048828125,
+      "change_pct": -1.034,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -2232,57 +2243,57 @@
       "symbol": "POLYCAB",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "price": 7420.0,
-      "change_pct": 1.679,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 7424.5,
+      "change_pct": 1.74,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "HEGAM",
-          "change_pct": 1.12
-        },
-        {
-          "symbol": "MARSONS",
-          "change_pct": 1.014
+          "change_pct": 1.283
         },
         {
           "symbol": "QPOWER",
-          "change_pct": 0.944
+          "change_pct": 1.153
+        },
+        {
+          "symbol": "MARSONS",
+          "change_pct": 1.071
         },
         {
           "symbol": "MARINE",
-          "change_pct": 0.39
+          "change_pct": 0.824
         },
         {
           "symbol": "CGPOWER",
-          "change_pct": 0.23
+          "change_pct": 0.422
+        },
+        {
+          "symbol": "POWERINDIA",
+          "change_pct": 0.16
         },
         {
           "symbol": "KANOHAR",
           "change_pct": 0.04
         },
         {
-          "symbol": "MVELECTRO",
-          "change_pct": -0.02
-        },
-        {
           "symbol": "ENRIN",
-          "change_pct": -0.104
+          "change_pct": 0.024
         }
       ],
       "peer_count": 10,
-      "peer_relative_pct": 1.592
+      "peer_relative_pct": 1.509
     },
     "ADANIPOWER": {
       "symbol": "ADANIPOWER",
       "sector": "Utilities",
       "industry": "Utilities - Independent Power Producers",
-      "price": 190.1300048828125,
-      "change_pct": -3.389,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 190.00999450683594,
+      "change_pct": -3.45,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ADANIENSOL",
-          "change_pct": 0.419
+          "change_pct": 0.254
         },
         {
           "symbol": "TATAPOWER",
@@ -2290,15 +2301,15 @@
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -3.361
+      "peer_relative_pct": -3.34
     },
     "ULTRACEMCO": {
       "symbol": "ULTRACEMCO",
       "sector": "Basic Materials",
       "industry": "Building Materials",
-      "price": 12183.0,
-      "change_pct": 1.466,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 12176.0,
+      "change_pct": 1.408,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -2307,197 +2318,197 @@
       "symbol": "UNIONBANK",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 214.5,
-      "change_pct": 1.659,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 214.60000610351562,
+      "change_pct": 1.706,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ICICIBANK",
-          "change_pct": 1.062
+          "change_pct": 1.129
         },
         {
           "symbol": "INDUSINDBK",
-          "change_pct": 0.934
+          "change_pct": 1.095
         },
         {
           "symbol": "CANBK",
-          "change_pct": 0.916
+          "change_pct": 0.788
         },
         {
           "symbol": "PNB",
-          "change_pct": 0.826
-        },
-        {
-          "symbol": "FEDERALBNK",
-          "change_pct": 0.733
+          "change_pct": 0.72
         },
         {
           "symbol": "AXISBANK",
-          "change_pct": 0.624
-        },
-        {
-          "symbol": "HDFCBANK",
-          "change_pct": 0.588
+          "change_pct": 0.673
         },
         {
           "symbol": "KOTAKBANK",
-          "change_pct": 0.537
+          "change_pct": 0.624
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "change_pct": 0.62
+        },
+        {
+          "symbol": "HDFCBANK",
+          "change_pct": 0.617
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": 1.052
+      "peer_relative_pct": 1.051
     },
     "DATAPATTNS": {
       "symbol": "DATAPATTNS",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "price": 4938.10009765625,
-      "change_pct": 12.871,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 4953.39990234375,
+      "change_pct": 13.221,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "IDEAFORGE",
-          "change_pct": -0.044
+          "change_pct": -0.055
         },
         {
           "symbol": "APOLLO",
-          "change_pct": -0.271
+          "change_pct": -0.09
         },
         {
           "symbol": "HAL",
-          "change_pct": -0.762
+          "change_pct": -0.698
         },
         {
           "symbol": "DCXINDIA",
-          "change_pct": -1.855
+          "change_pct": -1.588
         },
         {
           "symbol": "BEL",
-          "change_pct": -3.584
+          "change_pct": -3.453
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": 14.174
+      "peer_relative_pct": 14.398
     },
     "GVT&D": {
       "symbol": "GVT&D",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "price": 4129.0,
-      "change_pct": -0.242,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 4141.7001953125,
+      "change_pct": 0.065,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
+          "symbol": "DIACABS",
+          "change_pct": 0.989
+        },
+        {
           "symbol": "TEGA",
-          "change_pct": 0.631
+          "change_pct": 0.593
         },
         {
           "symbol": "CUMMINSIND",
-          "change_pct": 0.188
-        },
-        {
-          "symbol": "DIACABS",
-          "change_pct": 0.174
+          "change_pct": 0.41
         },
         {
           "symbol": "BHEL",
-          "change_pct": 0.15
+          "change_pct": 0.288
         },
         {
           "symbol": "RAYMOND",
-          "change_pct": -0.378
+          "change_pct": -0.08
         },
         {
           "symbol": "TDPOWERSYS",
-          "change_pct": -1.143
+          "change_pct": -0.916
         },
         {
           "symbol": "KIRLOSENG",
-          "change_pct": -1.167
+          "change_pct": -0.974
         },
         {
           "symbol": "GREAVESCOT",
-          "change_pct": -1.218
+          "change_pct": -1.105
         }
       ],
       "peer_count": 9,
-      "peer_relative_pct": 0.254
+      "peer_relative_pct": 0.32
     },
     "PERSISTENT": {
       "symbol": "PERSISTENT",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 6414.0,
-      "change_pct": -0.404,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 6425.0,
+      "change_pct": -0.233,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "INFY",
-          "change_pct": 0.697
+          "change_pct": 0.598
         },
         {
           "symbol": "HCLTECH",
-          "change_pct": 0.199
+          "change_pct": 0.331
         },
         {
           "symbol": "ESDS",
-          "change_pct": -0.213
-        },
-        {
-          "symbol": "TCS",
-          "change_pct": -0.44
+          "change_pct": -0.222
         },
         {
           "symbol": "COFORGE",
-          "change_pct": -0.591
+          "change_pct": -0.351
+        },
+        {
+          "symbol": "TCS",
+          "change_pct": -0.485
         },
         {
           "symbol": "IVALUE",
-          "change_pct": -0.915
+          "change_pct": -0.996
         },
         {
           "symbol": "TECHM",
-          "change_pct": -2.126
+          "change_pct": -2.11
         },
         {
           "symbol": "REDINGTON",
-          "change_pct": -2.494
+          "change_pct": -2.463
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": 0.331
+      "peer_relative_pct": 0.479
     },
     "NTPC": {
       "symbol": "NTPC",
       "sector": "Utilities",
       "industry": "Utilities - Regulated Electric",
-      "price": 323.6000061035156,
-      "change_pct": -1.176,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 323.3999938964844,
+      "change_pct": -1.237,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "POWERGRID",
-          "change_pct": -0.454
+          "change_pct": -0.605
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -0.722
+      "peer_relative_pct": -0.632
     },
     "POWERGRID": {
       "symbol": "POWERGRID",
       "sector": "Utilities",
       "industry": "Utilities - Regulated Electric",
-      "price": 263.29998779296875,
-      "change_pct": -0.454,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 262.8999938964844,
+      "change_pct": -0.605,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "NTPC",
-          "change_pct": -1.176
+          "change_pct": -1.237
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 0.722
+      "peer_relative_pct": 0.632
     },
     "ONGC": {
       "symbol": "ONGC",
@@ -2505,7 +2516,7 @@
       "industry": "Oil & Gas Integrated",
       "price": 223.8000030517578,
       "change_pct": -0.732,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -2514,29 +2525,29 @@
       "symbol": "TRENT",
       "sector": "Consumer Cyclical",
       "industry": "Apparel Retail",
-      "price": 3309.800048828125,
-      "change_pct": 0.121,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 3311.39990234375,
+      "change_pct": 0.169,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "V2RETAIL",
-          "change_pct": 2.059
+          "change_pct": 1.913
         },
         {
           "symbol": "STYLEBAAZA",
-          "change_pct": -1.153
+          "change_pct": -1.136
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -0.332
+      "peer_relative_pct": -0.22
     },
     "SGMART": {
       "symbol": "SGMART",
       "sector": "Industrials",
       "industry": "Industrial Distribution",
-      "price": 803.4000244140625,
-      "change_pct": -0.582,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 805.5499877929688,
+      "change_pct": -0.316,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -2545,89 +2556,89 @@
       "symbol": "CGPOWER",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "price": 806.8499755859375,
-      "change_pct": 0.23,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 808.4000244140625,
+      "change_pct": 0.422,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "POLYCAB",
-          "change_pct": 1.679
+          "change_pct": 1.74
         },
         {
           "symbol": "HEGAM",
-          "change_pct": 1.12
-        },
-        {
-          "symbol": "MARSONS",
-          "change_pct": 1.014
+          "change_pct": 1.283
         },
         {
           "symbol": "QPOWER",
-          "change_pct": 0.944
+          "change_pct": 1.153
+        },
+        {
+          "symbol": "MARSONS",
+          "change_pct": 1.071
         },
         {
           "symbol": "MARINE",
-          "change_pct": 0.39
+          "change_pct": 0.824
+        },
+        {
+          "symbol": "POWERINDIA",
+          "change_pct": 0.16
         },
         {
           "symbol": "KANOHAR",
           "change_pct": 0.04
         },
         {
-          "symbol": "MVELECTRO",
-          "change_pct": -0.02
-        },
-        {
           "symbol": "ENRIN",
-          "change_pct": -0.104
+          "change_pct": 0.024
         }
       ],
       "peer_count": 10,
-      "peer_relative_pct": -0.002
+      "peer_relative_pct": 0.06
     },
     "JSWSTEEL": {
       "symbol": "JSWSTEEL",
       "sector": "Basic Materials",
       "industry": "Steel",
-      "price": 1347.800048828125,
-      "change_pct": 0.283,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1346.0,
+      "change_pct": 0.149,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
-          "symbol": "TATASTEEL",
-          "change_pct": 1.505
+          "symbol": "SAMBHV",
+          "change_pct": 1.299
         },
         {
-          "symbol": "SAMBHV",
-          "change_pct": 1.168
+          "symbol": "TATASTEEL",
+          "change_pct": 1.228
         },
         {
           "symbol": "RATNAVEER",
-          "change_pct": 0.579
-        },
-        {
-          "symbol": "APLAPOLLO",
-          "change_pct": 0.463
+          "change_pct": 0.831
         },
         {
           "symbol": "MANINDS",
-          "change_pct": 0.37
+          "change_pct": 0.419
+        },
+        {
+          "symbol": "APLAPOLLO",
+          "change_pct": 0.379
         },
         {
           "symbol": "WELCORP",
-          "change_pct": -0.925
+          "change_pct": -1.093
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": -0.244
+      "peer_relative_pct": -0.361
     },
     "ADANIENSOL": {
       "symbol": "ADANIENSOL",
       "sector": "Utilities",
       "industry": "Utilities - Independent Power Producers",
-      "price": 1343.199951171875,
-      "change_pct": 0.419,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1341.0,
+      "change_pct": 0.254,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "TATAPOWER",
@@ -2635,99 +2646,99 @@
         },
         {
           "symbol": "ADANIPOWER",
-          "change_pct": -3.389
+          "change_pct": -3.45
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": 2.35
+      "peer_relative_pct": 2.216
     },
     "MUTHOOTFIN": {
       "symbol": "MUTHOOTFIN",
       "sector": "Financial Services",
       "industry": "Credit Services",
-      "price": 2607.699951171875,
-      "change_pct": 2.464,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2613.0,
+      "change_pct": 2.672,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "CHOLAFIN",
-          "change_pct": 3.053
+          "change_pct": 3.485
         },
         {
           "symbol": "SHRIRAMFIN",
-          "change_pct": 2.58
+          "change_pct": 2.853
         },
         {
           "symbol": "UGROCAP",
-          "change_pct": 1.904
+          "change_pct": 1.852
         },
         {
           "symbol": "BAJFINANCE",
-          "change_pct": 1.305
+          "change_pct": 1.565
         },
         {
           "symbol": "IIFL",
-          "change_pct": 0.231
+          "change_pct": 0.222
         },
         {
           "symbol": "IREDA",
-          "change_pct": 0.163
+          "change_pct": 0.082
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": 0.925
+      "peer_relative_pct": 0.996
     },
     "FEDERALBNK": {
       "symbol": "FEDERALBNK",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 357.29998779296875,
-      "change_pct": 0.733,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 356.8999938964844,
+      "change_pct": 0.62,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "UNIONBANK",
-          "change_pct": 1.659
+          "change_pct": 1.706
         },
         {
           "symbol": "ICICIBANK",
-          "change_pct": 1.062
+          "change_pct": 1.129
         },
         {
           "symbol": "INDUSINDBK",
-          "change_pct": 0.934
+          "change_pct": 1.095
         },
         {
           "symbol": "CANBK",
-          "change_pct": 0.916
+          "change_pct": 0.788
         },
         {
           "symbol": "PNB",
-          "change_pct": 0.826
+          "change_pct": 0.72
         },
         {
           "symbol": "AXISBANK",
+          "change_pct": 0.673
+        },
+        {
+          "symbol": "KOTAKBANK",
           "change_pct": 0.624
         },
         {
           "symbol": "HDFCBANK",
-          "change_pct": 0.588
-        },
-        {
-          "symbol": "KOTAKBANK",
-          "change_pct": 0.537
+          "change_pct": 0.617
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": 0.042
+      "peer_relative_pct": -0.134
     },
     "PIIND": {
       "symbol": "PIIND",
       "sector": "Basic Materials",
       "industry": "Agricultural Inputs",
-      "price": 1649.0999755859375,
-      "change_pct": 1.671,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1655.0,
+      "change_pct": 2.035,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -2736,105 +2747,105 @@
       "symbol": "GREAVESCOT",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "price": 348.6000061035156,
-      "change_pct": -1.218,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 349.0,
+      "change_pct": -1.105,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
+          "symbol": "DIACABS",
+          "change_pct": 0.989
+        },
+        {
           "symbol": "TEGA",
-          "change_pct": 0.631
+          "change_pct": 0.593
         },
         {
           "symbol": "CUMMINSIND",
-          "change_pct": 0.188
-        },
-        {
-          "symbol": "DIACABS",
-          "change_pct": 0.174
+          "change_pct": 0.41
         },
         {
           "symbol": "BHEL",
-          "change_pct": 0.15
+          "change_pct": 0.288
         },
         {
           "symbol": "GVT&D",
-          "change_pct": -0.242
+          "change_pct": 0.065
         },
         {
           "symbol": "RAYMOND",
-          "change_pct": -0.378
+          "change_pct": -0.08
         },
         {
           "symbol": "TDPOWERSYS",
-          "change_pct": -1.143
+          "change_pct": -0.916
         },
         {
           "symbol": "KIRLOSENG",
-          "change_pct": -1.167
+          "change_pct": -0.974
         }
       ],
       "peer_count": 9,
-      "peer_relative_pct": -0.831
+      "peer_relative_pct": -0.98
     },
     "CHOLAFIN": {
       "symbol": "CHOLAFIN",
       "sector": "Financial Services",
       "industry": "Credit Services",
-      "price": 1762.199951171875,
-      "change_pct": 3.053,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1769.5999755859375,
+      "change_pct": 3.485,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHRIRAMFIN",
-          "change_pct": 2.58
+          "change_pct": 2.853
         },
         {
           "symbol": "MUTHOOTFIN",
-          "change_pct": 2.464
+          "change_pct": 2.672
         },
         {
           "symbol": "UGROCAP",
-          "change_pct": 1.904
+          "change_pct": 1.852
         },
         {
           "symbol": "BAJFINANCE",
-          "change_pct": 1.305
+          "change_pct": 1.565
         },
         {
           "symbol": "IIFL",
-          "change_pct": 0.231
+          "change_pct": 0.222
         },
         {
           "symbol": "IREDA",
-          "change_pct": 0.163
+          "change_pct": 0.082
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": 1.612
+      "peer_relative_pct": 1.944
     },
     "LGEINDIA": {
       "symbol": "LGEINDIA",
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "price": 1760.5999755859375,
-      "change_pct": 1.575,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1760.0999755859375,
+      "change_pct": 1.546,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "DIXON",
-          "change_pct": 0.453
+          "change_pct": 0.498
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 1.122
+      "peer_relative_pct": 1.048
     },
     "AMBER": {
       "symbol": "AMBER",
       "sector": "Consumer Cyclical",
       "industry": "Furnishings, Fixtures & Appliances",
-      "price": 6833.5,
-      "change_pct": -0.124,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 6863.0,
+      "change_pct": 0.307,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -2845,27 +2856,27 @@
       "industry": "Utilities - Independent Power Producers",
       "price": 325.79998779296875,
       "change_pct": -0.474,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ADANIENSOL",
-          "change_pct": 0.419
+          "change_pct": 0.254
         },
         {
           "symbol": "ADANIPOWER",
-          "change_pct": -3.389
+          "change_pct": -3.45
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": 1.011
+      "peer_relative_pct": 1.124
     },
     "JIOFIN": {
       "symbol": "JIOFIN",
       "sector": "Financial Services",
       "industry": "Asset Management",
-      "price": 217.5399932861328,
-      "change_pct": 0.462,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 217.6699981689453,
+      "change_pct": 0.522,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -2874,169 +2885,169 @@
       "symbol": "CDSL",
       "sector": "Financial Services",
       "industry": "Capital Markets",
-      "price": 1408.0,
-      "change_pct": -0.424,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1409.699951171875,
+      "change_pct": -0.304,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
+          "symbol": "GROWW",
+          "change_pct": -0.221
+        },
+        {
           "symbol": "ANGELONE",
-          "change_pct": -0.39
+          "change_pct": -0.221
         },
         {
           "symbol": "SGFIN",
-          "change_pct": -0.784
-        },
-        {
-          "symbol": "GROWW",
-          "change_pct": -0.829
+          "change_pct": -0.8
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": 0.244
+      "peer_relative_pct": 0.11
     },
     "ENRIN": {
       "symbol": "ENRIN",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "price": 3275.60009765625,
-      "change_pct": -0.104,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 3279.800048828125,
+      "change_pct": 0.024,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "POLYCAB",
-          "change_pct": 1.679
+          "change_pct": 1.74
         },
         {
           "symbol": "HEGAM",
-          "change_pct": 1.12
-        },
-        {
-          "symbol": "MARSONS",
-          "change_pct": 1.014
+          "change_pct": 1.283
         },
         {
           "symbol": "QPOWER",
-          "change_pct": 0.944
+          "change_pct": 1.153
+        },
+        {
+          "symbol": "MARSONS",
+          "change_pct": 1.071
         },
         {
           "symbol": "MARINE",
-          "change_pct": 0.39
+          "change_pct": 0.824
         },
         {
           "symbol": "CGPOWER",
-          "change_pct": 0.23
+          "change_pct": 0.422
+        },
+        {
+          "symbol": "POWERINDIA",
+          "change_pct": 0.16
         },
         {
           "symbol": "KANOHAR",
           "change_pct": 0.04
-        },
-        {
-          "symbol": "MVELECTRO",
-          "change_pct": -0.02
         }
       ],
       "peer_count": 10,
-      "peer_relative_pct": -0.369
+      "peer_relative_pct": -0.378
     },
     "SGFIN": {
       "symbol": "SGFIN",
       "sector": "Financial Services",
       "industry": "Capital Markets",
-      "price": 620.2000122070312,
-      "change_pct": -0.784,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 620.0999755859375,
+      "change_pct": -0.8,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
+          "symbol": "GROWW",
+          "change_pct": -0.221
+        },
+        {
           "symbol": "ANGELONE",
-          "change_pct": -0.39
+          "change_pct": -0.221
         },
         {
           "symbol": "CDSL",
-          "change_pct": -0.424
-        },
-        {
-          "symbol": "GROWW",
-          "change_pct": -0.829
+          "change_pct": -0.304
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": -0.236
+      "peer_relative_pct": -0.551
     },
     "MARSONS": {
       "symbol": "MARSONS",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "price": 177.24000549316406,
-      "change_pct": 1.014,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 177.33999633789062,
+      "change_pct": 1.071,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "POLYCAB",
-          "change_pct": 1.679
+          "change_pct": 1.74
         },
         {
           "symbol": "HEGAM",
-          "change_pct": 1.12
+          "change_pct": 1.283
         },
         {
           "symbol": "QPOWER",
-          "change_pct": 0.944
+          "change_pct": 1.153
         },
         {
           "symbol": "MARINE",
-          "change_pct": 0.39
+          "change_pct": 0.824
         },
         {
           "symbol": "CGPOWER",
-          "change_pct": 0.23
+          "change_pct": 0.422
+        },
+        {
+          "symbol": "POWERINDIA",
+          "change_pct": 0.16
         },
         {
           "symbol": "KANOHAR",
           "change_pct": 0.04
         },
         {
-          "symbol": "MVELECTRO",
-          "change_pct": -0.02
-        },
-        {
           "symbol": "ENRIN",
-          "change_pct": -0.104
+          "change_pct": 0.024
         }
       ],
       "peer_count": 10,
-      "peer_relative_pct": 0.861
+      "peer_relative_pct": 0.773
     },
     "HUBTOWN": {
       "symbol": "HUBTOWN",
       "sector": "Real Estate",
       "industry": "Real Estate - Development",
-      "price": 235.92999267578125,
-      "change_pct": 6.467,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 235.39999389648438,
+      "change_pct": 6.227,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SIGNATURE",
-          "change_pct": 2.797
+          "change_pct": 2.977
         },
         {
           "symbol": "AGIIL",
-          "change_pct": 2.044
+          "change_pct": 2.073
         },
         {
           "symbol": "AJMERA",
-          "change_pct": 0.588
+          "change_pct": 0.909
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": 4.657
+      "peer_relative_pct": 4.241
     },
     "PFOCUS": {
       "symbol": "PFOCUS",
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "price": 233.69000244140625,
-      "change_pct": 0.129,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 233.92999267578125,
+      "change_pct": 0.231,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -3045,25 +3056,25 @@
       "symbol": "YATRA",
       "sector": "Consumer Cyclical",
       "industry": "Travel Services",
-      "price": 90.1500015258789,
-      "change_pct": -0.321,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 90.48999786376953,
+      "change_pct": 0.055,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "THOMASCOOK",
-          "change_pct": 4.195
+          "change_pct": 4.005
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -4.516
+      "peer_relative_pct": -3.95
     },
     "HINDOILEXP": {
       "symbol": "HINDOILEXP",
       "sector": "Energy",
       "industry": "Oil & Gas E&P",
-      "price": 219.3300018310547,
-      "change_pct": 0.014,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 219.33999633789062,
+      "change_pct": 0.018,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -3072,221 +3083,221 @@
       "symbol": "JSLL",
       "sector": "Healthcare",
       "industry": "Medical Care Facilities",
-      "price": 347.0,
-      "change_pct": -0.316,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 345.70001220703125,
+      "change_pct": -0.689,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "JLHL",
-          "change_pct": -0.016
+          "change_pct": 0.063
         },
         {
           "symbol": "APOLLOHOSP",
-          "change_pct": -0.134
+          "change_pct": 0.016
         },
         {
           "symbol": "MAXHEALTH",
-          "change_pct": -1.464
+          "change_pct": -1.566
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": 0.222
+      "peer_relative_pct": -0.193
     },
     "SHALPAINTS": {
       "symbol": "SHALPAINTS",
       "sector": "Basic Materials",
       "industry": "Specialty Chemicals",
-      "price": 125.22000122070312,
-      "change_pct": 1.971,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 125.20999908447266,
+      "change_pct": 1.963,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "TINNARUBR",
-          "change_pct": -1.067
+          "change_pct": -1.04
         },
         {
           "symbol": "NEOGEN",
-          "change_pct": -1.817
+          "change_pct": -1.715
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": 3.413
+      "peer_relative_pct": 3.341
     },
     "KITEX": {
       "symbol": "KITEX",
       "sector": "Consumer Cyclical",
       "industry": "Apparel Manufacturing",
-      "price": 165.1699981689453,
-      "change_pct": -0.858,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 165.35000610351562,
+      "change_pct": -0.75,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "GOKEX",
-          "change_pct": 3.086
+          "change_pct": 2.727
         },
         {
           "symbol": "PGIL",
-          "change_pct": -0.641
+          "change_pct": -0.485
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -2.08
+      "peer_relative_pct": -1.871
     },
     "UGROCAP": {
       "symbol": "UGROCAP",
       "sector": "Financial Services",
       "industry": "Credit Services",
-      "price": 78.12999725341797,
-      "change_pct": 1.904,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 78.08999633789062,
+      "change_pct": 1.852,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "CHOLAFIN",
-          "change_pct": 3.053
+          "change_pct": 3.485
         },
         {
           "symbol": "SHRIRAMFIN",
-          "change_pct": 2.58
+          "change_pct": 2.853
         },
         {
           "symbol": "MUTHOOTFIN",
-          "change_pct": 2.464
+          "change_pct": 2.672
         },
         {
           "symbol": "BAJFINANCE",
-          "change_pct": 1.305
+          "change_pct": 1.565
         },
         {
           "symbol": "IIFL",
-          "change_pct": 0.231
+          "change_pct": 0.222
         },
         {
           "symbol": "IREDA",
-          "change_pct": 0.163
+          "change_pct": 0.082
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": 0.271
+      "peer_relative_pct": 0.039
     },
     "THOMASCOOK": {
       "symbol": "THOMASCOOK",
       "sector": "Consumer Cyclical",
       "industry": "Travel Services",
-      "price": 137.10000610351562,
-      "change_pct": 4.195,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 136.85000610351562,
+      "change_pct": 4.005,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "YATRA",
-          "change_pct": -0.321
+          "change_pct": 0.055
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 4.516
+      "peer_relative_pct": 3.95
     },
     "FILATEX": {
       "symbol": "FILATEX",
       "sector": "Consumer Cyclical",
       "industry": "Textile Manufacturing",
-      "price": 119.36000061035156,
-      "change_pct": 2.455,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 119.30000305175781,
+      "change_pct": 2.403,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
-          "symbol": "ICIL",
-          "change_pct": -0.458
+          "symbol": "WELSPUNLIV",
+          "change_pct": -0.65
         },
         {
-          "symbol": "WELSPUNLIV",
-          "change_pct": -0.755
+          "symbol": "ICIL",
+          "change_pct": -0.77
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": 3.062
+      "peer_relative_pct": 3.113
     },
     "IVALUE": {
       "symbol": "IVALUE",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 255.5500030517578,
-      "change_pct": -0.915,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 255.33999633789062,
+      "change_pct": -0.996,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "INFY",
-          "change_pct": 0.697
+          "change_pct": 0.598
         },
         {
           "symbol": "HCLTECH",
-          "change_pct": 0.199
+          "change_pct": 0.331
         },
         {
           "symbol": "ESDS",
-          "change_pct": -0.213
+          "change_pct": -0.222
         },
         {
           "symbol": "PERSISTENT",
-          "change_pct": -0.404
-        },
-        {
-          "symbol": "TCS",
-          "change_pct": -0.44
+          "change_pct": -0.233
         },
         {
           "symbol": "COFORGE",
-          "change_pct": -0.591
+          "change_pct": -0.351
+        },
+        {
+          "symbol": "TCS",
+          "change_pct": -0.485
         },
         {
           "symbol": "TECHM",
-          "change_pct": -2.126
+          "change_pct": -2.11
         },
         {
           "symbol": "REDINGTON",
-          "change_pct": -2.494
+          "change_pct": -2.463
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": -0.244
+      "peer_relative_pct": -0.379
     },
     "EBGNG": {
       "symbol": "EBGNG",
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "price": 511.54998779296875,
-      "change_pct": -0.554,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 511.70001220703125,
+      "change_pct": -0.525,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "NETWEB",
-          "change_pct": 0.294
+          "change_pct": 0.427
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -0.848
+      "peer_relative_pct": -0.952
     },
     "AVALON": {
       "symbol": "AVALON",
       "sector": "Technology",
       "industry": "Electronic Components",
-      "price": 2084.60009765625,
-      "change_pct": 1.688,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2111.5,
+      "change_pct": 3.0,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "KAYNES",
-          "change_pct": 0.422
+          "change_pct": 0.632
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 1.266
+      "peer_relative_pct": 2.368
     },
     "DELTACORP": {
       "symbol": "DELTACORP",
       "sector": "Consumer Cyclical",
       "industry": "Resorts & Casinos",
-      "price": 84.51000213623047,
-      "change_pct": -0.588,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 84.4000015258789,
+      "change_pct": -0.718,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -3295,149 +3306,149 @@
       "symbol": "MARINE",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "price": 450.8500061035156,
-      "change_pct": 0.39,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 452.79998779296875,
+      "change_pct": 0.824,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "POLYCAB",
-          "change_pct": 1.679
+          "change_pct": 1.74
         },
         {
           "symbol": "HEGAM",
-          "change_pct": 1.12
-        },
-        {
-          "symbol": "MARSONS",
-          "change_pct": 1.014
+          "change_pct": 1.283
         },
         {
           "symbol": "QPOWER",
-          "change_pct": 0.944
+          "change_pct": 1.153
+        },
+        {
+          "symbol": "MARSONS",
+          "change_pct": 1.071
         },
         {
           "symbol": "CGPOWER",
-          "change_pct": 0.23
+          "change_pct": 0.422
+        },
+        {
+          "symbol": "POWERINDIA",
+          "change_pct": 0.16
         },
         {
           "symbol": "KANOHAR",
           "change_pct": 0.04
         },
         {
-          "symbol": "MVELECTRO",
-          "change_pct": -0.02
-        },
-        {
           "symbol": "ENRIN",
-          "change_pct": -0.104
+          "change_pct": 0.024
         }
       ],
       "peer_count": 10,
-      "peer_relative_pct": 0.174
+      "peer_relative_pct": 0.502
     },
     "MANAKCOAT": {
       "symbol": "MANAKCOAT",
       "sector": "Industrials",
       "industry": "Metal Fabrication",
-      "price": 169.50999450683594,
-      "change_pct": -1.16,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 169.3300018310547,
+      "change_pct": -1.265,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "HAPPYFORGE",
-          "change_pct": 1.551
+          "change_pct": 1.727
         },
         {
           "symbol": "INDOMIM",
-          "change_pct": 1.526
+          "change_pct": 1.47
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -2.699
+      "peer_relative_pct": -2.864
     },
     "KOPRAN": {
       "symbol": "KOPRAN",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "price": 297.6000061035156,
-      "change_pct": 1.518,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 298.5,
+      "change_pct": 1.825,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
-          "symbol": "SYMBIOTEC",
-          "change_pct": -0.407
+          "symbol": "RUBICON",
+          "change_pct": -0.387
         },
         {
-          "symbol": "RUBICON",
-          "change_pct": -0.443
+          "symbol": "SYMBIOTEC",
+          "change_pct": -0.393
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": 1.943
+      "peer_relative_pct": 2.215
     },
     "SKYGOLD": {
       "symbol": "SKYGOLD",
       "sector": "Consumer Cyclical",
       "industry": "Luxury Goods",
-      "price": 912.5999755859375,
-      "change_pct": -1.319,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 914.7999877929688,
+      "change_pct": -1.081,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "TITAN",
-          "change_pct": 2.511
+          "change_pct": 2.13
         },
         {
           "symbol": "KALYANKJIL",
-          "change_pct": 0.995
+          "change_pct": 0.559
         },
         {
           "symbol": "KDDL",
-          "change_pct": -0.217
+          "change_pct": -0.111
         },
         {
           "symbol": "BLUESTONE",
-          "change_pct": -0.402
+          "change_pct": -0.452
         },
         {
           "symbol": "LALITHAA",
-          "change_pct": -1.016
+          "change_pct": -1.0
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -1.693
+      "peer_relative_pct": -1.306
     },
     "ARIS": {
       "symbol": "ARIS",
       "sector": "Industrials",
       "industry": "Engineering & Construction",
-      "price": 196.0,
-      "change_pct": -2.293,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 196.1199951171875,
+      "change_pct": -2.233,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "CEMPRO",
-          "change_pct": 1.139
+          "change_pct": 1.389
         },
         {
           "symbol": "LT",
-          "change_pct": 0.669
+          "change_pct": 0.804
         },
         {
           "symbol": "GLASSWALL",
-          "change_pct": -0.314
+          "change_pct": -0.353
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": -2.791
+      "peer_relative_pct": -2.846
     },
     "VEEGALAND": {
       "symbol": "VEEGALAND",
       "sector": "Real Estate",
       "industry": "Real Estate - Diversified",
-      "price": 166.57000732421875,
-      "change_pct": 1.753,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 166.8300018310547,
+      "change_pct": 1.912,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -3446,37 +3457,37 @@
       "symbol": "SHIPROCKET",
       "sector": "Technology",
       "industry": "Software - Application",
-      "price": 121.0999984741211,
-      "change_pct": 0.165,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 121.30000305175781,
+      "change_pct": 0.331,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "BBOX",
-          "change_pct": 1.252
+          "change_pct": 1.275
         },
         {
           "symbol": "URBANCO",
-          "change_pct": 0.681
+          "change_pct": 0.75
         },
         {
           "symbol": "INTELLECT",
-          "change_pct": -0.562
+          "change_pct": -0.327
         },
         {
           "symbol": "TANLA",
-          "change_pct": -1.441
+          "change_pct": -1.581
         }
       ],
       "peer_count": 4,
-      "peer_relative_pct": 0.183
+      "peer_relative_pct": 0.302
     },
     "DHAMPURSUG": {
       "symbol": "DHAMPURSUG",
       "sector": "Consumer Defensive",
       "industry": "Confectioners",
-      "price": 197.3000030517578,
-      "change_pct": 0.325,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 197.4499969482422,
+      "change_pct": 0.402,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -3485,65 +3496,65 @@
       "symbol": "JLHL",
       "sector": "Healthcare",
       "industry": "Medical Care Facilities",
-      "price": 315.45001220703125,
-      "change_pct": -0.016,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 315.70001220703125,
+      "change_pct": 0.063,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "APOLLOHOSP",
-          "change_pct": -0.134
+          "change_pct": 0.016
         },
         {
           "symbol": "JSLL",
-          "change_pct": -0.316
+          "change_pct": -0.689
         },
         {
           "symbol": "MAXHEALTH",
-          "change_pct": -1.464
+          "change_pct": -1.566
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": 0.622
+      "peer_relative_pct": 0.809
     },
     "KDDL": {
       "symbol": "KDDL",
       "sector": "Consumer Cyclical",
       "industry": "Luxury Goods",
-      "price": 4510.2001953125,
-      "change_pct": -0.217,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 4515.0,
+      "change_pct": -0.111,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "TITAN",
-          "change_pct": 2.511
+          "change_pct": 2.13
         },
         {
           "symbol": "KALYANKJIL",
-          "change_pct": 0.995
+          "change_pct": 0.559
         },
         {
           "symbol": "BLUESTONE",
-          "change_pct": -0.402
+          "change_pct": -0.452
         },
         {
           "symbol": "LALITHAA",
-          "change_pct": -1.016
+          "change_pct": -1.0
         },
         {
           "symbol": "SKYGOLD",
-          "change_pct": -1.319
+          "change_pct": -1.081
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -0.371
+      "peer_relative_pct": -0.142
     },
     "PARAGMILK": {
       "symbol": "PARAGMILK",
       "sector": "Consumer Defensive",
       "industry": "Packaged Foods",
-      "price": 370.0,
-      "change_pct": -1.687,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 369.20001220703125,
+      "change_pct": -1.9,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -3552,81 +3563,81 @@
       "symbol": "SSWL",
       "sector": "Consumer Cyclical",
       "industry": "Auto Parts",
-      "price": 424.6000061035156,
-      "change_pct": -1.702,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 425.3999938964844,
+      "change_pct": -1.516,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHARDAMOTR",
-          "change_pct": 3.986
+          "change_pct": 4.158
         },
         {
           "symbol": "GABRIEL",
-          "change_pct": 2.965
+          "change_pct": 3.318
         },
         {
           "symbol": "DHOOTTRANS",
-          "change_pct": 2.279
+          "change_pct": 2.098
         },
         {
           "symbol": "LUMAXTECH",
-          "change_pct": 1.553
+          "change_pct": 1.821
         },
         {
           "symbol": "MOTHERSON",
-          "change_pct": 1.0
+          "change_pct": 1.254
         },
         {
           "symbol": "INDNIPPON",
-          "change_pct": 0.48
+          "change_pct": 0.691
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": -3.746
+      "peer_relative_pct": -3.739
     },
     "MSTCLTD": {
       "symbol": "MSTCLTD",
       "sector": "Industrials",
       "industry": "Conglomerates",
-      "price": 649.1500244140625,
-      "change_pct": 0.8,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 649.3499755859375,
+      "change_pct": 0.831,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "BEML",
-          "change_pct": 4.333
+          "change_pct": 4.703
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -3.533
+      "peer_relative_pct": -3.872
     },
     "TINNARUBR": {
       "symbol": "TINNARUBR",
       "sector": "Basic Materials",
       "industry": "Specialty Chemicals",
-      "price": 932.1500244140625,
-      "change_pct": -1.067,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 932.4000244140625,
+      "change_pct": -1.04,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHALPAINTS",
-          "change_pct": 1.971
+          "change_pct": 1.963
         },
         {
           "symbol": "NEOGEN",
-          "change_pct": -1.817
+          "change_pct": -1.715
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -1.144
+      "peer_relative_pct": -1.164
     },
     "MOLBIO": {
       "symbol": "MOLBIO",
       "sector": "Healthcare",
       "industry": "Medical Devices",
-      "price": 1429.699951171875,
-      "change_pct": -0.07,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1432.0,
+      "change_pct": 0.091,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -3635,201 +3646,201 @@
       "symbol": "KPIGREEN",
       "sector": "Utilities",
       "industry": "Utilities - Renewable",
-      "price": 308.1499938964844,
-      "change_pct": -1.06,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 308.25,
+      "change_pct": -1.027,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ADANIGREEN",
-          "change_pct": -0.008
+          "change_pct": -0.05
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -1.052
+      "peer_relative_pct": -0.977
     },
     "KMEW": {
       "symbol": "KMEW",
       "sector": "Industrials",
       "industry": "Marine Shipping",
-      "price": 725.4500122070312,
-      "change_pct": 2.262,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 736.0,
+      "change_pct": 3.75,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "ADANIPORTS",
-          "change_pct": 0.309
+          "change_pct": 0.236
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 1.953
+      "peer_relative_pct": 3.514
     },
     "GMMPFAUDLR": {
       "symbol": "GMMPFAUDLR",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "price": 1505.0,
-      "change_pct": -1.698,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1508.0,
+      "change_pct": -1.502,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
+          "symbol": "DIACABS",
+          "change_pct": 0.989
+        },
+        {
           "symbol": "TEGA",
-          "change_pct": 0.631
+          "change_pct": 0.593
         },
         {
           "symbol": "CUMMINSIND",
-          "change_pct": 0.188
-        },
-        {
-          "symbol": "DIACABS",
-          "change_pct": 0.174
+          "change_pct": 0.41
         },
         {
           "symbol": "BHEL",
-          "change_pct": 0.15
+          "change_pct": 0.288
         },
         {
           "symbol": "GVT&D",
-          "change_pct": -0.242
+          "change_pct": 0.065
         },
         {
           "symbol": "RAYMOND",
-          "change_pct": -0.378
+          "change_pct": -0.08
         },
         {
           "symbol": "TDPOWERSYS",
-          "change_pct": -1.143
+          "change_pct": -0.916
         },
         {
           "symbol": "KIRLOSENG",
-          "change_pct": -1.167
+          "change_pct": -0.974
         }
       ],
       "peer_count": 9,
-      "peer_relative_pct": -1.364
+      "peer_relative_pct": -1.421
     },
     "MANINDS": {
       "symbol": "MANINDS",
       "sector": "Basic Materials",
       "industry": "Steel",
-      "price": 718.6500244140625,
-      "change_pct": 0.37,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 719.0,
+      "change_pct": 0.419,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
-          "symbol": "TATASTEEL",
-          "change_pct": 1.505
+          "symbol": "SAMBHV",
+          "change_pct": 1.299
         },
         {
-          "symbol": "SAMBHV",
-          "change_pct": 1.168
+          "symbol": "TATASTEEL",
+          "change_pct": 1.228
         },
         {
           "symbol": "RATNAVEER",
-          "change_pct": 0.579
+          "change_pct": 0.831
         },
         {
           "symbol": "APLAPOLLO",
-          "change_pct": 0.463
+          "change_pct": 0.379
         },
         {
           "symbol": "JSWSTEEL",
-          "change_pct": 0.283
+          "change_pct": 0.149
         },
         {
           "symbol": "WELCORP",
-          "change_pct": -0.925
+          "change_pct": -1.093
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": -0.142
+      "peer_relative_pct": -0.046
     },
     "AJMERA": {
       "symbol": "AJMERA",
       "sector": "Real Estate",
       "industry": "Real Estate - Development",
-      "price": 147.16000366210938,
-      "change_pct": 0.588,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 147.6300048828125,
+      "change_pct": 0.909,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "HUBTOWN",
-          "change_pct": 6.467
+          "change_pct": 6.227
         },
         {
           "symbol": "SIGNATURE",
-          "change_pct": 2.797
+          "change_pct": 2.977
         },
         {
           "symbol": "AGIIL",
-          "change_pct": 2.044
+          "change_pct": 2.073
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": -3.181
+      "peer_relative_pct": -2.85
     },
     "RATNAVEER": {
       "symbol": "RATNAVEER",
       "sector": "Basic Materials",
       "industry": "Steel",
-      "price": 477.79998779296875,
-      "change_pct": 0.579,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 479.0,
+      "change_pct": 0.831,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
-          "symbol": "TATASTEEL",
-          "change_pct": 1.505
-        },
-        {
           "symbol": "SAMBHV",
-          "change_pct": 1.168
+          "change_pct": 1.299
         },
         {
-          "symbol": "APLAPOLLO",
-          "change_pct": 0.463
+          "symbol": "TATASTEEL",
+          "change_pct": 1.228
         },
         {
           "symbol": "MANINDS",
-          "change_pct": 0.37
+          "change_pct": 0.419
+        },
+        {
+          "symbol": "APLAPOLLO",
+          "change_pct": 0.379
         },
         {
           "symbol": "JSWSTEEL",
-          "change_pct": 0.283
+          "change_pct": 0.149
         },
         {
           "symbol": "WELCORP",
-          "change_pct": -0.925
+          "change_pct": -1.093
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": 0.102
+      "peer_relative_pct": 0.434
     },
     "STYLEBAAZA": {
       "symbol": "STYLEBAAZA",
       "sector": "Consumer Cyclical",
       "industry": "Apparel Retail",
-      "price": 582.9000244140625,
-      "change_pct": -1.153,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 583.0,
+      "change_pct": -1.136,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "V2RETAIL",
-          "change_pct": 2.059
+          "change_pct": 1.913
         },
         {
           "symbol": "TRENT",
-          "change_pct": 0.121
+          "change_pct": 0.169
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -2.243
+      "peer_relative_pct": -2.177
     },
     "VRLLOG": {
       "symbol": "VRLLOG",
       "sector": "Industrials",
       "industry": "Trucking",
-      "price": 334.5,
-      "change_pct": -0.06,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 332.95001220703125,
+      "change_pct": -0.523,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -3838,241 +3849,241 @@
       "symbol": "GLASSWALL",
       "sector": "Industrials",
       "industry": "Engineering & Construction",
-      "price": 254.1999969482422,
-      "change_pct": -0.314,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 254.10000610351562,
+      "change_pct": -0.353,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "CEMPRO",
-          "change_pct": 1.139
+          "change_pct": 1.389
         },
         {
           "symbol": "LT",
-          "change_pct": 0.669
+          "change_pct": 0.804
         },
         {
           "symbol": "ARIS",
-          "change_pct": -2.293
+          "change_pct": -2.233
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": -0.152
+      "peer_relative_pct": -0.34
     },
     "NEOGEN": {
       "symbol": "NEOGEN",
       "sector": "Basic Materials",
       "industry": "Specialty Chemicals",
-      "price": 2965.89990234375,
-      "change_pct": -1.817,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2969.0,
+      "change_pct": -1.715,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHALPAINTS",
-          "change_pct": 1.971
+          "change_pct": 1.963
         },
         {
           "symbol": "TINNARUBR",
-          "change_pct": -1.067
+          "change_pct": -1.04
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -2.269
+      "peer_relative_pct": -2.176
     },
     "MVELECTRO": {
       "symbol": "MVELECTRO",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "price": 743.7999877929688,
-      "change_pct": -0.02,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 743.5,
+      "change_pct": -0.06,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "POLYCAB",
-          "change_pct": 1.679
+          "change_pct": 1.74
         },
         {
           "symbol": "HEGAM",
-          "change_pct": 1.12
-        },
-        {
-          "symbol": "MARSONS",
-          "change_pct": 1.014
+          "change_pct": 1.283
         },
         {
           "symbol": "QPOWER",
-          "change_pct": 0.944
+          "change_pct": 1.153
+        },
+        {
+          "symbol": "MARSONS",
+          "change_pct": 1.071
         },
         {
           "symbol": "MARINE",
-          "change_pct": 0.39
+          "change_pct": 0.824
         },
         {
           "symbol": "CGPOWER",
-          "change_pct": 0.23
+          "change_pct": 0.422
+        },
+        {
+          "symbol": "POWERINDIA",
+          "change_pct": 0.16
         },
         {
           "symbol": "KANOHAR",
           "change_pct": 0.04
-        },
-        {
-          "symbol": "ENRIN",
-          "change_pct": -0.104
         }
       ],
       "peer_count": 10,
-      "peer_relative_pct": -0.277
+      "peer_relative_pct": -0.471
     },
     "BBOX": {
       "symbol": "BBOX",
       "sector": "Technology",
       "industry": "Software - Application",
-      "price": 1059.75,
-      "change_pct": 1.252,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1060.0,
+      "change_pct": 1.275,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "URBANCO",
-          "change_pct": 0.681
+          "change_pct": 0.75
         },
         {
           "symbol": "SHIPROCKET",
-          "change_pct": 0.165
+          "change_pct": 0.331
         },
         {
           "symbol": "INTELLECT",
-          "change_pct": -0.562
+          "change_pct": -0.327
         },
         {
           "symbol": "TANLA",
-          "change_pct": -1.441
+          "change_pct": -1.581
         }
       ],
       "peer_count": 4,
-      "peer_relative_pct": 1.541
+      "peer_relative_pct": 1.482
     },
     "SHILPAMED": {
       "symbol": "SHILPAMED",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
-      "price": 926.2999877929688,
-      "change_pct": 3.347,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 926.6500244140625,
+      "change_pct": 3.386,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHUKRAMED",
-          "change_pct": 7.03
+          "change_pct": 6.768
         },
         {
           "symbol": "IOLCP",
-          "change_pct": 1.31
+          "change_pct": 1.658
         },
         {
           "symbol": "DIVISLAB",
-          "change_pct": 1.124
+          "change_pct": 1.101
         },
         {
           "symbol": "LAURUSLABS",
-          "change_pct": 0.722
+          "change_pct": 0.787
         },
         {
           "symbol": "SUNPHARMA",
-          "change_pct": 0.429
+          "change_pct": 0.68
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": 1.224
+      "peer_relative_pct": 1.187
     },
     "SHARDAMOTR": {
       "symbol": "SHARDAMOTR",
       "sector": "Consumer Cyclical",
       "industry": "Auto Parts",
-      "price": 1148.0,
-      "change_pct": 3.986,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1149.9000244140625,
+      "change_pct": 4.158,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "GABRIEL",
-          "change_pct": 2.965
+          "change_pct": 3.318
         },
         {
           "symbol": "DHOOTTRANS",
-          "change_pct": 2.279
+          "change_pct": 2.098
         },
         {
           "symbol": "LUMAXTECH",
-          "change_pct": 1.553
+          "change_pct": 1.821
         },
         {
           "symbol": "MOTHERSON",
-          "change_pct": 1.0
+          "change_pct": 1.254
         },
         {
           "symbol": "INDNIPPON",
-          "change_pct": 0.48
+          "change_pct": 0.691
         },
         {
           "symbol": "SSWL",
-          "change_pct": -1.702
+          "change_pct": -1.516
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": 2.89
+      "peer_relative_pct": 2.88
     },
     "PGIL": {
       "symbol": "PGIL",
       "sector": "Consumer Cyclical",
       "industry": "Apparel Manufacturing",
-      "price": 1535.0999755859375,
-      "change_pct": -0.641,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1537.5,
+      "change_pct": -0.485,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "GOKEX",
-          "change_pct": 3.086
+          "change_pct": 2.727
         },
         {
           "symbol": "KITEX",
-          "change_pct": -0.858
+          "change_pct": -0.75
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -1.755
+      "peer_relative_pct": -1.474
     },
     "URBANCO": {
       "symbol": "URBANCO",
       "sector": "Technology",
       "industry": "Software - Application",
-      "price": 190.58999633789062,
-      "change_pct": 0.681,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 190.72000122070312,
+      "change_pct": 0.75,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "BBOX",
-          "change_pct": 1.252
+          "change_pct": 1.275
         },
         {
           "symbol": "SHIPROCKET",
-          "change_pct": 0.165
+          "change_pct": 0.331
         },
         {
           "symbol": "INTELLECT",
-          "change_pct": -0.562
+          "change_pct": -0.327
         },
         {
           "symbol": "TANLA",
-          "change_pct": -1.441
+          "change_pct": -1.581
         }
       ],
       "peer_count": 4,
-      "peer_relative_pct": 0.828
+      "peer_relative_pct": 0.826
     },
     "ENTERO": {
       "symbol": "ENTERO",
       "sector": "Healthcare",
       "industry": "Medical Distribution",
-      "price": 1782.9000244140625,
-      "change_pct": -0.397,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1782.0,
+      "change_pct": -0.447,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -4081,9 +4092,9 @@
       "symbol": "INDIAGLYCO",
       "sector": "Basic Materials",
       "industry": "Chemicals",
-      "price": 280.3999938964844,
-      "change_pct": 0.863,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 280.8500061035156,
+      "change_pct": 1.025,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -4092,53 +4103,53 @@
       "symbol": "KSHINTL",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "price": 1097.0,
-      "change_pct": -2.584,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1096.699951171875,
+      "change_pct": -2.611,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "POLYCAB",
-          "change_pct": 1.679
+          "change_pct": 1.74
         },
         {
           "symbol": "HEGAM",
-          "change_pct": 1.12
-        },
-        {
-          "symbol": "MARSONS",
-          "change_pct": 1.014
+          "change_pct": 1.283
         },
         {
           "symbol": "QPOWER",
-          "change_pct": 0.944
+          "change_pct": 1.153
+        },
+        {
+          "symbol": "MARSONS",
+          "change_pct": 1.071
         },
         {
           "symbol": "MARINE",
-          "change_pct": 0.39
+          "change_pct": 0.824
         },
         {
           "symbol": "CGPOWER",
-          "change_pct": 0.23
+          "change_pct": 0.422
+        },
+        {
+          "symbol": "POWERINDIA",
+          "change_pct": 0.16
         },
         {
           "symbol": "KANOHAR",
           "change_pct": 0.04
-        },
-        {
-          "symbol": "MVELECTRO",
-          "change_pct": -0.02
         }
       ],
       "peer_count": 10,
-      "peer_relative_pct": -3.097
+      "peer_relative_pct": -3.277
     },
     "SKYWAYS": {
       "symbol": "SKYWAYS",
       "sector": "Industrials",
       "industry": "Integrated Freight & Logistics",
-      "price": 119.2699966430664,
-      "change_pct": 0.523,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 118.52999877929688,
+      "change_pct": -0.101,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -4147,169 +4158,169 @@
       "symbol": "QPOWER",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "price": 1733.199951171875,
-      "change_pct": 0.944,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1736.800048828125,
+      "change_pct": 1.153,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "POLYCAB",
-          "change_pct": 1.679
+          "change_pct": 1.74
         },
         {
           "symbol": "HEGAM",
-          "change_pct": 1.12
+          "change_pct": 1.283
         },
         {
           "symbol": "MARSONS",
-          "change_pct": 1.014
+          "change_pct": 1.071
         },
         {
           "symbol": "MARINE",
-          "change_pct": 0.39
+          "change_pct": 0.824
         },
         {
           "symbol": "CGPOWER",
-          "change_pct": 0.23
+          "change_pct": 0.422
+        },
+        {
+          "symbol": "POWERINDIA",
+          "change_pct": 0.16
         },
         {
           "symbol": "KANOHAR",
           "change_pct": 0.04
         },
         {
-          "symbol": "MVELECTRO",
-          "change_pct": -0.02
-        },
-        {
           "symbol": "ENRIN",
-          "change_pct": -0.104
+          "change_pct": 0.024
         }
       ],
       "peer_count": 10,
-      "peer_relative_pct": 0.783
+      "peer_relative_pct": 0.864
     },
     "ESDS": {
       "symbol": "ESDS",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 1078.699951171875,
-      "change_pct": -0.213,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1078.5999755859375,
+      "change_pct": -0.222,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "INFY",
-          "change_pct": 0.697
+          "change_pct": 0.598
         },
         {
           "symbol": "HCLTECH",
-          "change_pct": 0.199
+          "change_pct": 0.331
         },
         {
           "symbol": "PERSISTENT",
-          "change_pct": -0.404
-        },
-        {
-          "symbol": "TCS",
-          "change_pct": -0.44
+          "change_pct": -0.233
         },
         {
           "symbol": "COFORGE",
-          "change_pct": -0.591
+          "change_pct": -0.351
+        },
+        {
+          "symbol": "TCS",
+          "change_pct": -0.485
         },
         {
           "symbol": "IVALUE",
-          "change_pct": -0.915
+          "change_pct": -0.996
         },
         {
           "symbol": "TECHM",
-          "change_pct": -2.126
+          "change_pct": -2.11
         },
         {
           "symbol": "REDINGTON",
-          "change_pct": -2.494
+          "change_pct": -2.463
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": 0.546
+      "peer_relative_pct": 0.492
     },
     "AGIIL": {
       "symbol": "AGIIL",
       "sector": "Real Estate",
       "industry": "Real Estate - Development",
-      "price": 351.8999938964844,
-      "change_pct": 2.044,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 352.0,
+      "change_pct": 2.073,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "HUBTOWN",
-          "change_pct": 6.467
+          "change_pct": 6.227
         },
         {
           "symbol": "SIGNATURE",
-          "change_pct": 2.797
+          "change_pct": 2.977
         },
         {
           "symbol": "AJMERA",
-          "change_pct": 0.588
+          "change_pct": 0.909
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": -1.24
+      "peer_relative_pct": -1.298
     },
     "TANLA": {
       "symbol": "TANLA",
       "sector": "Technology",
       "industry": "Software - Application",
-      "price": 666.9500122070312,
-      "change_pct": -1.441,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 666.0,
+      "change_pct": -1.581,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "BBOX",
-          "change_pct": 1.252
+          "change_pct": 1.275
         },
         {
           "symbol": "URBANCO",
-          "change_pct": 0.681
+          "change_pct": 0.75
         },
         {
           "symbol": "SHIPROCKET",
-          "change_pct": 0.165
+          "change_pct": 0.331
         },
         {
           "symbol": "INTELLECT",
-          "change_pct": -0.562
+          "change_pct": -0.327
         }
       ],
       "peer_count": 4,
-      "peer_relative_pct": -1.825
+      "peer_relative_pct": -2.088
     },
     "ICIL": {
       "symbol": "ICIL",
       "sector": "Consumer Cyclical",
       "industry": "Textile Manufacturing",
-      "price": 685.1500244140625,
-      "change_pct": -0.458,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 683.0,
+      "change_pct": -0.77,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "FILATEX",
-          "change_pct": 2.455
+          "change_pct": 2.403
         },
         {
           "symbol": "WELSPUNLIV",
-          "change_pct": -0.755
+          "change_pct": -0.65
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -1.308
+      "peer_relative_pct": -1.647
     },
     "SUPRIYA": {
       "symbol": "SUPRIYA",
       "sector": "Healthcare",
       "industry": "Biotechnology",
-      "price": 678.8499755859375,
-      "change_pct": -0.096,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 679.0,
+      "change_pct": -0.074,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -4318,189 +4329,189 @@
       "symbol": "RAYMOND",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "price": 1369.800048828125,
-      "change_pct": -0.378,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1373.9000244140625,
+      "change_pct": -0.08,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
+          "symbol": "DIACABS",
+          "change_pct": 0.989
+        },
+        {
           "symbol": "TEGA",
-          "change_pct": 0.631
+          "change_pct": 0.593
         },
         {
           "symbol": "CUMMINSIND",
-          "change_pct": 0.188
-        },
-        {
-          "symbol": "DIACABS",
-          "change_pct": 0.174
+          "change_pct": 0.41
         },
         {
           "symbol": "BHEL",
-          "change_pct": 0.15
+          "change_pct": 0.288
         },
         {
           "symbol": "GVT&D",
-          "change_pct": -0.242
+          "change_pct": 0.065
         },
         {
           "symbol": "TDPOWERSYS",
-          "change_pct": -1.143
+          "change_pct": -0.916
         },
         {
           "symbol": "KIRLOSENG",
-          "change_pct": -1.167
+          "change_pct": -0.974
         },
         {
           "symbol": "GREAVESCOT",
-          "change_pct": -1.218
+          "change_pct": -1.105
         }
       ],
       "peer_count": 9,
-      "peer_relative_pct": 0.103
+      "peer_relative_pct": 0.159
     },
     "SYMBIOTEC": {
       "symbol": "SYMBIOTEC",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "price": 1518.800048828125,
-      "change_pct": -0.407,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1519.0,
+      "change_pct": -0.393,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "KOPRAN",
-          "change_pct": 1.518
+          "change_pct": 1.825
         },
         {
           "symbol": "RUBICON",
-          "change_pct": -0.443
+          "change_pct": -0.387
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -0.944
+      "peer_relative_pct": -1.112
     },
     "LUMAXTECH": {
       "symbol": "LUMAXTECH",
       "sector": "Consumer Cyclical",
       "industry": "Auto Parts",
-      "price": 2347.800048828125,
-      "change_pct": 1.553,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2354.0,
+      "change_pct": 1.821,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHARDAMOTR",
-          "change_pct": 3.986
+          "change_pct": 4.158
         },
         {
           "symbol": "GABRIEL",
-          "change_pct": 2.965
+          "change_pct": 3.318
         },
         {
           "symbol": "DHOOTTRANS",
-          "change_pct": 2.279
+          "change_pct": 2.098
         },
         {
           "symbol": "MOTHERSON",
-          "change_pct": 1.0
+          "change_pct": 1.254
         },
         {
           "symbol": "INDNIPPON",
-          "change_pct": 0.48
+          "change_pct": 0.691
         },
         {
           "symbol": "SSWL",
-          "change_pct": -1.702
+          "change_pct": -1.516
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": 0.052
+      "peer_relative_pct": 0.154
     },
     "E2E": {
       "symbol": "E2E",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "price": 494.0,
-      "change_pct": 0.0,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 495.0,
+      "change_pct": 0.202,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "PAYTM",
-          "change_pct": 1.909
+          "change_pct": 2.024
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -1.909
+      "peer_relative_pct": -1.822
     },
     "SHUKRAMED": {
       "symbol": "SHUKRAMED",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
-      "price": 102.0,
-      "change_pct": 7.03,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 101.75,
+      "change_pct": 6.768,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHILPAMED",
-          "change_pct": 3.347
+          "change_pct": 3.386
         },
         {
           "symbol": "IOLCP",
-          "change_pct": 1.31
+          "change_pct": 1.658
         },
         {
           "symbol": "DIVISLAB",
-          "change_pct": 1.124
+          "change_pct": 1.101
         },
         {
           "symbol": "LAURUSLABS",
-          "change_pct": 0.722
+          "change_pct": 0.787
         },
         {
           "symbol": "SUNPHARMA",
-          "change_pct": 0.429
+          "change_pct": 0.68
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": 5.644
+      "peer_relative_pct": 5.246
     },
     "IOLCP": {
       "symbol": "IOLCP",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
-      "price": 174.75,
-      "change_pct": 1.31,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 175.35000610351562,
+      "change_pct": 1.658,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHUKRAMED",
-          "change_pct": 7.03
+          "change_pct": 6.768
         },
         {
           "symbol": "SHILPAMED",
-          "change_pct": 3.347
+          "change_pct": 3.386
         },
         {
           "symbol": "DIVISLAB",
-          "change_pct": 1.124
+          "change_pct": 1.101
         },
         {
           "symbol": "LAURUSLABS",
-          "change_pct": 0.722
+          "change_pct": 0.787
         },
         {
           "symbol": "SUNPHARMA",
-          "change_pct": 0.429
+          "change_pct": 0.68
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -1.22
+      "peer_relative_pct": -0.886
     },
     "FIRSTCRY": {
       "symbol": "FIRSTCRY",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "price": 163.99000549316406,
-      "change_pct": -0.006,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 164.27000427246094,
+      "change_pct": 0.165,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "MEESHO",
@@ -4508,23 +4519,23 @@
         },
         {
           "symbol": "SWIGGY",
-          "change_pct": 0.559
+          "change_pct": 0.898
         },
         {
           "symbol": "ETERNAL",
-          "change_pct": 0.027
+          "change_pct": 0.08
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": -1.036
+      "peer_relative_pct": -0.996
     },
     "VIKRAMSOLR": {
       "symbol": "VIKRAMSOLR",
       "sector": "Technology",
       "industry": "Solar",
-      "price": 148.25999450683594,
-      "change_pct": 1.687,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 148.6999969482422,
+      "change_pct": 1.989,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -4533,237 +4544,237 @@
       "symbol": "DCXINDIA",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "price": 154.47999572753906,
-      "change_pct": -1.855,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 154.89999389648438,
+      "change_pct": -1.588,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "DATAPATTNS",
-          "change_pct": 12.871
+          "change_pct": 13.221
         },
         {
           "symbol": "IDEAFORGE",
-          "change_pct": -0.044
+          "change_pct": -0.055
         },
         {
           "symbol": "APOLLO",
-          "change_pct": -0.271
+          "change_pct": -0.09
         },
         {
           "symbol": "HAL",
-          "change_pct": -0.762
+          "change_pct": -0.698
         },
         {
           "symbol": "BEL",
-          "change_pct": -3.584
+          "change_pct": -3.453
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -3.497
+      "peer_relative_pct": -3.373
     },
     "HAPPYFORGE": {
       "symbol": "HAPPYFORGE",
       "sector": "Industrials",
       "industry": "Metal Fabrication",
-      "price": 1964.0,
-      "change_pct": 1.551,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1967.4000244140625,
+      "change_pct": 1.727,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "INDOMIM",
-          "change_pct": 1.526
+          "change_pct": 1.47
         },
         {
           "symbol": "MANAKCOAT",
-          "change_pct": -1.16
+          "change_pct": -1.265
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": 1.368
+      "peer_relative_pct": 1.625
     },
     "KIRLOSENG": {
       "symbol": "KIRLOSENG",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "price": 1694.0,
-      "change_pct": -1.167,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1697.300048828125,
+      "change_pct": -0.974,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
+          "symbol": "DIACABS",
+          "change_pct": 0.989
+        },
+        {
           "symbol": "TEGA",
-          "change_pct": 0.631
+          "change_pct": 0.593
         },
         {
           "symbol": "CUMMINSIND",
-          "change_pct": 0.188
-        },
-        {
-          "symbol": "DIACABS",
-          "change_pct": 0.174
+          "change_pct": 0.41
         },
         {
           "symbol": "BHEL",
-          "change_pct": 0.15
+          "change_pct": 0.288
         },
         {
           "symbol": "GVT&D",
-          "change_pct": -0.242
+          "change_pct": 0.065
         },
         {
           "symbol": "RAYMOND",
-          "change_pct": -0.378
+          "change_pct": -0.08
         },
         {
           "symbol": "TDPOWERSYS",
-          "change_pct": -1.143
+          "change_pct": -0.916
         },
         {
           "symbol": "GREAVESCOT",
-          "change_pct": -1.218
+          "change_pct": -1.105
         }
       ],
       "peer_count": 9,
-      "peer_relative_pct": -0.774
+      "peer_relative_pct": -0.834
     },
     "BLUESTONE": {
       "symbol": "BLUESTONE",
       "sector": "Consumer Cyclical",
       "industry": "Luxury Goods",
-      "price": 694.2999877929688,
-      "change_pct": -0.402,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 693.9500122070312,
+      "change_pct": -0.452,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "TITAN",
-          "change_pct": 2.511
+          "change_pct": 2.13
         },
         {
           "symbol": "KALYANKJIL",
-          "change_pct": 0.995
+          "change_pct": 0.559
         },
         {
           "symbol": "KDDL",
-          "change_pct": -0.217
+          "change_pct": -0.111
         },
         {
           "symbol": "LALITHAA",
-          "change_pct": -1.016
+          "change_pct": -1.0
         },
         {
           "symbol": "SKYGOLD",
-          "change_pct": -1.319
+          "change_pct": -1.081
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -0.593
+      "peer_relative_pct": -0.551
     },
     "INDNIPPON": {
       "symbol": "INDNIPPON",
       "sector": "Consumer Cyclical",
       "industry": "Auto Parts",
-      "price": 1235.5,
-      "change_pct": 0.48,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1238.0999755859375,
+      "change_pct": 0.691,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHARDAMOTR",
-          "change_pct": 3.986
+          "change_pct": 4.158
         },
         {
           "symbol": "GABRIEL",
-          "change_pct": 2.965
+          "change_pct": 3.318
         },
         {
           "symbol": "DHOOTTRANS",
-          "change_pct": 2.279
+          "change_pct": 2.098
         },
         {
           "symbol": "LUMAXTECH",
-          "change_pct": 1.553
+          "change_pct": 1.821
         },
         {
           "symbol": "MOTHERSON",
-          "change_pct": 1.0
+          "change_pct": 1.254
         },
         {
           "symbol": "SSWL",
-          "change_pct": -1.702
+          "change_pct": -1.516
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": -1.2
+      "peer_relative_pct": -1.165
     },
     "WELSPUNLIV": {
       "symbol": "WELSPUNLIV",
       "sector": "Consumer Cyclical",
       "industry": "Textile Manufacturing",
-      "price": 282.6499938964844,
-      "change_pct": -0.755,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 282.95001220703125,
+      "change_pct": -0.65,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "FILATEX",
-          "change_pct": 2.455
+          "change_pct": 2.403
         },
         {
           "symbol": "ICIL",
-          "change_pct": -0.458
+          "change_pct": -0.77
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -1.754
+      "peer_relative_pct": -1.466
     },
     "TEGA": {
       "symbol": "TEGA",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "price": 1579.5,
-      "change_pct": 0.631,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1578.9000244140625,
+      "change_pct": 0.593,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
-          "symbol": "CUMMINSIND",
-          "change_pct": 0.188
+          "symbol": "DIACABS",
+          "change_pct": 0.989
         },
         {
-          "symbol": "DIACABS",
-          "change_pct": 0.174
+          "symbol": "CUMMINSIND",
+          "change_pct": 0.41
         },
         {
           "symbol": "BHEL",
-          "change_pct": 0.15
+          "change_pct": 0.288
         },
         {
           "symbol": "GVT&D",
-          "change_pct": -0.242
+          "change_pct": 0.065
         },
         {
           "symbol": "RAYMOND",
-          "change_pct": -0.378
+          "change_pct": -0.08
         },
         {
           "symbol": "TDPOWERSYS",
-          "change_pct": -1.143
+          "change_pct": -0.916
         },
         {
           "symbol": "KIRLOSENG",
-          "change_pct": -1.167
+          "change_pct": -0.974
         },
         {
           "symbol": "GREAVESCOT",
-          "change_pct": -1.218
+          "change_pct": -1.105
         }
       ],
       "peer_count": 9,
-      "peer_relative_pct": 1.224
+      "peer_relative_pct": 0.907
     },
     "RENTOMOJO": {
       "symbol": "RENTOMOJO",
       "sector": "Industrials",
       "industry": "Rental & Leasing Services",
-      "price": 615.1500244140625,
-      "change_pct": 0.343,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 617.2999877929688,
+      "change_pct": 0.693,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -4772,9 +4783,9 @@
       "symbol": "PDSL",
       "sector": "Industrials",
       "industry": "Specialty Business Services",
-      "price": 483.54998779296875,
-      "change_pct": -1.125,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 483.6499938964844,
+      "change_pct": -1.104,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -4783,257 +4794,257 @@
       "symbol": "IDEAFORGE",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "price": 901.5999755859375,
-      "change_pct": -0.044,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 901.5,
+      "change_pct": -0.055,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "DATAPATTNS",
-          "change_pct": 12.871
+          "change_pct": 13.221
         },
         {
           "symbol": "APOLLO",
-          "change_pct": -0.271
+          "change_pct": -0.09
         },
         {
           "symbol": "HAL",
-          "change_pct": -0.762
+          "change_pct": -0.698
         },
         {
           "symbol": "DCXINDIA",
-          "change_pct": -1.855
+          "change_pct": -1.588
         },
         {
           "symbol": "BEL",
-          "change_pct": -3.584
+          "change_pct": -3.453
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -1.324
+      "peer_relative_pct": -1.533
     },
     "SIGNATURE": {
       "symbol": "SIGNATURE",
       "sector": "Real Estate",
       "industry": "Real Estate - Development",
-      "price": 883.8499755859375,
-      "change_pct": 2.797,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 885.4000244140625,
+      "change_pct": 2.977,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "HUBTOWN",
-          "change_pct": 6.467
+          "change_pct": 6.227
         },
         {
           "symbol": "AGIIL",
-          "change_pct": 2.044
+          "change_pct": 2.073
         },
         {
           "symbol": "AJMERA",
-          "change_pct": 0.588
+          "change_pct": 0.909
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": -0.236
+      "peer_relative_pct": -0.093
     },
     "DCBBANK": {
       "symbol": "DCBBANK",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "price": 217.88999938964844,
-      "change_pct": -0.115,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 218.38999938964844,
+      "change_pct": 0.115,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "UNIONBANK",
-          "change_pct": 1.659
+          "change_pct": 1.706
         },
         {
           "symbol": "ICICIBANK",
-          "change_pct": 1.062
+          "change_pct": 1.129
         },
         {
           "symbol": "INDUSINDBK",
-          "change_pct": 0.934
+          "change_pct": 1.095
         },
         {
           "symbol": "CANBK",
-          "change_pct": 0.916
+          "change_pct": 0.788
         },
         {
           "symbol": "PNB",
-          "change_pct": 0.826
-        },
-        {
-          "symbol": "FEDERALBNK",
-          "change_pct": 0.733
+          "change_pct": 0.72
         },
         {
           "symbol": "AXISBANK",
+          "change_pct": 0.673
+        },
+        {
+          "symbol": "KOTAKBANK",
           "change_pct": 0.624
         },
         {
-          "symbol": "HDFCBANK",
-          "change_pct": 0.588
+          "symbol": "FEDERALBNK",
+          "change_pct": 0.62
         }
       ],
       "peer_count": 11,
-      "peer_relative_pct": -0.884
+      "peer_relative_pct": -0.685
     },
     "JWL": {
       "symbol": "JWL",
       "sector": "Industrials",
       "industry": "Railroads",
-      "price": 208.2100067138672,
-      "change_pct": -0.139,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 208.3699951171875,
+      "change_pct": -0.062,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "TEXRAIL",
-          "change_pct": 2.647
+          "change_pct": 2.824
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": -2.786
+      "peer_relative_pct": -2.886
     },
     "BEML": {
       "symbol": "BEML",
       "sector": "Industrials",
       "industry": "Conglomerates",
-      "price": 2542.60009765625,
-      "change_pct": 4.333,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2551.60009765625,
+      "change_pct": 4.703,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "MSTCLTD",
-          "change_pct": 0.8
+          "change_pct": 0.831
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 3.533
+      "peer_relative_pct": 3.872
     },
     "AEGISLOG": {
       "symbol": "AEGISLOG",
       "sector": "Energy",
       "industry": "Oil & Gas Refining & Marketing",
-      "price": 1410.0999755859375,
-      "change_pct": 0.206,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1413.0,
+      "change_pct": 0.412,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "RELIANCE",
-          "change_pct": -0.15
+          "change_pct": -0.128
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 0.356
+      "peer_relative_pct": 0.54
     },
     "DIACABS": {
       "symbol": "DIACABS",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "price": 374.6000061035156,
-      "change_pct": 0.174,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 377.6499938964844,
+      "change_pct": 0.989,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "TEGA",
-          "change_pct": 0.631
+          "change_pct": 0.593
         },
         {
           "symbol": "CUMMINSIND",
-          "change_pct": 0.188
+          "change_pct": 0.41
         },
         {
           "symbol": "BHEL",
-          "change_pct": 0.15
+          "change_pct": 0.288
         },
         {
           "symbol": "GVT&D",
-          "change_pct": -0.242
+          "change_pct": 0.065
         },
         {
           "symbol": "RAYMOND",
-          "change_pct": -0.378
+          "change_pct": -0.08
         },
         {
           "symbol": "TDPOWERSYS",
-          "change_pct": -1.143
+          "change_pct": -0.916
         },
         {
           "symbol": "KIRLOSENG",
-          "change_pct": -1.167
+          "change_pct": -0.974
         },
         {
           "symbol": "GREAVESCOT",
-          "change_pct": -1.218
+          "change_pct": -1.105
         }
       ],
       "peer_count": 9,
-      "peer_relative_pct": 0.716
+      "peer_relative_pct": 1.347
     },
     "RUBICON": {
       "symbol": "RUBICON",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "price": 1956.300048828125,
-      "change_pct": -0.443,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1957.4000244140625,
+      "change_pct": -0.387,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "KOPRAN",
-          "change_pct": 1.518
+          "change_pct": 1.825
         },
         {
           "symbol": "SYMBIOTEC",
-          "change_pct": -0.407
+          "change_pct": -0.393
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": -0.998
+      "peer_relative_pct": -1.103
     },
     "GABRIEL": {
       "symbol": "GABRIEL",
       "sector": "Consumer Cyclical",
       "industry": "Auto Parts",
-      "price": 1486.300048828125,
-      "change_pct": 2.965,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1491.4000244140625,
+      "change_pct": 3.318,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHARDAMOTR",
-          "change_pct": 3.986
+          "change_pct": 4.158
         },
         {
           "symbol": "DHOOTTRANS",
-          "change_pct": 2.279
+          "change_pct": 2.098
         },
         {
           "symbol": "LUMAXTECH",
-          "change_pct": 1.553
+          "change_pct": 1.821
         },
         {
           "symbol": "MOTHERSON",
-          "change_pct": 1.0
+          "change_pct": 1.254
         },
         {
           "symbol": "INDNIPPON",
-          "change_pct": 0.48
+          "change_pct": 0.691
         },
         {
           "symbol": "SSWL",
-          "change_pct": -1.702
+          "change_pct": -1.516
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": 1.699
+      "peer_relative_pct": 1.9
     },
     "SUNTV": {
       "symbol": "SUNTV",
       "sector": "Communication Services",
       "industry": "Broadcasting",
-      "price": 642.25,
-      "change_pct": -1.947,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 642.2999877929688,
+      "change_pct": -1.939,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -5042,29 +5053,29 @@
       "symbol": "INDOMIM",
       "sector": "Industrials",
       "industry": "Metal Fabrication",
-      "price": 1450.800048828125,
-      "change_pct": 1.526,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1450.0,
+      "change_pct": 1.47,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "HAPPYFORGE",
-          "change_pct": 1.551
+          "change_pct": 1.727
         },
         {
           "symbol": "MANAKCOAT",
-          "change_pct": -1.16
+          "change_pct": -1.265
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": 1.331
+      "peer_relative_pct": 1.239
     },
     "TECHNOCRAF": {
       "symbol": "TECHNOCRAF",
       "sector": "Industrials",
       "industry": "Infrastructure Operations",
-      "price": 568.7999877929688,
-      "change_pct": 0.176,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 569.2999877929688,
+      "change_pct": 0.264,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -5073,33 +5084,33 @@
       "symbol": "CEMPRO",
       "sector": "Industrials",
       "industry": "Engineering & Construction",
-      "price": 1252.0,
-      "change_pct": 1.139,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1255.0999755859375,
+      "change_pct": 1.389,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "LT",
-          "change_pct": 0.669
+          "change_pct": 0.804
         },
         {
           "symbol": "GLASSWALL",
-          "change_pct": -0.314
+          "change_pct": -0.353
         },
         {
           "symbol": "ARIS",
-          "change_pct": -2.293
+          "change_pct": -2.233
         }
       ],
       "peer_count": 3,
-      "peer_relative_pct": 1.785
+      "peer_relative_pct": 1.983
     },
     "IGIL": {
       "symbol": "IGIL",
       "sector": "Basic Materials",
       "industry": "Other Precious Metals & Mining",
-      "price": 489.0,
-      "change_pct": 0.7,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 489.8999938964844,
+      "change_pct": 0.885,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -5108,9 +5119,9 @@
       "symbol": "APTUS",
       "sector": "Financial Services",
       "industry": "Mortgage Finance",
-      "price": 176.1199951171875,
-      "change_pct": 0.114,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 176.13999938964844,
+      "change_pct": 0.125,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -5119,9 +5130,9 @@
       "symbol": "AVANTEL",
       "sector": "Technology",
       "industry": "Communication Equipment",
-      "price": 156.4499969482422,
-      "change_pct": 0.437,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 157.3000030517578,
+      "change_pct": 0.982,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [],
       "peer_count": 0,
       "peer_relative_pct": null
@@ -5130,37 +5141,37 @@
       "symbol": "WELCORP",
       "sector": "Basic Materials",
       "industry": "Steel",
-      "price": 2366.0,
-      "change_pct": -0.925,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 2362.0,
+      "change_pct": -1.093,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
-          "symbol": "TATASTEEL",
-          "change_pct": 1.505
+          "symbol": "SAMBHV",
+          "change_pct": 1.299
         },
         {
-          "symbol": "SAMBHV",
-          "change_pct": 1.168
+          "symbol": "TATASTEEL",
+          "change_pct": 1.228
         },
         {
           "symbol": "RATNAVEER",
-          "change_pct": 0.579
-        },
-        {
-          "symbol": "APLAPOLLO",
-          "change_pct": 0.463
+          "change_pct": 0.831
         },
         {
           "symbol": "MANINDS",
-          "change_pct": 0.37
+          "change_pct": 0.419
+        },
+        {
+          "symbol": "APLAPOLLO",
+          "change_pct": 0.379
         },
         {
           "symbol": "JSWSTEEL",
-          "change_pct": 0.283
+          "change_pct": 0.149
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": -1.653
+      "peer_relative_pct": -1.81
     },
     "KANOHAR": {
       "symbol": "KANOHAR",
@@ -5168,359 +5179,371 @@
       "industry": "Electrical Equipment & Parts",
       "price": 1012.5,
       "change_pct": 0.04,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "POLYCAB",
-          "change_pct": 1.679
+          "change_pct": 1.74
         },
         {
           "symbol": "HEGAM",
-          "change_pct": 1.12
-        },
-        {
-          "symbol": "MARSONS",
-          "change_pct": 1.014
+          "change_pct": 1.283
         },
         {
           "symbol": "QPOWER",
-          "change_pct": 0.944
+          "change_pct": 1.153
+        },
+        {
+          "symbol": "MARSONS",
+          "change_pct": 1.071
         },
         {
           "symbol": "MARINE",
-          "change_pct": 0.39
+          "change_pct": 0.824
         },
         {
           "symbol": "CGPOWER",
-          "change_pct": 0.23
+          "change_pct": 0.422
         },
         {
-          "symbol": "MVELECTRO",
-          "change_pct": -0.02
+          "symbol": "POWERINDIA",
+          "change_pct": 0.16
         },
         {
           "symbol": "ENRIN",
-          "change_pct": -0.104
+          "change_pct": 0.024
         }
       ],
       "peer_count": 10,
-      "peer_relative_pct": -0.211
+      "peer_relative_pct": -0.361
     },
     "GOKEX": {
       "symbol": "GOKEX",
       "sector": "Consumer Cyclical",
       "industry": "Apparel Manufacturing",
-      "price": 803.3499755859375,
-      "change_pct": 3.086,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 800.5499877929688,
+      "change_pct": 2.727,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "PGIL",
-          "change_pct": -0.641
+          "change_pct": -0.485
         },
         {
           "symbol": "KITEX",
-          "change_pct": -0.858
+          "change_pct": -0.75
         }
       ],
       "peer_count": 2,
-      "peer_relative_pct": 3.835
+      "peer_relative_pct": 3.345
     },
     "REDINGTON": {
       "symbol": "REDINGTON",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 316.70001220703125,
-      "change_pct": -2.494,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 316.79998779296875,
+      "change_pct": -2.463,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "INFY",
-          "change_pct": 0.697
+          "change_pct": 0.598
         },
         {
           "symbol": "HCLTECH",
-          "change_pct": 0.199
+          "change_pct": 0.331
         },
         {
           "symbol": "ESDS",
-          "change_pct": -0.213
+          "change_pct": -0.222
         },
         {
           "symbol": "PERSISTENT",
-          "change_pct": -0.404
-        },
-        {
-          "symbol": "TCS",
-          "change_pct": -0.44
+          "change_pct": -0.233
         },
         {
           "symbol": "COFORGE",
-          "change_pct": -0.591
+          "change_pct": -0.351
+        },
+        {
+          "symbol": "TCS",
+          "change_pct": -0.485
         },
         {
           "symbol": "IVALUE",
-          "change_pct": -0.915
+          "change_pct": -0.996
         },
         {
           "symbol": "TECHM",
-          "change_pct": -2.126
+          "change_pct": -2.11
         }
       ],
       "peer_count": 8,
-      "peer_relative_pct": -2.02
+      "peer_relative_pct": -2.03
     },
     "IREDA": {
       "symbol": "IREDA",
       "sector": "Financial Services",
       "industry": "Credit Services",
-      "price": 122.80000305175781,
-      "change_pct": 0.163,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 122.69999694824219,
+      "change_pct": 0.082,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "CHOLAFIN",
-          "change_pct": 3.053
+          "change_pct": 3.485
         },
         {
           "symbol": "SHRIRAMFIN",
-          "change_pct": 2.58
+          "change_pct": 2.853
         },
         {
           "symbol": "MUTHOOTFIN",
-          "change_pct": 2.464
+          "change_pct": 2.672
         },
         {
           "symbol": "UGROCAP",
-          "change_pct": 1.904
+          "change_pct": 1.852
         },
         {
           "symbol": "BAJFINANCE",
-          "change_pct": 1.305
+          "change_pct": 1.565
         },
         {
           "symbol": "IIFL",
-          "change_pct": 0.231
+          "change_pct": 0.222
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": -1.76
+      "peer_relative_pct": -2.026
     },
     "INTELLECT": {
       "symbol": "INTELLECT",
       "sector": "Technology",
       "industry": "Software - Application",
-      "price": 592.6500244140625,
-      "change_pct": -0.562,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 594.0499877929688,
+      "change_pct": -0.327,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "BBOX",
-          "change_pct": 1.252
+          "change_pct": 1.275
         },
         {
           "symbol": "URBANCO",
-          "change_pct": 0.681
+          "change_pct": 0.75
         },
         {
           "symbol": "SHIPROCKET",
-          "change_pct": 0.165
+          "change_pct": 0.331
         },
         {
           "symbol": "TANLA",
-          "change_pct": -1.441
+          "change_pct": -1.581
         }
       ],
       "peer_count": 4,
-      "peer_relative_pct": -0.726
+      "peer_relative_pct": -0.521
     },
     "TEXRAIL": {
       "symbol": "TEXRAIL",
       "sector": "Industrials",
       "industry": "Railroads",
-      "price": 122.1500015258789,
-      "change_pct": 2.647,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 122.36000061035156,
+      "change_pct": 2.824,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "JWL",
-          "change_pct": -0.139
+          "change_pct": -0.062
         }
       ],
       "peer_count": 1,
-      "peer_relative_pct": 2.786
+      "peer_relative_pct": 2.886
     },
     "DHOOTTRANS": {
       "symbol": "DHOOTTRANS",
       "sector": "Consumer Cyclical",
       "industry": "Auto Parts",
-      "price": 1696.699951171875,
-      "change_pct": 2.279,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 1693.699951171875,
+      "change_pct": 2.098,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "SHARDAMOTR",
-          "change_pct": 3.986
+          "change_pct": 4.158
         },
         {
           "symbol": "GABRIEL",
-          "change_pct": 2.965
+          "change_pct": 3.318
         },
         {
           "symbol": "LUMAXTECH",
-          "change_pct": 1.553
+          "change_pct": 1.821
         },
         {
           "symbol": "MOTHERSON",
-          "change_pct": 1.0
+          "change_pct": 1.254
         },
         {
           "symbol": "INDNIPPON",
-          "change_pct": 0.48
+          "change_pct": 0.691
         },
         {
           "symbol": "SSWL",
-          "change_pct": -1.702
+          "change_pct": -1.516
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": 0.899
+      "peer_relative_pct": 0.477
     },
     "SAMBHV": {
       "symbol": "SAMBHV",
       "sector": "Basic Materials",
       "industry": "Steel",
-      "price": 186.16000366210938,
-      "change_pct": 1.168,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 186.39999389648438,
+      "change_pct": 1.299,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "TATASTEEL",
-          "change_pct": 1.505
+          "change_pct": 1.228
         },
         {
           "symbol": "RATNAVEER",
-          "change_pct": 0.579
-        },
-        {
-          "symbol": "APLAPOLLO",
-          "change_pct": 0.463
+          "change_pct": 0.831
         },
         {
           "symbol": "MANINDS",
-          "change_pct": 0.37
+          "change_pct": 0.419
+        },
+        {
+          "symbol": "APLAPOLLO",
+          "change_pct": 0.379
         },
         {
           "symbol": "JSWSTEEL",
-          "change_pct": 0.283
+          "change_pct": 0.149
         },
         {
           "symbol": "WELCORP",
-          "change_pct": -0.925
+          "change_pct": -1.093
         }
       ],
       "peer_count": 6,
-      "peer_relative_pct": 0.789
+      "peer_relative_pct": 0.98
     },
     "LALITHAA": {
       "symbol": "LALITHAA",
       "sector": "Consumer Cyclical",
       "industry": "Luxury Goods",
-      "price": 316.75,
-      "change_pct": -1.016,
-      "asof": "2026-12-08T10:00:00+05:30",
+      "price": 316.79998779296875,
+      "change_pct": -1.0,
+      "asof": "2026-12-08T10:05:00+05:30",
       "peers": [
         {
           "symbol": "TITAN",
-          "change_pct": 2.511
+          "change_pct": 2.13
         },
         {
           "symbol": "KALYANKJIL",
-          "change_pct": 0.995
+          "change_pct": 0.559
         },
         {
           "symbol": "KDDL",
-          "change_pct": -0.217
+          "change_pct": -0.111
         },
         {
           "symbol": "BLUESTONE",
-          "change_pct": -0.402
+          "change_pct": -0.452
         },
         {
           "symbol": "SKYGOLD",
-          "change_pct": -1.319
+          "change_pct": -1.081
         }
       ],
       "peer_count": 5,
-      "peer_relative_pct": -1.33
+      "peer_relative_pct": -1.209
     }
   },
   "sectors": [
     {
       "sector": "Basic Materials",
       "count": 15,
-      "change_pct": 0.533,
-      "advancing_pct": 80.0
+      "change_pct": 0.565,
+      "advancing_pct": 80.0,
+      "change_since_previous_pp": 0.032
     },
     {
       "sector": "Communication Services",
-      "count": 2,
-      "change_pct": -0.909,
-      "advancing_pct": 50.0
+      "count": 3,
+      "change_pct": -0.468,
+      "advancing_pct": 66.7,
+      "change_since_previous_pp": 0.441
     },
     {
       "sector": "Consumer Cyclical",
       "count": 40,
-      "change_pct": 0.885,
-      "advancing_pct": 62.5
+      "change_pct": 0.966,
+      "advancing_pct": 70.0,
+      "change_since_previous_pp": 0.081
     },
     {
       "sector": "Consumer Defensive",
       "count": 5,
-      "change_pct": -0.026,
-      "advancing_pct": 60.0
+      "change_pct": -0.008,
+      "advancing_pct": 60.0,
+      "change_since_previous_pp": 0.018
     },
     {
       "sector": "Energy",
       "count": 6,
-      "change_pct": -0.287,
-      "advancing_pct": 33.3
+      "change_pct": -0.235,
+      "advancing_pct": 33.3,
+      "change_since_previous_pp": 0.052
     },
     {
       "sector": "Financial Services",
       "count": 29,
-      "change_pct": 0.659,
-      "advancing_pct": 75.9
+      "change_pct": 0.749,
+      "advancing_pct": 79.3,
+      "change_since_previous_pp": 0.09
     },
     {
       "sector": "Healthcare",
       "count": 18,
-      "change_pct": 0.586,
-      "advancing_pct": 38.9
+      "change_pct": 0.64,
+      "advancing_pct": 55.6,
+      "change_since_previous_pp": 0.054
     },
     {
       "sector": "Industrials",
       "count": 48,
-      "change_pct": 0.363,
-      "advancing_pct": 54.2
+      "change_pct": 0.515,
+      "advancing_pct": 58.3,
+      "change_since_previous_pp": 0.152
     },
     {
       "sector": "Real Estate",
       "count": 5,
-      "change_pct": 2.73,
-      "advancing_pct": 100.0
+      "change_pct": 2.82,
+      "advancing_pct": 100.0,
+      "change_since_previous_pp": 0.09
     },
     {
       "sector": "Technology",
       "count": 24,
-      "change_pct": 0.072,
-      "advancing_pct": 54.2
+      "change_pct": 0.221,
+      "advancing_pct": 58.3,
+      "change_since_previous_pp": 0.149
     },
     {
       "sector": "Utilities",
       "count": 7,
-      "change_pct": -0.877,
-      "advancing_pct": 14.3
+      "change_pct": -0.941,
+      "advancing_pct": 14.3,
+      "change_since_previous_pp": -0.064
     }
-  ]
+  ],
+  "previous_snapshot_at": "2026-12-08T10:07:26.013068+05:30"
 }
