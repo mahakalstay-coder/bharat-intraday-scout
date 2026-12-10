@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T17:13:38.833982+05:30",
+  "generated_at": "2026-12-10T17:16:17.767094+05:30",
   "activation": {
     "status": "RESEARCH_ONLY",
     "sessions": 6,
     "completed_costed_trades": 21,
-    "all_costed_research_trades": 127,
+    "all_costed_research_trades": 142,
     "holdout_trades": 7,
     "holdout_mean_net_r": 0.3283,
     "holdout_win_rate_pct": 42.9,
     "holdout_lcb_net_r": -0.1549,
-    "kronos_evaluated": 82,
-    "kronos_direction_accuracy_pct": 40.2,
-    "kronos_mae_pct": 0.402,
+    "kronos_evaluated": 84,
+    "kronos_direction_accuracy_pct": 40.5,
+    "kronos_mae_pct": 0.399,
     "minimum_rvol_for_validated_alert": 1.8,
     "rvol_tuning": null,
     "checks": {
@@ -26,24 +26,24 @@
     "notes": "Paper evidence, not certainty. 10-14 trading days is a review milestone, not a guaranteed activation."
   },
   "validated_features": {
-    "at": "2026-12-09T17:13:37.943217+05:30",
-    "sessions": 10,
-    "samples": 127,
+    "at": "2026-12-10T17:16:16.560309+05:30",
+    "sessions": 11,
+    "samples": 142,
     "positive": {},
     "negative": {},
     "method": "screen on train (singles + pairs), confirm on later holdout with multiple-testing-adjusted t threshold",
     "status": "collecting"
   },
   "mirror_study": {
-    "pairs": 127,
+    "pairs": 142,
     "status": "evaluated",
     "min_pairs": 30,
-    "original_mean_net_r": -0.323,
-    "mirror_mean_net_r": 0.007,
-    "direction_edge_r": -0.331,
-    "original_beats_mirror_pct": 40.2,
-    "both_stopped_pct": 9.4,
-    "edge_lower_bound_r": -0.493,
+    "original_mean_net_r": -0.32,
+    "mirror_mean_net_r": -0.026,
+    "direction_edge_r": -0.294,
+    "original_beats_mirror_pct": 40.8,
+    "both_stopped_pct": 9.2,
+    "edge_lower_bound_r": -0.444,
     "reading": "No directional edge: the opposite trade does as well or better. The setup finds movement, not direction.",
     "approved_only": {
       "pairs": 13,
@@ -59,941 +59,911 @@
   },
   "graded_watch_today": [
     {
-      "symbol": "APTUS",
-      "day": "2026-12-09",
+      "symbol": "POLYCAB",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.34
+      "max_favorable_pct": 0.56
     },
     {
-      "symbol": "AJMERA",
-      "day": "2026-12-09",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.39
-    },
-    {
-      "symbol": "E2E",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.55
-    },
-    {
-      "symbol": "SIGNATURE",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.42
-    },
-    {
-      "symbol": "TRENT",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.58
-    },
-    {
-      "symbol": "TATASTEEL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.53
-    },
-    {
-      "symbol": "INDOMIM",
-      "day": "2026-12-09",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.12
-    },
-    {
-      "symbol": "NEOGEN",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.45
-    },
-    {
-      "symbol": "KPIGREEN",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.06
-    },
-    {
-      "symbol": "LGEINDIA",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.87
-    },
-    {
-      "symbol": "EICHERMOT",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.09
-    },
-    {
-      "symbol": "ADANIENT",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.21
-    },
-    {
-      "symbol": "APOLLOHOSP",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.85
-    },
-    {
-      "symbol": "SYMBIOTEC",
-      "day": "2026-12-09",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 3.18
-    },
-    {
-      "symbol": "TATAPOWER",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.05
-    },
-    {
-      "symbol": "HINDOILEXP",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.51
-    },
-    {
-      "symbol": "HINDUNILVR",
-      "day": "2026-12-09",
+      "symbol": "POLICYBZR",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 0.74
     },
     {
-      "symbol": "LAURUSLABS",
-      "day": "2026-12-09",
+      "symbol": "POWERGRID",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.89
+    },
+    {
+      "symbol": "COALINDIA",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.46
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.21
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.85
+    },
+    {
+      "symbol": "JIOFIN",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.19
+    },
+    {
+      "symbol": "PGIL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.34
+    },
+    {
+      "symbol": "NTPC",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.32
+    },
+    {
+      "symbol": "SHILPAMED",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.3
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.01
+    },
+    {
+      "symbol": "TRENT",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.86
+    },
+    {
+      "symbol": "ENTERO",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 0.36
     },
     {
-      "symbol": "NETWEB",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.2
-    },
-    {
-      "symbol": "ITC",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.68
-    },
-    {
-      "symbol": "HINDALCO",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.57
-    },
-    {
-      "symbol": "SHILPAMED",
-      "day": "2026-12-09",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 3.2
-    },
-    {
-      "symbol": "ADANIENSOL",
-      "day": "2026-12-09",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.81
-    },
-    {
-      "symbol": "JSWSTEEL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.7
-    },
-    {
-      "symbol": "INDIGO",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.08
-    },
-    {
-      "symbol": "MANINDS",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.09
-    },
-    {
-      "symbol": "V2RETAIL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": -0.01
-    },
-    {
-      "symbol": "AVANTEL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.31
-    },
-    {
-      "symbol": "SUPRIYA",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.17
-    },
-    {
-      "symbol": "ADANIGREEN",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.62
-    },
-    {
-      "symbol": "TVSMOTOR",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.88
-    },
-    {
-      "symbol": "MCX",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.07
-    },
-    {
-      "symbol": "CGPOWER",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.26
-    },
-    {
-      "symbol": "HAL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.19
-    },
-    {
-      "symbol": "CDSL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.38
-    },
-    {
-      "symbol": "PGIL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.95
-    },
-    {
-      "symbol": "PAYTM",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.1
-    },
-    {
-      "symbol": "ULTRACEMCO",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.96
-    },
-    {
-      "symbol": "UNIONBANK",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.54
-    },
-    {
-      "symbol": "ANGELONE",
-      "day": "2026-12-09",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 3.79
-    },
-    {
-      "symbol": "SSWL",
-      "day": "2026-12-09",
+      "symbol": "DIVISLAB",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 0.01
     },
     {
-      "symbol": "TEGA",
-      "day": "2026-12-09",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.41
-    },
-    {
-      "symbol": "RUBICON",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.46
-    },
-    {
-      "symbol": "POLYCAB",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.41
-    },
-    {
-      "symbol": "APOLLO",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.62
-    },
-    {
       "symbol": "ONGC",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.15
-    },
-    {
-      "symbol": "IOLCP",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.64
-    },
-    {
-      "symbol": "DCXINDIA",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.99
-    },
-    {
-      "symbol": "AMBER",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.48
-    },
-    {
-      "symbol": "SHARDAMOTR",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.02
-    },
-    {
-      "symbol": "PERSISTENT",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.74
-    },
-    {
-      "symbol": "BHEL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": -0.16
-    },
-    {
-      "symbol": "PIIND",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.6
-    },
-    {
-      "symbol": "MOTHERSON",
-      "day": "2026-12-09",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 3.43
-    },
-    {
-      "symbol": "TMCV",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.93
-    },
-    {
-      "symbol": "POWERGRID",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.71
-    },
-    {
-      "symbol": "LICI",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.35
-    },
-    {
-      "symbol": "IIFL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.58
-    },
-    {
-      "symbol": "BEL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.39
-    },
-    {
-      "symbol": "ADANIPORTS",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.0
-    },
-    {
-      "symbol": "NTPC",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.32
-    },
-    {
-      "symbol": "DIACABS",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.84
-    },
-    {
-      "symbol": "TANLA",
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 0.07
-    },
-    {
-      "symbol": "KOTAKBANK",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.57
     },
     {
       "symbol": "INDIAGLYCO",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": -0.02
-    },
-    {
-      "symbol": "LALITHAA",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.0
-    },
-    {
-      "symbol": "POLICYBZR",
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 3.93
-    },
-    {
-      "symbol": "MAXHEALTH",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.76
-    },
-    {
-      "symbol": "SUNTV",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.11
-    },
-    {
-      "symbol": "COALINDIA",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.65
-    },
-    {
-      "symbol": "WELSPUNLIV",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.19
-    },
-    {
-      "symbol": "AXISBANK",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.24
-    },
-    {
-      "symbol": "CANBK",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.83
-    },
-    {
-      "symbol": "INDHOTEL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.22
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.59
-    },
-    {
-      "symbol": "ASHOKLEY",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.85
-    },
-    {
-      "symbol": "HAPPYFORGE",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.25
-    },
-    {
-      "symbol": "ESDS",
-      "day": "2026-12-09",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 3.95
-    },
-    {
-      "symbol": "ICICIBANK",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.07
-    },
-    {
-      "symbol": "LT",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.08
-    },
-    {
-      "symbol": "HDFCBANK",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.51
-    },
-    {
-      "symbol": "SBIN",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.37
-    },
-    {
-      "symbol": "KMEW",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.59
-    },
-    {
-      "symbol": "WELCORP",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.25
-    },
-    {
-      "symbol": "MSTCLTD",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.23
-    },
-    {
-      "symbol": "MVELECTRO",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.46
+      "max_favorable_pct": 3.04
     },
     {
       "symbol": "TECHNOCRAF",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.52
+      "day": "2026-12-10",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 2.37
     },
     {
-      "symbol": "DCBBANK",
-      "day": "2026-12-09",
+      "symbol": "LENSKART",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 0.66
     },
     {
-      "symbol": "PNB",
-      "day": "2026-12-09",
+      "symbol": "SUNTV",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.62
+      "max_favorable_pct": 1.23
     },
     {
-      "symbol": "PFOCUS",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.28
-    },
-    {
-      "symbol": "EBGNG",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.72
-    },
-    {
-      "symbol": "SKYWAYS",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.45
-    },
-    {
-      "symbol": "BAJFINANCE",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.27
-    },
-    {
-      "symbol": "LUMAXTECH",
-      "day": "2026-12-09",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 3.75
-    },
-    {
-      "symbol": "HEROMOTOCO",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.24
-    },
-    {
-      "symbol": "DHAMPURSUG",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.88
-    },
-    {
-      "symbol": "TMPV",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.38
-    },
-    {
-      "symbol": "JWL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.91
-    },
-    {
-      "symbol": "SHRIRAMFIN",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.15
-    },
-    {
-      "symbol": "LENSKART",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.53
-    },
-    {
-      "symbol": "TDPOWERSYS",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.64
-    },
-    {
-      "symbol": "ATHERENERG",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.39
-    },
-    {
-      "symbol": "MOLBIO",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.39
-    },
-    {
-      "symbol": "M&M",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.65
-    },
-    {
-      "symbol": "CHOLAFIN",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.79
-    },
-    {
-      "symbol": "BAJAJ-AUTO",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.2
-    },
-    {
-      "symbol": "GREAVESCOT",
-      "day": "2026-12-09",
-      "outcome": "REACHED_2PCT",
-      "max_favorable_pct": 2.2
-    },
-    {
-      "symbol": "BHARTIARTL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.01
-    },
-    {
-      "symbol": "BANKBARODA",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.1
-    },
-    {
-      "symbol": "MARUTI",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.32
-    },
-    {
-      "symbol": "THOMASCOOK",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.55
-    },
-    {
-      "symbol": "ENTERO",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.33
-    },
-    {
-      "symbol": "TEXRAIL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.05
-    },
-    {
-      "symbol": "RELIANCE",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.28
-    },
-    {
-      "symbol": "HUBTOWN",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.13
-    },
-    {
-      "symbol": "FEDERALBNK",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.01
-    },
-    {
-      "symbol": "KANOHAR",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.59
-    },
-    {
-      "symbol": "IREDA",
-      "day": "2026-12-09",
+      "symbol": "ULTRACEMCO",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 0.49
     },
     {
-      "symbol": "JIOFIN",
-      "day": "2026-12-09",
+      "symbol": "BAJAJ-AUTO",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.29
+      "max_favorable_pct": 0.1
     },
     {
-      "symbol": "GMMPFAUDLR",
-      "day": "2026-12-09",
+      "symbol": "CGPOWER",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.89
-    },
-    {
-      "symbol": "AEGISLOG",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.4
-    },
-    {
-      "symbol": "REDINGTON",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.82
-    },
-    {
-      "symbol": "ICIL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.48
-    },
-    {
-      "symbol": "MARSONS",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.2
-    },
-    {
-      "symbol": "DIXON",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.16
-    },
-    {
-      "symbol": "PDSL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.31
-    },
-    {
-      "symbol": "IGIL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 1.2
-    },
-    {
-      "symbol": "SAMBHV",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.41
-    },
-    {
-      "symbol": "GLASSWALL",
-      "day": "2026-12-09",
-      "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.41
+      "max_favorable_pct": 0.2
     },
     {
       "symbol": "BSE",
-      "day": "2026-12-09",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.32
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "day": "2026-12-10",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 2.05
+    },
+    {
+      "symbol": "SAMBHV",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.95
+    },
+    {
+      "symbol": "EBGNG",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.04
+    },
+    {
+      "symbol": "BEL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.2
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.21
+    },
+    {
+      "symbol": "SGMART",
+      "day": "2026-12-10",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 2.26
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.25
+    },
+    {
+      "symbol": "GROWW",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.22
+    },
+    {
+      "symbol": "WELSPUNLIV",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.33
+    },
+    {
+      "symbol": "HINDALCO",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.14
+    },
+    {
+      "symbol": "ENRIN",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.89
+    },
+    {
+      "symbol": "PNB",
+      "day": "2026-12-10",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 2.17
+    },
+    {
+      "symbol": "V2RETAIL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.17
+    },
+    {
+      "symbol": "MSTCLTD",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.19
+    },
+    {
+      "symbol": "KANOHAR",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.17
+    },
+    {
+      "symbol": "MANINDS",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.41
+    },
+    {
+      "symbol": "TANLA",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.44
+    },
+    {
+      "symbol": "IIFL",
+      "day": "2026-12-10",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 2.22
+    },
+    {
+      "symbol": "TEXRAIL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.12
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.65
+    },
+    {
+      "symbol": "SBIN",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.21
+    },
+    {
+      "symbol": "TMPV",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.7
+    },
+    {
+      "symbol": "MOLBIO",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.5
+    },
+    {
+      "symbol": "BANKBARODA",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.57
+    },
+    {
+      "symbol": "RUBICON",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.24
+    },
+    {
+      "symbol": "INDHOTEL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.05
+    },
+    {
+      "symbol": "INDOMIM",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.83
+    },
+    {
+      "symbol": "NETWEB",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.15
+    },
+    {
+      "symbol": "SYMBIOTEC",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 0.42
     },
     {
+      "symbol": "BHARTIARTL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.11
+    },
+    {
+      "symbol": "TATASTEEL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.22
+    },
+    {
+      "symbol": "THOMASCOOK",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.31
+    },
+    {
+      "symbol": "GABRIEL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.51
+    },
+    {
       "symbol": "APLAPOLLO",
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.33
+      "max_favorable_pct": 0.28
     },
     {
-      "symbol": "GVT&D",
-      "day": "2026-12-09",
+      "symbol": "KMEW",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.94
+      "max_favorable_pct": 0.04
     },
     {
-      "symbol": "KDDL",
-      "day": "2026-12-09",
+      "symbol": "MARUTI",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
-      "max_favorable_pct": 0.48
+      "max_favorable_pct": 0.32
     },
     {
-      "symbol": "TINNARUBR",
-      "day": "2026-12-09",
+      "symbol": "APTUS",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.19
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.05
+    },
+    {
+      "symbol": "KPIGREEN",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.31
+    },
+    {
+      "symbol": "KIRLOSENG",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.11
+    },
+    {
+      "symbol": "LICI",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.11
+    },
+    {
+      "symbol": "ADANIENT",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 0.87
     },
     {
-      "symbol": "BLUESTONE",
-      "day": "2026-12-09",
+      "symbol": "PFOCUS",
+      "day": "2026-12-10",
+      "outcome": "REACHED_2PCT",
+      "max_favorable_pct": 3.5
+    },
+    {
+      "symbol": "KOPRAN",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.84
+    },
+    {
+      "symbol": "HAL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.7
+    },
+    {
+      "symbol": "TEGA",
+      "day": "2026-12-10",
       "outcome": "DID_NOT_REACH_2PCT",
       "max_favorable_pct": 0.4
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.47
+    },
+    {
+      "symbol": "TATAPOWER",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.78
+    },
+    {
+      "symbol": "INDIGO",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.11
+    },
+    {
+      "symbol": "FILATEX",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.08
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.74
+    },
+    {
+      "symbol": "EICHERMOT",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.65
+    },
+    {
+      "symbol": "AEGISLOG",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.78
+    },
+    {
+      "symbol": "ICICIBANK",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.19
+    },
+    {
+      "symbol": "PAYTM",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.12
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.17
+    },
+    {
+      "symbol": "HAPPYFORGE",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.04
+    },
+    {
+      "symbol": "ITC",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.13
+    },
+    {
+      "symbol": "MVELECTRO",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.0
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.07
+    },
+    {
+      "symbol": "RELIANCE",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.11
+    },
+    {
+      "symbol": "BHEL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.02
+    },
+    {
+      "symbol": "TMCV",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.13
+    },
+    {
+      "symbol": "JWL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.46
+    },
+    {
+      "symbol": "PDSL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.4
+    },
+    {
+      "symbol": "IREDA",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.11
+    },
+    {
+      "symbol": "HDFCBANK",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.13
+    },
+    {
+      "symbol": "SKYWAYS",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.03
+    },
+    {
+      "symbol": "ATHERENERG",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.0
+    },
+    {
+      "symbol": "E2E",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.4
+    },
+    {
+      "symbol": "ICIL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.01
+    },
+    {
+      "symbol": "POWERINDIA",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.08
+    },
+    {
+      "symbol": "GMMPFAUDLR",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.66
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.19
+    },
+    {
+      "symbol": "ANGELONE",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.26
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.16
+    },
+    {
+      "symbol": "WELCORP",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.19
+    },
+    {
+      "symbol": "RATNAVEER",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.36
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.98
+    },
+    {
+      "symbol": "IOLCP",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.04
+    },
+    {
+      "symbol": "ESDS",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.19
+    },
+    {
+      "symbol": "ARIS",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.0
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.14
+    },
+    {
+      "symbol": "SHARDAMOTR",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.03
+    },
+    {
+      "symbol": "LALITHAA",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.47
+    },
+    {
+      "symbol": "LGEINDIA",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.38
+    },
+    {
+      "symbol": "DHAMPURSUG",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.39
+    },
+    {
+      "symbol": "MARSONS",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.15
+    },
+    {
+      "symbol": "AVANTEL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.99
+    },
+    {
+      "symbol": "KDDL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.33
+    },
+    {
+      "symbol": "BEML",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.89
+    },
+    {
+      "symbol": "SGFIN",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.28
+    },
+    {
+      "symbol": "GVT&D",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.84
+    },
+    {
+      "symbol": "CEMPRO",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.1
+    },
+    {
+      "symbol": "AMBER",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.1
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.28
+    },
+    {
+      "symbol": "SIGNATURE",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.26
+    },
+    {
+      "symbol": "MOTHERSON",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 1.61
+    },
+    {
+      "symbol": "HUBTOWN",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.51
+    },
+    {
+      "symbol": "IDEAFORGE",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.41
+    },
+    {
+      "symbol": "QPOWER",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.63
+    },
+    {
+      "symbol": "INDNIPPON",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.36
+    },
+    {
+      "symbol": "APOLLO",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.12
+    },
+    {
+      "symbol": "UNIONBANK",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.1
+    },
+    {
+      "symbol": "SKYGOLD",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": -0.21
+    },
+    {
+      "symbol": "JLHL",
+      "day": "2026-12-10",
+      "outcome": "DID_NOT_REACH_2PCT",
+      "max_favorable_pct": 0.27
     }
   ],
   "graded_kronos_today": [
     {
-      "symbol": "TECHM",
-      "actual_pct": -0.34,
-      "predicted_pct": -0.152,
+      "symbol": "MVELECTRO",
+      "actual_pct": 0.167,
+      "predicted_pct": 0.157,
       "correct": true
+    },
+    {
+      "symbol": "YATRA",
+      "actual_pct": 0.187,
+      "predicted_pct": -0.343,
+      "correct": false
     }
   ],
   "paired_forecasts": {
-    "n": 81,
-    "kronos_direction_pct": 38.3,
-    "kronos_mae_pct": 0.406,
-    "drift_direction_pct": 42.0,
-    "drift_mae_pct": 0.582
+    "n": 83,
+    "kronos_direction_pct": 38.6,
+    "kronos_mae_pct": 0.403,
+    "drift_direction_pct": 42.2,
+    "drift_mae_pct": 0.584
   },
   "target_hit_study": {
     "status": "collecting",
     "paper_only": true,
-    "samples": 127,
-    "sessions": 10,
-    "hits": 11
+    "samples": 142,
+    "sessions": 11,
+    "hits": 12
   },
   "watch_totals": {
     "PENDING": 341,
-    "DID_NOT_REACH_2PCT": 665,
-    "REACHED_2PCT": 107
+    "DID_NOT_REACH_2PCT": 787,
+    "REACHED_2PCT": 114
   },
   "indicator_scorecard": {
     "F1_BB_KELTNER_SQUEEZE_5M": {
-      "n": 104,
-      "mean_net_r": -0.273,
-      "win_pct": 31.7,
+      "n": 112,
+      "mean_net_r": -0.237,
+      "win_pct": 33.0,
       "note": "conditional association only; not proof that the formula caused returns"
     },
     "F2_ORB_15M_RVOL_IGNITION": {
-      "n": 95,
-      "mean_net_r": -0.354,
-      "win_pct": 29.5,
+      "n": 103,
+      "mean_net_r": -0.389,
+      "win_pct": 27.2,
       "note": "conditional association only; not proof that the formula caused returns"
     },
     "F3_VWAP_MFI_ACCUMULATION": {
-      "n": 127,
-      "mean_net_r": -0.323,
-      "win_pct": 29.9,
+      "n": 142,
+      "mean_net_r": -0.32,
+      "win_pct": 30.3,
       "note": "conditional association only; not proof that the formula caused returns"
     },
     "F4_ADX_SUPERTREND_ACCEL": {
-      "n": 76,
-      "mean_net_r": -0.27,
-      "win_pct": 28.9,
+      "n": 87,
+      "mean_net_r": -0.296,
+      "win_pct": 28.7,
       "note": "conditional association only; not proof that the formula caused returns"
     },
     "F5_MTF_5M_15M_MACD_RSI": {
-      "n": 64,
-      "mean_net_r": -0.319,
-      "win_pct": 29.7,
+      "n": 70,
+      "mean_net_r": -0.316,
+      "win_pct": 30.0,
       "note": "conditional association only; not proof that the formula caused returns"
     },
     "F6_MULTIDAY_CHANNEL_BREAK": {
-      "n": 112,
-      "mean_net_r": -0.292,
-      "win_pct": 32.1,
+      "n": 122,
+      "mean_net_r": -0.298,
+      "win_pct": 31.1,
       "note": "conditional association only; not proof that the formula caused returns"
     }
   },
   "feature_scorecard": {
     "ADX < 25": {
-      "n": 63,
-      "mean_net_r": -0.306,
-      "win_pct": 31.7
+      "n": 68,
+      "mean_net_r": -0.297,
+      "win_pct": 32.4
     },
     "ADX >= 25": {
-      "n": 64,
-      "mean_net_r": -0.341,
-      "win_pct": 28.1
+      "n": 74,
+      "mean_net_r": -0.34,
+      "win_pct": 28.4
     },
     "Afternoon setup": {
-      "n": 103,
-      "mean_net_r": -0.324,
-      "win_pct": 31.1
+      "n": 116,
+      "mean_net_r": -0.304,
+      "win_pct": 31.9
     },
     "Ahead of industry peers": {
-      "n": 93,
-      "mean_net_r": -0.313,
-      "win_pct": 30.1
+      "n": 104,
+      "mean_net_r": -0.302,
+      "win_pct": 30.8
     },
     "BB compression <= 1.6%": {
-      "n": 73,
-      "mean_net_r": -0.223,
-      "win_pct": 34.2
+      "n": 83,
+      "mean_net_r": -0.196,
+      "win_pct": 36.1
     },
     "BB width > 1.6%": {
-      "n": 54,
-      "mean_net_r": -0.459,
-      "win_pct": 24.1
-    },
-    "Behind industry peers": {
-      "n": 18,
-      "mean_net_r": -0.343,
-      "win_pct": 22.2
-    },
-    "Body: normal": {
-      "n": 50,
-      "mean_net_r": -0.553,
+      "n": 59,
+      "mean_net_r": -0.494,
       "win_pct": 22.0
     },
+    "Behind industry peers": {
+      "n": 19,
+      "mean_net_r": -0.391,
+      "win_pct": 21.1
+    },
+    "Body: normal": {
+      "n": 56,
+      "mean_net_r": -0.55,
+      "win_pct": 23.2
+    },
     "Body: strong (>= 1.5x avg)": {
-      "n": 61,
-      "mean_net_r": -0.214,
-      "win_pct": 32.8
+      "n": 69,
+      "mean_net_r": -0.188,
+      "win_pct": 33.3
     },
     "Body: weak (< 0.6x avg)": {
-      "n": 16,
-      "mean_net_r": -0.025,
-      "win_pct": 43.8
+      "n": 17,
+      "mean_net_r": -0.097,
+      "win_pct": 41.2
     },
     "Candle: bearish_engulfing": {
-      "n": 11,
-      "mean_net_r": -0.702,
-      "win_pct": 9.1
+      "n": 15,
+      "mean_net_r": -0.434,
+      "win_pct": 20.0
     },
     "Candle: bullish_engulfing": {
-      "n": 16,
-      "mean_net_r": -0.224,
-      "win_pct": 31.2
+      "n": 18,
+      "mean_net_r": -0.295,
+      "win_pct": 27.8
     },
     "Candle: evening_star": {
       "n": 1,
@@ -1006,58 +976,58 @@
       "win_pct": 23.1
     },
     "Candle: marubozu_bear": {
-      "n": 8,
-      "mean_net_r": 0.105,
+      "n": 10,
+      "mean_net_r": 0.28,
       "win_pct": 50.0
     },
     "Candle: marubozu_bull": {
-      "n": 8,
-      "mean_net_r": -0.596,
-      "win_pct": 12.5
+      "n": 9,
+      "mean_net_r": -0.668,
+      "win_pct": 11.1
     },
     "Candle: morning_star": {
-      "n": 2,
-      "mean_net_r": 0.305,
-      "win_pct": 50.0
+      "n": 3,
+      "mean_net_r": 0.19,
+      "win_pct": 33.3
     },
     "Candles confirms side": {
-      "n": 42,
-      "mean_net_r": -0.273,
-      "win_pct": 28.6
-    },
-    "Chart pattern against side": {
-      "n": 27,
-      "mean_net_r": -0.25,
-      "win_pct": 29.6
-    },
-    "Chart pattern confirms side": {
-      "n": 89,
-      "mean_net_r": -0.391,
-      "win_pct": 29.2
-    },
-    "Chased (day move > 2.8%)": {
-      "n": 37,
-      "mean_net_r": -0.288,
-      "win_pct": 35.1
-    },
-    "Combo: FVG/OB retest + volume profile": {
-      "n": 21,
-      "mean_net_r": -0.512,
-      "win_pct": 19.0
-    },
-    "Combo: candle + level confirm": {
-      "n": 25,
-      "mean_net_r": -0.079,
+      "n": 50,
+      "mean_net_r": -0.266,
       "win_pct": 28.0
     },
+    "Chart pattern against side": {
+      "n": 31,
+      "mean_net_r": -0.322,
+      "win_pct": 29.0
+    },
+    "Chart pattern confirms side": {
+      "n": 100,
+      "mean_net_r": -0.359,
+      "win_pct": 30.0
+    },
+    "Chased (day move > 2.8%)": {
+      "n": 42,
+      "mean_net_r": -0.217,
+      "win_pct": 38.1
+    },
+    "Combo: FVG/OB retest + volume profile": {
+      "n": 25,
+      "mean_net_r": -0.473,
+      "win_pct": 20.0
+    },
+    "Combo: candle + level confirm": {
+      "n": 31,
+      "mean_net_r": -0.098,
+      "win_pct": 25.8
+    },
     "Combo: level + FVG/OB retest": {
-      "n": 15,
-      "mean_net_r": -0.278,
-      "win_pct": 26.7
+      "n": 17,
+      "mean_net_r": -0.262,
+      "win_pct": 29.4
     },
     "Combo: pattern + trend stack": {
-      "n": 83,
-      "mean_net_r": -0.345,
+      "n": 93,
+      "mean_net_r": -0.322,
       "win_pct": 30.1
     },
     "Combo: wick rejection at level": {
@@ -1066,59 +1036,59 @@
       "win_pct": 33.3
     },
     "EMA trend stack confirms side": {
-      "n": 120,
-      "mean_net_r": -0.291,
-      "win_pct": 30.0
+      "n": 134,
+      "mean_net_r": -0.295,
+      "win_pct": 29.9
     },
     "FVG/Order block against side": {
-      "n": 11,
-      "mean_net_r": -0.413,
-      "win_pct": 36.4
+      "n": 13,
+      "mean_net_r": -0.542,
+      "win_pct": 30.8
     },
     "FVG/Order block confirms side": {
-      "n": 25,
-      "mean_net_r": -0.57,
-      "win_pct": 20.0
+      "n": 29,
+      "mean_net_r": -0.528,
+      "win_pct": 20.7
     },
     "Kronos aligned": {
-      "n": 17,
-      "mean_net_r": -0.462,
-      "win_pct": 23.5
+      "n": 18,
+      "mean_net_r": -0.463,
+      "win_pct": 22.2
     },
     "Kronos unavailable/misaligned": {
-      "n": 110,
-      "mean_net_r": -0.302,
-      "win_pct": 30.9
+      "n": 124,
+      "mean_net_r": -0.299,
+      "win_pct": 31.5
     },
     "Level: at resistance": {
-      "n": 63,
-      "mean_net_r": -0.248,
-      "win_pct": 30.2
+      "n": 71,
+      "mean_net_r": -0.206,
+      "win_pct": 32.4
     },
     "Level: at support": {
-      "n": 70,
-      "mean_net_r": -0.317,
-      "win_pct": 28.6
+      "n": 77,
+      "mean_net_r": -0.291,
+      "win_pct": 29.9
     },
     "MFI < 65": {
-      "n": 76,
-      "mean_net_r": -0.374,
-      "win_pct": 27.6
+      "n": 86,
+      "mean_net_r": -0.366,
+      "win_pct": 29.1
     },
     "MFI >= 65": {
-      "n": 51,
-      "mean_net_r": -0.247,
-      "win_pct": 33.3
+      "n": 56,
+      "mean_net_r": -0.249,
+      "win_pct": 32.1
     },
     "Midday window (10:00-13:00)": {
-      "n": 91,
-      "mean_net_r": -0.394,
-      "win_pct": 27.5
+      "n": 101,
+      "mean_net_r": -0.393,
+      "win_pct": 27.7
     },
     "Morning setup": {
-      "n": 24,
-      "mean_net_r": -0.32,
-      "win_pct": 25.0
+      "n": 26,
+      "mean_net_r": -0.391,
+      "win_pct": 23.1
     },
     "News against side": {
       "n": 1,
@@ -1136,19 +1106,19 @@
       "win_pct": 33.3
     },
     "News event: results": {
-      "n": 6,
-      "mean_net_r": -0.991,
+      "n": 7,
+      "mean_net_r": -0.918,
       "win_pct": 0.0
     },
     "News: Neutral": {
-      "n": 15,
-      "mean_net_r": -0.726,
-      "win_pct": 13.3
+      "n": 16,
+      "mean_net_r": -0.711,
+      "win_pct": 12.5
     },
     "News: None": {
-      "n": 39,
-      "mean_net_r": -0.281,
-      "win_pct": 35.9
+      "n": 40,
+      "mean_net_r": -0.291,
+      "win_pct": 35.0
     },
     "News: Positive": {
       "n": 2,
@@ -1161,14 +1131,14 @@
       "win_pct": 0.0
     },
     "Nifty DOWN": {
-      "n": 44,
-      "mean_net_r": -0.166,
-      "win_pct": 36.4
+      "n": 52,
+      "mean_net_r": -0.137,
+      "win_pct": 36.5
     },
     "Nifty FLAT": {
-      "n": 42,
-      "mean_net_r": -0.42,
-      "win_pct": 19.0
+      "n": 49,
+      "mean_net_r": -0.453,
+      "win_pct": 20.4
     },
     "Nifty UP": {
       "n": 41,
@@ -1176,24 +1146,24 @@
       "win_pct": 34.1
     },
     "Not chased (day move <= 2.8%)": {
-      "n": 90,
-      "mean_net_r": -0.338,
-      "win_pct": 27.8
+      "n": 100,
+      "mean_net_r": -0.363,
+      "win_pct": 27.0
     },
     "OBV+VWAP flow confirms side": {
-      "n": 104,
-      "mean_net_r": -0.317,
-      "win_pct": 30.8
+      "n": 118,
+      "mean_net_r": -0.318,
+      "win_pct": 30.5
     },
     "Pattern: ascending_triangle": {
-      "n": 21,
-      "mean_net_r": -0.349,
-      "win_pct": 28.6
+      "n": 22,
+      "mean_net_r": -0.309,
+      "win_pct": 31.8
     },
     "Pattern: descending_triangle": {
-      "n": 25,
-      "mean_net_r": -0.629,
-      "win_pct": 20.0
+      "n": 30,
+      "mean_net_r": -0.525,
+      "win_pct": 26.7
     },
     "Pattern: double_bottom_breakout": {
       "n": 12,
@@ -1201,9 +1171,9 @@
       "win_pct": 8.3
     },
     "Pattern: double_bottom_forming": {
-      "n": 13,
-      "mean_net_r": -0.667,
-      "win_pct": 15.4
+      "n": 17,
+      "mean_net_r": -0.419,
+      "win_pct": 29.4
     },
     "Pattern: double_top_breakdown": {
       "n": 2,
@@ -1211,18 +1181,18 @@
       "win_pct": 50.0
     },
     "Pattern: double_top_forming": {
-      "n": 19,
-      "mean_net_r": -0.378,
-      "win_pct": 31.6
+      "n": 20,
+      "mean_net_r": -0.332,
+      "win_pct": 35.0
     },
     "Pattern: downtrend_structure": {
-      "n": 29,
-      "mean_net_r": -0.111,
-      "win_pct": 31.0
+      "n": 32,
+      "mean_net_r": -0.179,
+      "win_pct": 31.2
     },
     "Pattern: head_shoulders_breakdown": {
-      "n": 1,
-      "mean_net_r": -1.249,
+      "n": 2,
+      "mean_net_r": -1.25,
       "win_pct": 0.0
     },
     "Pattern: inverse_head_shoulders_breakout": {
@@ -1230,50 +1200,55 @@
       "mean_net_r": 0.032,
       "win_pct": 40.0
     },
+    "Pattern: inverse_head_shoulders_forming": {
+      "n": 1,
+      "mean_net_r": -1.248,
+      "win_pct": 0.0
+    },
     "Pattern: near_resistance": {
-      "n": 65,
-      "mean_net_r": -0.424,
-      "win_pct": 27.7
+      "n": 74,
+      "mean_net_r": -0.395,
+      "win_pct": 28.4
     },
     "Pattern: near_support": {
-      "n": 43,
-      "mean_net_r": -0.144,
-      "win_pct": 34.9
+      "n": 51,
+      "mean_net_r": -0.126,
+      "win_pct": 39.2
     },
     "Pattern: range_breakdown": {
-      "n": 12,
-      "mean_net_r": -0.557,
-      "win_pct": 16.7
+      "n": 14,
+      "mean_net_r": -0.546,
+      "win_pct": 14.3
     },
     "Pattern: range_breakout_up": {
-      "n": 24,
-      "mean_net_r": -0.33,
-      "win_pct": 37.5
+      "n": 25,
+      "mean_net_r": -0.319,
+      "win_pct": 36.0
     },
     "Pattern: tight_consolidation": {
-      "n": 18,
-      "mean_net_r": -0.002,
-      "win_pct": 33.3
+      "n": 20,
+      "mean_net_r": -0.054,
+      "win_pct": 35.0
     },
     "Pattern: uptrend_structure": {
-      "n": 47,
-      "mean_net_r": -0.477,
-      "win_pct": 25.5
+      "n": 50,
+      "mean_net_r": -0.449,
+      "win_pct": 26.0
     },
     "Prev-day level: ABOVE_PDH": {
-      "n": 66,
-      "mean_net_r": -0.314,
-      "win_pct": 31.8
+      "n": 69,
+      "mean_net_r": -0.312,
+      "win_pct": 31.9
     },
     "Prev-day level: BELOW_PDL": {
-      "n": 23,
-      "mean_net_r": -0.513,
-      "win_pct": 17.4
+      "n": 31,
+      "mean_net_r": -0.444,
+      "win_pct": 22.6
     },
     "Pro conflicts >= 2": {
-      "n": 49,
-      "mean_net_r": -0.257,
-      "win_pct": 32.7
+      "n": 55,
+      "mean_net_r": -0.232,
+      "win_pct": 34.5
     },
     "Pro confluence 3 of 7": {
       "n": 21,
@@ -1286,59 +1261,59 @@
       "win_pct": 25.0
     },
     "Pro confluence >= 4 of 7": {
-      "n": 102,
-      "mean_net_r": -0.357,
-      "win_pct": 27.5
+      "n": 117,
+      "mean_net_r": -0.348,
+      "win_pct": 28.2
     },
     "RSI < 65": {
-      "n": 86,
-      "mean_net_r": -0.384,
-      "win_pct": 26.7
+      "n": 99,
+      "mean_net_r": -0.376,
+      "win_pct": 28.3
     },
     "RSI >= 65": {
-      "n": 41,
-      "mean_net_r": -0.195,
-      "win_pct": 36.6
+      "n": 43,
+      "mean_net_r": -0.189,
+      "win_pct": 34.9
     },
     "RVOL 1.5-2x": {
-      "n": 17,
-      "mean_net_r": -0.101,
-      "win_pct": 35.3
+      "n": 19,
+      "mean_net_r": -0.081,
+      "win_pct": 36.8
     },
     "RVOL < 2.2x": {
-      "n": 40,
-      "mean_net_r": -0.248,
-      "win_pct": 30.0
+      "n": 45,
+      "mean_net_r": -0.193,
+      "win_pct": 35.6
     },
     "RVOL >= 2.2x": {
-      "n": 87,
-      "mean_net_r": -0.358,
-      "win_pct": 29.9
+      "n": 97,
+      "mean_net_r": -0.378,
+      "win_pct": 27.8
     },
     "RVOL >= 2x": {
-      "n": 101,
-      "mean_net_r": -0.337,
-      "win_pct": 29.7
+      "n": 111,
+      "mean_net_r": -0.357,
+      "win_pct": 27.9
     },
     "RVOL below 1.5x": {
-      "n": 9,
-      "mean_net_r": -0.587,
-      "win_pct": 22.2
+      "n": 12,
+      "mean_net_r": -0.353,
+      "win_pct": 41.7
     },
     "Session RVOL < 1.5x": {
-      "n": 72,
+      "n": 80,
       "mean_net_r": -0.224,
-      "win_pct": 34.7
+      "win_pct": 32.5
     },
     "Session RVOL >= 1.5x": {
-      "n": 55,
-      "mean_net_r": -0.454,
-      "win_pct": 23.6
+      "n": 62,
+      "mean_net_r": -0.443,
+      "win_pct": 27.4
     },
     "SmartMoney: bearish FVG retest": {
-      "n": 14,
-      "mean_net_r": -0.263,
-      "win_pct": 28.6
+      "n": 17,
+      "mean_net_r": -0.318,
+      "win_pct": 29.4
     },
     "SmartMoney: bearish order block retest": {
       "n": 3,
@@ -1346,13 +1321,13 @@
       "win_pct": 0.0
     },
     "SmartMoney: bullish FVG retest": {
-      "n": 19,
-      "mean_net_r": -0.66,
-      "win_pct": 26.3
+      "n": 21,
+      "mean_net_r": -0.68,
+      "win_pct": 23.8
     },
     "SmartMoney: bullish order block retest": {
-      "n": 4,
-      "mean_net_r": -1.142,
+      "n": 5,
+      "mean_net_r": -0.936,
       "win_pct": 0.0
     },
     "Support/resistance against side": {
@@ -1361,33 +1336,33 @@
       "win_pct": 0.0
     },
     "Support/resistance confirms side": {
-      "n": 77,
-      "mean_net_r": -0.249,
-      "win_pct": 29.9
+      "n": 86,
+      "mean_net_r": -0.227,
+      "win_pct": 31.4
     },
     "VIX NORMAL": {
-      "n": 127,
-      "mean_net_r": -0.323,
-      "win_pct": 29.9
+      "n": 142,
+      "mean_net_r": -0.32,
+      "win_pct": 30.3
     },
     "Value area: Above Value": {
-      "n": 53,
-      "mean_net_r": -0.384,
-      "win_pct": 32.1
+      "n": 55,
+      "mean_net_r": -0.394,
+      "win_pct": 30.9
     },
     "Value area: Below Value": {
-      "n": 16,
-      "mean_net_r": -0.55,
-      "win_pct": 12.5
+      "n": 22,
+      "mean_net_r": -0.432,
+      "win_pct": 18.2
     },
     "Value area: Inside Value": {
-      "n": 58,
-      "mean_net_r": -0.205,
-      "win_pct": 32.8
+      "n": 65,
+      "mean_net_r": -0.219,
+      "win_pct": 33.8
     },
     "Volume profile confirms side": {
-      "n": 118,
-      "mean_net_r": -0.29,
+      "n": 131,
+      "mean_net_r": -0.289,
       "win_pct": 30.5
     },
     "Wick: lower wick rejection": {
@@ -1402,229 +1377,6 @@
     }
   },
   "latest_trade_explanations": [
-    {
-      "date": "2026-12-08",
-      "symbol": "GABRIEL",
-      "side": "BUY",
-      "result": "EOD_WIN",
-      "net_r": 1.51,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "broad session-volume participation",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:learned edge +0.00R too low",
-        "net-of-cost paper gain; test repeated setup before weight promotion"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "APTUS",
-      "side": "SELL",
-      "result": "STOP",
-      "net_r": -1.249,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "tight Bollinger compression",
-        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:SELL|10AM_TO_1PM",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "DHOOTTRANS",
-      "side": "BUY",
-      "result": "EOD_WIN",
-      "net_r": 0.244,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:learned edge -0.01R too low",
-        "net-of-cost paper gain; test repeated setup before weight promotion"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "QPOWER",
-      "side": "BUY",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:learned edge -0.00R too low",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "TECHM",
-      "side": "BUY",
-      "result": "EOD_LOSS",
-      "net_r": -0.537,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "broad session-volume participation",
-        "tight Bollinger compression",
-        "peer relative weakness",
-        "shadow setup rejected: legacy_learned_gate:learned edge -0.01R too low",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "KALYANKJIL",
-      "side": "BUY",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:blocked bucket window:1PM_TO_2PM",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "GVT&D",
-      "side": "BUY",
-      "result": "EOD_LOSS",
-      "net_r": -0.662,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "broad session-volume participation",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:blocked bucket window:1PM_TO_2PM",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "SAMBHV",
-      "side": "BUY",
-      "result": "EOD_LOSS",
-      "net_r": -0.634,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "Kronos direction wrong",
-        "recent news available; catalyst not independently confirmed",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-09",
-      "symbol": "MVELECTRO",
-      "side": "SELL",
-      "result": "EOD_WIN",
-      "net_r": -0.164,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:SELL|10AM_TO_1PM",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-09",
-      "symbol": "HINDALCO",
-      "side": "SELL",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "tight Bollinger compression",
-        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:SELL|10AM_TO_1PM",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-09",
-      "symbol": "TATAPOWER",
-      "side": "SELL",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:SELL|10AM_TO_1PM",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-09",
-      "symbol": "DATAPATTNS",
-      "side": "BUY",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:learned edge -0.03R too low",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-09",
-      "symbol": "LUMAXTECH",
-      "side": "SELL",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "broad session-volume participation",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:SELL|10AM_TO_1PM",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-09",
-      "symbol": "POWERGRID",
-      "side": "BUY",
-      "result": "STOP",
-      "net_r": -1.25,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "broad session-volume participation",
-        "tight Bollinger compression",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:learned edge -0.03R too low",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
-    {
-      "date": "2026-12-09",
-      "symbol": "APOLLO",
-      "side": "BUY",
-      "result": "STOP",
-      "net_r": -1.229,
-      "evidence_tags": [
-        "strong same-time relative volume",
-        "broad session-volume participation",
-        "sector peer outperformance",
-        "shadow setup rejected: legacy_learned_gate:blocked bucket tier:TIER-2",
-        "net-of-cost paper loss; review stop, regime, volume follow-through"
-      ],
-      "paper_only": true
-    },
     {
       "date": "2026-12-09",
       "symbol": "ADANIGREEN",
@@ -1768,6 +1520,226 @@
       "evidence_tags": [
         "broad session-volume participation",
         "tight Bollinger compression",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket tier:TIER-2",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "JSLL",
+      "side": "SELL",
+      "result": "STOP",
+      "net_r": -1.248,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "broad session-volume participation",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:SELL|10AM_TO_1PM",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "ADANIGREEN",
+      "side": "SELL",
+      "result": "STOP",
+      "net_r": -1.25,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "tight Bollinger compression",
+        "peer relative weakness",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket tier:TIER-2",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "AVANTEL",
+      "side": "SELL",
+      "result": "STOP",
+      "net_r": -1.251,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "broad session-volume participation",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:SELL|10AM_TO_1PM",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "TATASTEEL",
+      "side": "SELL",
+      "result": "EOD_LOSS",
+      "net_r": -0.287,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "tight Bollinger compression",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket side_window:SELL|10AM_TO_1PM",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "SUNTV",
+      "side": "SELL",
+      "result": "EOD_WIN",
+      "net_r": 0.509,
+      "evidence_tags": [
+        "broad session-volume participation",
+        "tight Bollinger compression",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket tier:TIER-2",
+        "net-of-cost paper gain; test repeated setup before weight promotion"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "KANOHAR",
+      "side": "SELL",
+      "result": "EOD_WIN",
+      "net_r": 0.003,
+      "evidence_tags": [
+        "broad session-volume participation",
+        "tight Bollinger compression",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket tier:TIER-2",
+        "net-of-cost paper gain; test repeated setup before weight promotion"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "MOTHERSON",
+      "side": "BUY",
+      "result": "STOP",
+      "net_r": -1.249,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "broad session-volume participation",
+        "tight Bollinger compression",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket tier:TIER-2",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "DHOOTTRANS",
+      "side": "BUY",
+      "result": "STOP",
+      "net_r": -1.258,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket tier:TIER-2",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "SAILIFE",
+      "side": "BUY",
+      "result": "EOD_WIN",
+      "net_r": -0.041,
+      "evidence_tags": [
+        "tight Bollinger compression",
+        "shadow setup rejected: legacy_learned_gate:learned edge -0.05R too low",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "TANLA",
+      "side": "SELL",
+      "result": "T1",
+      "net_r": 2.251,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "tight Bollinger compression",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket tier:TIER-2",
+        "net-of-cost paper gain; test repeated setup before weight promotion"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "TMPV",
+      "side": "SELL",
+      "result": "EOD_WIN",
+      "net_r": 0.209,
+      "evidence_tags": [
+        "broad session-volume participation",
+        "tight Bollinger compression",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:blocked bucket tier:TIER-2",
+        "net-of-cost paper gain; test repeated setup before weight promotion"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "MVELECTRO",
+      "side": "SELL",
+      "result": "EOD_LOSS",
+      "net_r": -0.678,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "tight Bollinger compression",
+        "sector peer outperformance",
+        "Kronos direction correct",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "YATRA",
+      "side": "BUY",
+      "result": "EOD_LOSS",
+      "net_r": -0.483,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "sector peer outperformance",
+        "Kronos direction wrong",
+        "recent news available; catalyst not independently confirmed",
+        "net-of-cost paper loss; review stop, regime, volume follow-through"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "ARIS",
+      "side": "BUY",
+      "result": "EOD_WIN",
+      "net_r": 0.542,
+      "evidence_tags": [
+        "broad session-volume participation",
+        "tight Bollinger compression",
+        "sector peer outperformance",
+        "shadow setup rejected: legacy_learned_gate:5m RVOL below learned floor 1.2",
+        "net-of-cost paper gain; test repeated setup before weight promotion"
+      ],
+      "paper_only": true
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "DIACABS",
+      "side": "BUY",
+      "result": "EOD_WIN",
+      "net_r": -0.111,
+      "evidence_tags": [
+        "strong same-time relative volume",
+        "sector peer outperformance",
         "shadow setup rejected: legacy_learned_gate:blocked bucket tier:TIER-2",
         "net-of-cost paper loss; review stop, regime, volume follow-through"
       ],
