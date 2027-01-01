@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:20:36.154565+05:30",
+  "updated_at": "2027-01-01T23:36:55.383160+05:30",
   "mode": "proven",
   "total_resolved": 142,
   "score_bump": 3,
@@ -185,16 +185,6 @@
     "win": 40.0
   },
   "changes": [
-    {
-      "at": "2026-11-11T16:29:51.428288+05:30",
-      "items": [
-        "\u2b50 PROVEN EDGE side:SELL (n=14, avg +0.64R, win 64.3%)",
-        "\u2b50 PROVEN EDGE tier:TIER-1 (n=26, avg +0.44R, win 57.7%)",
-        "\u2b50 PROVEN EDGE side:BUY (n=17, avg +0.28R, win 47.1%)",
-        "\ud83d\udd01 MODE warmup \u2192 proven",
-        "\ud83d\udcca Min 5m RVOL \u2192 1.2 (was None)"
-      ]
-    },
     {
       "at": "2026-11-12T16:32:49.595924+05:30",
       "items": [
@@ -406,6 +396,10 @@
     {
       "at": "2026-12-31T23:20:36.154555+05:30",
       "items": []
+    },
+    {
+      "at": "2027-01-01T23:36:55.383147+05:30",
+      "items": []
     }
   ],
   "failure_modes": {
@@ -465,7 +459,7 @@
     }
   },
   "mover_capture": {
-    "movers": 440,
-    "caught": 52
+    "movers": 460,
+    "caught": 53
   }
 }
